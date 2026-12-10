@@ -1,0 +1,21 @@
+{
+  "title": "Certified Relation Synthesis (CRS): Observation-Driven Inverse Composition and Interval Certificates",
+  "description": "Research software implementing typed relation libraries, inverse candidate retrieval and bounded-error interval feasibility, with reproducible image-operator benchmarks and numerical audits.",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Meng, Qiutong",
+      "orcid": "0009-0009-0454-4842",
+      "affiliation": "Nanjing Forestry University"
+    }
+  ],
+  "keywords": [
+    "relation synthesis",
+    "program synthesis",
+    "mathematical relation learning",
+    "inverse retrieval",
+    "bounded error"
+  ],
+  "version": "0.1"
+}
