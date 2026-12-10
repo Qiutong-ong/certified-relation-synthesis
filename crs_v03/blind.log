@@ -1,0 +1,21 @@
+8 structured
+8 random
+9 structured
+9 random
+10 structured
+10 random
+11 structured
+11 random
+                               reads   success   correct   true_in      cert  recursive_parent       mae  elapsed_ms
+kind       method                                                                                                   
+random     frozen           3.319444  0.201389  0.201389  0.263889  0.201389          0.000000  0.000041    1.272915
+           recursive_box    5.444444  0.625000  0.625000  0.708333  0.625000          0.423611  0.000026    3.564014
+           recursive_joint  5.395833  0.625000  0.625000  0.708333  0.625000          0.423611  0.000026    5.354329
+structured frozen           3.444444  0.229167  0.229167  0.298611  0.229167          0.000000  0.000032    1.520429
+           recursive_box    6.312500  0.694444  0.694444  0.826389  0.694444          0.465278  0.000028    5.347834
+           recursive_joint  6.250000  0.694444  0.694444  0.826389  0.694444          0.465278  0.000028    6.720768
+                 success  correct  true_in  cert  recursive_parent
+method                                                            
+frozen                62       62       81    62                 0
+recursive_box        190      190      221   190               128
+recursive_joint      190      190      221   190               128

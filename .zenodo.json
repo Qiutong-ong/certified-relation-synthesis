@@ -1,6 +1,6 @@
 {
-  "title": "Certified Relation Synthesis (CRS): Observation-Driven Inverse Composition and Interval Certificates",
-  "description": "Research software implementing typed relation libraries, inverse candidate retrieval and bounded-error interval feasibility, with reproducible image-operator benchmarks and numerical audits.",
+  "title": "Certified Relation Synthesis (CRS): Recursive Relations and Joint Precision Certificates",
+  "description": "CRS v0.3 is research software for recursive synthesis of executable product relations. It retains shared gain parameters and bounded-error observations in a joint feasible region, uses elimination witnesses with a linear-programming fallback, and re-certifies affected relations under single-root drift. The archive includes controlled image-operator benchmarks, blinded promotion experiments, independent replay audits, and a detailed Chinese research report.",
   "upload_type": "software",
   "license": "Apache-2.0",
   "creators": [
@@ -15,7 +15,10 @@
     "program synthesis",
     "mathematical relation learning",
     "inverse retrieval",
-    "bounded error"
+    "bounded error",
+    "recursive relation synthesis",
+    "joint precision certificates",
+    "local repair"
   ],
-  "version": "0.1"
+  "version": "0.3"
 }

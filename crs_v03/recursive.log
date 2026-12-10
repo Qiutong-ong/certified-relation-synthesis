@@ -1,0 +1,44 @@
+0 structured
+0 random
+1 structured
+1 random
+2 structured
+2 random
+3 structured
+3 random
+4 structured
+4 random
+5 structured
+5 random
+6 structured
+6 random
+7 structured
+7 random
+                            reads  root_reads  weighted  elapsed_ms  lp_calls  factorizations
+kind       method                                                                            
+random     box             31.125        0.00    31.125   13.735525      0.00           0.000
+           direct          36.000        0.00    36.000    1.878125      0.00           0.000
+           joint_lp        13.375        0.00    13.375  114.680569     70.00           0.000
+           root_repair     15.875        9.75    35.375    4.811449      0.00           0.000
+           sparse_lp       13.375        0.00    13.375   65.604837     30.75          13.250
+           sparse_witness  15.000        0.00    15.000   11.722320      0.00          14.750
+           witness         18.125        0.00    18.125    9.219080      0.00          17.750
+           witness_lp      13.375        0.00    13.375   69.982984     38.75          13.250
+structured box             35.500        0.00    35.500   12.774148      0.00           0.000
+           direct          36.000        0.00    36.000    1.852979      0.00           0.000
+           joint_lp        14.125        0.00    14.125  125.642914     70.00           0.000
+           root_repair     15.125       10.00    35.125    4.303045      0.00           0.000
+           sparse_lp       14.125        0.00    14.125   87.159513     47.50          14.125
+           sparse_witness  19.000        0.00    19.000   14.472706      0.00          19.000
+           witness         22.000        0.00    22.000    9.108519      0.00          21.875
+           witness_lp      14.125        0.00    14.125  104.510299     58.25          14.125
+                  radius       mae  cert
+method                                  
+box             0.000573  0.000038   1.0
+direct          0.000500  0.000038   1.0
+joint_lp        0.001018  0.000045   1.0
+root_repair     0.001211  0.000055   1.0
+sparse_lp       0.001109  0.000045   1.0
+sparse_witness  0.001019  0.000039   1.0
+witness         0.000973  0.000037   1.0
+witness_lp      0.001162  0.000045   1.0

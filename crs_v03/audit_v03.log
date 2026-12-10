@@ -1,0 +1,20 @@
+replay 0 structured
+replay 0 random
+replay 1 structured
+replay 1 random
+replay 2 structured
+replay 2 random
+replay 3 structured
+replay 3 random
+replay 4 structured
+replay 4 random
+replay 5 structured
+replay 5 random
+replay 6 structured
+replay 6 random
+replay 7 structured
+replay 7 random
+LP 4608 4608 1.0408340855860843e-16
+blind 442 442 violation       0.000000e+00
+lp_violation    6.938894e-18
+dtype: float64

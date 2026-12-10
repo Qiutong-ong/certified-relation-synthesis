@@ -1,0 +1,20 @@
+              diagnostic_reads    reads  correct   reused  cert  elapsed_ms
+method                                                                     
+active                  4.0000   6.1875   0.9375  23.6875  36.0   36.048149
+active_union            4.0000   5.2500   0.9375  23.6875  36.0   36.755049
+direct                  0.0000  36.0000   0.0000   0.0000  36.0    0.218998
+oracle                  0.0000  10.0625   1.0000  25.9375  36.0    0.312713
+random                  6.3125   9.9375   0.8750  21.6250  36.0   36.078651
+      method  remaining  correct  cert  reads
+      random         11    False    36     36
+      active         11    False    36     36
+active_union         11    False    36     22
+      random         11    False    36     36
+      active         11    False    36     36
+active_union         11    False    36     25
+      random         11    False    36     36
+      active         11    False    36     36
+active_union         11    False    36     24
+      random         11    False    36     36
+      active         11    False    36     36
+active_union         11    False    36     21

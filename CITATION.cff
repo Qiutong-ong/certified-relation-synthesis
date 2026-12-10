@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the archived release."
-title: "Certified Relation Synthesis (CRS)"
+title: "Certified Relation Synthesis (CRS): Recursive Relations and Joint Precision Certificates"
 type: software
-version: "0.1"
-doi: "10.5281/zenodo.25029481"
+version: "0.3"
 license: Apache-2.0
 authors:
   - family-names: "Meng"
