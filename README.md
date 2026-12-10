@@ -2,6 +2,8 @@
 
 **v0.3** | Python 3.13 | Apache-2.0 (project-owned code)
 
+Cite v0.3 using its [Zenodo DOI](https://doi.org/10.5281/zenodo.25030647).
+
 CRS v0.3 synthesizes recursive product relations, certifies them with a shared gain model, and reuses earlier observations when a parent relation drifts. It keeps the original inverse-synthesis implementation in the repository root. The v0.3 code, experimental traces and replay audits are in [`crs_v03/`](crs_v03/).
 
 - **Joint precision certificates.** Sparse elimination witnesses with a linear-programming fallback achieved the same 0.002 precision threshold with 13.75 new readings per 36-task stream, compared with 36 for direct calibration. All 4,608 archived certificate checks passed independent LP replay.
