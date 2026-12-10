@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "Certified Relation Synthesis (CRS)"
+type: software
+version: "0.1"
+license: Apache-2.0
+authors:
+  - family-names: "Meng"
+    given-names: "Qiutong"
+    orcid: "https://orcid.org/0009-0009-0454-4842"
+    affiliation: "Nanjing Forestry University"
+repository-code: https://github.com/Qiutong-ong/certified-relation-synthesis
