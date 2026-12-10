@@ -47,4 +47,6 @@ python check_results.py
 
 ## Citation and license
 
+Cite v0.1 using its [Zenodo DOI](https://doi.org/10.5281/zenodo.25029481).
+
 Qiutong Meng, Nanjing Forestry University. [ORCID](https://orcid.org/0009-0009-0454-4842). See [CITATION.cff](CITATION.cff) for citation metadata. Project-owned code is distributed under the Apache License 2.0; upstream dependencies and images retain their respective terms. See `LICENSE` and `DATA_PROVENANCE.md`.

@@ -3,6 +3,7 @@ message: "If you use this software, please cite the archived release."
 title: "Certified Relation Synthesis (CRS)"
 type: software
 version: "0.1"
+doi: "10.5281/zenodo.25029481"
 license: Apache-2.0
 authors:
   - family-names: "Meng"
