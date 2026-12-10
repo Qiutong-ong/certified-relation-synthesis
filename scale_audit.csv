@@ -1,0 +1,25 @@
+n,seed,method,accept_equal,accepts,maxdiff
+64,0,targeted,True,"[True, True, True, True, True, False]",0.0
+64,0,inverse,True,"[True, True, True, True, True, False]",0.0
+64,0,inverse_product_hypot,True,"[True, True, True, True, True, False]",0.0
+64,0,fast_inverse,True,"[True, True, True, True, True, False]",0.0
+64,1,targeted,True,"[True, True, True, True, True, False]",0.0
+64,1,inverse,True,"[True, True, True, True, True, False]",0.0
+64,1,inverse_product_hypot,True,"[True, True, True, True, True, False]",0.0
+64,1,fast_inverse,True,"[True, True, True, True, True, False]",0.0
+256,0,targeted,True,"[True, True, True, True, True, False]",0.0
+256,0,inverse,True,"[True, True, True, True, True, False]",0.0
+256,0,inverse_product_hypot,True,"[True, True, True, True, True, False]",0.0
+256,0,fast_inverse,True,"[True, True, True, True, True, False]",0.0
+256,1,targeted,True,"[True, True, True, True, True, False]",0.0
+256,1,inverse,True,"[True, True, True, True, True, False]",0.0
+256,1,inverse_product_hypot,True,"[True, True, True, True, True, False]",0.0
+256,1,fast_inverse,True,"[True, True, True, True, True, False]",0.0
+512,0,targeted,True,"[True, True, True, True, True, False]",8.881784197001252e-16
+512,0,inverse,True,"[True, True, True, True, True, False]",8.881784197001252e-16
+512,0,inverse_product_hypot,True,"[True, True, True, True, True, False]",8.881784197001252e-16
+512,0,fast_inverse,True,"[True, True, True, True, True, False]",8.881784197001252e-16
+512,1,targeted,True,"[True, True, True, True, True, False]",1.4210854715202004e-14
+512,1,inverse,True,"[True, True, True, True, True, False]",1.4210854715202004e-14
+512,1,inverse_product_hypot,True,"[True, True, True, True, True, False]",1.4210854715202004e-14
+512,1,fast_inverse,True,"[True, True, True, True, True, False]",1.4210854715202004e-14

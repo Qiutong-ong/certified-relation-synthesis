@@ -1,0 +1,13 @@
+          true_feasible  true_retained  ...  missed  ls_false_reject
+level                                   ...                         
+0.000001             36             36  ...       0                5
+0.001000             36             36  ...       0                5
+0.010000             36             36  ...       0                6
+0.050000             36             36  ...       0              320
+
+[4 rows x 8 columns]
+   op  cases  true_retained  feasible  missed  returned  total_pairs
+  mul    300            300      5953       0     16982        82800
+hypot    300            300      1281       0     46995        82800
+  max    300            300      1108       0     21172        82800
+  min    300            300      1315       0     22826        82800

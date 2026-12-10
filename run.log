@@ -1,0 +1,39 @@
+seed 0
+seed 1
+seed 2
+seed 3
+seed 4
+seed 5
+seed 6
+seed 7
+method                 kind         
+inverse                compound_expr    64
+                       native_expr      56
+                       negative          0
+inverse_product_hypot  compound_expr    64
+                       native_expr      56
+                       negative          0
+prefix                 compound_expr    64
+                       native_expr      56
+                       negative          0
+targeted               compound_expr    64
+                       native_expr      56
+                       negative          0
+Name: accepted, dtype: int64
+method
+inverse                  41.231199
+inverse_product_hypot    32.936843
+prefix                   16.201972
+targeted                 30.974692
+Name: ms, dtype: float64
+                       seed   init_ms  nodes  candidates  parents     work  recipes  aliases  pending  pair_tests  join_queries  join_pairs    packed  skipped  evaluated  packed_peak  cache_bytes    scanned  inv_queries  inv_pairs  dom_tests
+method                                                                                                                                                                                                                                           
+inverse                 3.5  1.161745   51.0         0.0     50.0   2133.0      0.0      1.0      0.0    1226.625       1210.75         6.5   177.750      0.0    177.750          0.0          0.0    177.750     3177.875    153.500     342.75
+inverse_product_hypot   3.5  1.163952   51.0         0.0     50.0   2133.0      0.0      1.0      0.0   10600.000       1210.75         6.5   177.750      0.0    177.750          0.0          0.0    177.750      756.375     15.625       0.00
+prefix                  3.5  1.125641   51.0         0.0     50.0  68377.5      0.0      1.0      0.0       0.000          0.00         0.0  5698.125      0.0   5698.125     683775.0     683775.0  32049.625        0.000      0.000       0.00
+targeted                3.5  1.102046   51.0         0.0     50.0   2133.0      0.0      1.0      0.0   17794.375       1210.75         6.5   177.750      0.0    177.750          0.0          0.0    177.750        0.000      0.000       0.00
+                       accept_equal  max_prediction_difference
+method                                                        
+inverse                         144               1.776357e-15
+inverse_product_hypot           144               1.776357e-15
+targeted                        144               1.776357e-15

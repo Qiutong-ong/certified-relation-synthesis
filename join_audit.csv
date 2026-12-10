@@ -1,0 +1,5 @@
+op,cases,true_retained,feasible,missed,returned,total_pairs
+mul,300,300,5953,0,16982,82800
+hypot,300,300,1281,0,46995,82800
+max,300,300,1108,0,21172,82800
+min,300,300,1315,0,22826,82800

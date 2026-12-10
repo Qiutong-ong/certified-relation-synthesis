@@ -1,17 +1,17 @@
 # Certified Relation Synthesis (CRS)
 
-**v0.1 — initial research release preparation** | Python 3.13 | Apache-2.0 (project-owned code)
+**v0.1** | Python 3.13 | Apache-2.0 (project-owned code)
 
 CRS is a research prototype for acquiring reusable executable mathematical relations from observations. It combines typed relation libraries, observation-driven candidate generation, independent validation and relation promotion. Inverse synthesis uses algebraic constraints to retrieve compatible parent pairs before constructing full expressions.
 
 ## Contributions
 
-- Certified relation representation: executable relations with typed composition, validation and dependencies.
-- Inverse retrieval: projective angular indexing for products, additive interval indexing for magnitudes, and dominance-aware retrieval for extrema.
-- Bounded-error feasibility: intersection of scalar intervals gives a necessary and sufficient real-arithmetic feasibility condition for a specified candidate and error bound.
-- Resource-aware execution: ordered deduplication, block caching, inverse search and replay of previously validated expressions.
+- **Certified relation representation:** executable relations with typed composition, validation and dependencies.
+- **Inverse retrieval:** projective angular indexing for products, additive interval indexing for magnitudes, and dominance-aware retrieval for extrema.
+- **Bounded-error feasibility:** intersection of scalar intervals gives a necessary and sufficient real-arithmetic feasibility condition for a specified candidate and error bound. This experimental backend is separate from the default admission procedure.
+- **Resource-aware execution:** ordered deduplication and block caching for small libraries; inverse search for larger libraries. Previously validated expressions can be serialized and replayed.
 
-## Recorded benchmarks
+## Recorded benchmark results
 
 Six-task streams, two seeds per size, shared fast initialization, milliseconds (median):
 
@@ -22,10 +22,29 @@ Six-task streams, two seeds per size, shared fast initialization, milliseconds (
 |512|423.35|142.53|53.83|
 |1024|1576.75|507.36|115.69|
 
-At 1,024 parents the ratios are 13.63x and 4.39x. The original small-library streams favor block caching. All 432 paired admission outcomes match in the original main experiment; 120/120 accepted inverse relations replay successfully. In 144 bounded-noise trials all 881 feasible pairs survive retrieval. In 1,200 numerical stress trials all 9,657 feasible pairs survive. These are finite benchmark results against internal baselines; expanded libraries use constructed kernels. At 5% noise only 16/36 true parent pairs are selected by minimum residual.
+At 1,024 parents, the ratios are 13.63x and 4.39x. The original small-library 18-task streams favor block caching (17.35 ms versus 42.63 ms). All 432 paired admission outcomes match in the original main experiment; 120/120 accepted inverse relations replay successfully. In 144 bounded-noise trials, all 881 feasible pairs survive retrieval. In 1,200 numerical stress trials, all 9,657 feasible pairs survive. These are finite benchmark results, not general floating-point guarantees. The expanded libraries use constructed kernels; the experiments use OpenCV operators, scikit-image sample patches and simulated noise. At 5% noise only 16/36 true parent pairs are selected by minimum residual. The comparisons are against internal baselines; external program synthesis comparisons remain future work.
 
-## Release status
+## Reproduce
 
-The full reproducibility package is being staged. The DOI will be added after the completed release is archived by Zenodo.
+Use a clean Python 3.13 environment. Commands below run from the repository root. The archived CSVs and logs document the original experiments; scripts overwrite corresponding results. Preserve a separate copy if comparing runs.
 
-Author: Qiutong Meng, Nanjing Forestry University. [ORCID](https://orcid.org/0009-0009-0454-4842). See CITATION.cff.
+```sh
+python -m venv .venv
+# Linux/macOS:
+source .venv/bin/activate
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+python -m pip install -r requirements.txt
+python prepare_data.py
+python verify.py
+python noise.py
+python run.py
+python fast_init.py
+python fair.py
+python check_results.py
+```
+
+`prepare_data.py` reconstructs the 512 original patches from upstream sample images, which are not bundled. `linear.csv` and `linear_kernels.npz` are frozen learned inputs from the preceding experiment; `python incremental.py` rebuilds them (and writes additional outputs). `scale.py` is a historical comparison with different initialization; use `fair.csv` for the shared-initialization comparison. `inverse_v1.py` preserves the earlier KD-tree backend. See [the detailed Chinese research report](docs/research-report-zh.md) and [data provenance](DATA_PROVENANCE.md).
+
+## Citation and license
+
+Qiutong Meng, Nanjing Forestry University. [ORCID](https://orcid.org/0009-0009-0454-4842). See [CITATION.cff](CITATION.cff) for citation metadata. Project-owned code is distributed under the Apache License 2.0; upstream dependencies and images retain their respective terms. See `LICENSE` and `DATA_PROVENANCE.md`.

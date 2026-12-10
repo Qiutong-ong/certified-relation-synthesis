@@ -1,0 +1,10 @@
+passed      1.200000e+02
+maxerror    7.472551e-08
+dtype: float64
+      op      n  cross_pass
+0    sum  20000       20000
+1    sub  20000       20000
+2    mul  20000       20000
+3  hypot  20000       20000
+4    max  20000       20000
+5    min  20000       20000
