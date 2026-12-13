@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5 — Tabular synthesis and transfer checks
+
+- Add the NumPy expression solver, stable signed and piecewise search, formula bank and CSV CLI.
+- Add noisy and grouped measurements with separate strict-error and R² scores.
+- Keep v0.3 sources and archives unchanged. Add an isolated rebuild and regression check.
+
 ## v0.3 — Recursive relations and joint precision certificates
 
 - Reuse promoted product relations with shared gain parameters and retained observation constraints.

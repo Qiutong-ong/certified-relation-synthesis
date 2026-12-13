@@ -1,0 +1,4 @@
+{"name": "CO", "case": "2015", "method": "trees", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 0.6738954637332426, "seconds": 48.917316995000874}
+{"name": "NOX", "case": "2015", "method": "trees", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 1.2404428725860426, "seconds": 48.99808281899823}
+{"name": "red", "case": "571", "method": "trees", "n": 960, "valid": 314, "test": 325, "nrmse": 0.862807878115306, "seconds": 1.5457621560017287}
+{"name": "white", "case": "571", "method": "trees", "n": 2954, "valid": 966, "test": 978, "nrmse": 0.8095467026833152, "seconds": 3.4083541949985374}

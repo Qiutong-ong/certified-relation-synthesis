@@ -1,6 +1,28 @@
 # Certified Relation Synthesis (CRS)
 
-**v0.3** | Python 3.13 | Apache-2.0 (project-owned code)
+**v0.5** | Apache-2.0 (project-owned code)
+
+CRS now has two interfaces with different evidence requirements.
+
+- [Tabular synthesis](crs_v05/README.md) fits expressions from input and output examples. The new search scores signed and piecewise terms by how well their coefficients transfer across training groups. These are empirical predictions.
+- [Recursive certification](crs_v03/README_v03.md) retains the v0.3 product grammar, bounded observations, joint gain certificates and drift repair. Run `python -m crs_v05.compat` to rebuild and test it in a temporary directory.
+
+From the repository root, with NumPy installed:
+
+```python
+import numpy as np
+from crs_v05 import solve
+
+X = np.random.default_rng(17).normal(size=(500, 3))
+y = abs(X[:, 0]) + X[:, 1] * X[:, 2]
+model = solve(X[:300], y[:300], X[300:400], y[300:400], mode="stable")
+print(model.expression)
+print(model.predict(X[400:405]))
+```
+
+[Measured results](crs_v05/RESULTS.md) cover 99 clean and noisy equation tables, grouped UCI splits, and a chronological gas turbine test. Performance varies strongly by domain. The extended PySR run covers volume I and one split per grouped UCI task, not the full suite.
+
+## Archived v0.3 results
 
 Cite v0.3 using its [Zenodo DOI](https://doi.org/10.5281/zenodo.25030647).
 

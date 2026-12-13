@@ -1,3 +1,7 @@
+# CRS v0.5 — Tabular synthesis and recursive certification
+
+The new crs_v05 package adds empirical expression search over signed and noisy data. A separate compatibility command runs the original v0.3 experiments without changing the archived traces. See [evaluation](crs_v05/RESULTS.md) and [reproduction instructions](crs_v05/README.md). Prediction accuracy is not a certificate of identity or a guarantee under drift.
+
 # CRS v0.1 — Initial research release
 
 This release introduces observation-driven inverse relation synthesis for products, magnitudes and extrema; order-preserving library initialization; and bounded-error interval certificates. It includes source, frozen learned relations, benchmark records and reproducibility scripts.

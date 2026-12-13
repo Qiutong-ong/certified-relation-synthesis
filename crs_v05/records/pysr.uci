@@ -1,0 +1,4 @@
+{"name": "power", "case": "71", "method": "PySR", "n": 5744, "valid": 1914, "test": 1910, "nrmse": 0.25108290772614716, "seconds": 529.1740591419984}
+{"name": "concrete", "case": "71", "method": "PySR", "n": 566, "valid": 242, "test": 222, "nrmse": 0.47308340026299806, "seconds": 83.77729165799974}
+{"name": "airfoil", "case": "71", "method": "PySR", "n": 903, "valid": 301, "test": 299, "nrmse": 0.5425716913103561, "seconds": 109.41878104400166}
+{"name": "energy", "case": "71", "method": "PySR", "n": 512, "valid": 128, "test": 128, "nrmse": 1.8955003829222914, "seconds": 141.80513943799815}
