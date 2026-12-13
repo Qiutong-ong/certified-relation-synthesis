@@ -1,4 +1,4 @@
-{"name": "CO", "case": "2015", "method": "stable", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 0.6336660657701604, "seconds": 14.294537765999848}
-{"name": "NOX", "case": "2015", "method": "stable", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 1.2209875204439353, "seconds": 12.098544968997885}
-{"name": "red", "case": "571", "method": "stable", "n": 960, "valid": 314, "test": 325, "nrmse": 0.8343399731009956, "seconds": 2.225510348998796}
-{"name": "white", "case": "571", "method": "stable", "n": 2954, "valid": 966, "test": 978, "nrmse": 0.8243809172785183, "seconds": 12.214360899000894}
+{"name": "CO", "case": "2015", "method": "stable", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 0.6336660657701604, "seconds": 3.8310479120009404}
+{"name": "NOX", "case": "2015", "method": "stable", "n": 22191, "valid": 7158, "test": 7384, "nrmse": 1.2209875204439353, "seconds": 3.8659536149971245}
+{"name": "red", "case": "571", "method": "stable", "n": 960, "valid": 314, "test": 325, "nrmse": 0.8343399731009956, "seconds": 0.7321177119993081}
+{"name": "white", "case": "571", "method": "stable", "n": 2954, "valid": 966, "test": 978, "nrmse": 0.8164195637848484, "seconds": 3.0009209039999405}

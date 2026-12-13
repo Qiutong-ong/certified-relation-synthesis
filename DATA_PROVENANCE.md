@@ -17,3 +17,5 @@ UCI Machine Learning Repository downloads are subject to the terms and author at
 - [Gas Turbine CO and NOx Emission](https://archive.ics.uci.edu/dataset/551) and [Wine Quality](https://archive.ics.uci.edu/dataset/186).
 
 PySR, SymbolicRegression.jl and scikit-learn are optional benchmark dependencies under their respective licenses.
+
+Additional generalization checks use [UCI Bike Sharing](https://archive.ics.uci.edu/dataset/275), [Appliances Energy Prediction](https://archive.ics.uci.edu/dataset/374) and [Yacht Hydrodynamics](https://archive.ics.uci.edu/dataset/243). See the dataset pages for author credits and terms. The download manifest pins the ZIP files. The repository includes the evaluation code and numerical scores.

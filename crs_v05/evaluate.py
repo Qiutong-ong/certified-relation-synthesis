@@ -6,7 +6,7 @@ import numpy as np
 from .retry import error
 
 
-def industrial(folder):
+def industrial(folder, seeds=range(71, 77)):
     import pandas as pd
 
     for code, filename, key in [
@@ -28,7 +28,7 @@ def industrial(folder):
         # Concrete: hold out mixes across ages. Energy: hold out building geometry.
         group = {291: x[:, 1:], 165: x[:, :-1], 242: x[:, :5]}.get(code, x)
         _, ids = np.unique(group, axis=0, return_inverse=True)
-        for seed in (71, 72, 73, 74, 75, 76):
+        for seed in seeds:
             ranks = np.random.default_rng(seed).permutation(ids.max() + 1)[ids]
             f = ranks / (ids.max() + 1)
             split = [f < 0.6, (f >= 0.6) & (f < 0.8), f >= 0.8]

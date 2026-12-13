@@ -2,10 +2,36 @@
 
 **v0.5** | Apache-2.0 (project-owned code)
 
-CRS now has two interfaces with different evidence requirements.
+CRS learns executable expressions from numerical examples and certifies recursive products when observation bounds are available.
 
-- [Tabular synthesis](crs_v05/README.md) fits expressions from input and output examples. The new search scores signed and piecewise terms by how well their coefficients transfer across training groups. These are empirical predictions.
-- [Recursive certification](crs_v03/README_v03.md) retains the v0.3 product grammar, bounded observations, joint gain certificates and drift repair. Run `python -m crs_v05.compat` to rebuild and test it in a temporary directory.
+| Task | Entry point | Output |
+|---|---|---|
+| Discover equations from a table | `solve(..., mode="auto")` | Formula, coefficients and predictions |
+| Model changing operating conditions | `solve(..., mode="stable")` | Smooth transitions and interactions between inputs |
+| Adapt to a persistent shift | `calibrate(model, X_recent, y_recent)` | A copy with a checked intercept correction |
+| Reuse relations | `Bank` | JSON rules with dependency tracking |
+| Certify recursive products | [crs_v03](crs_v03/README_v03.md) | Joint gain intervals, replay checks and local repair |
+
+[中文指南](crs_v05/README.md) · [Full benchmark results](crs_v05/RESULTS.md) · [Reproduce v0.3](crs_v03/README_v03.md)
+
+## Comparison
+
+The table uses the same rows and targets for all methods shown on each line. Higher is better. A dash means the comparison was not run.
+
+| Test | CRS v0.5 | PySR 2.7.3 with extra search | ExtraTrees |
+|---|---:|---:|---:|
+| Feynman I, NRMSE ≤ 0.0001 | **41/51** | 29/51 | 0/51 |
+| Feynman I, R² > 0.999 | **44/51** | 41/51 | 1/51 |
+| Feynman I–III, R² > 0.999 | **86/99** | — | 1/99 |
+| Same equations with 5% label noise, R² > 0.999 | **81/99** | — | 0/99 |
+| Power plant, grouped R² | 0.9465 | 0.9370 | **0.9569** |
+| Concrete strength, grouped R² | **0.8578** | 0.7762 | 0.8562 |
+| Airfoil noise, grouped R² | 0.7689 | 0.7056 | **0.7761** |
+| Simulated heating demand, grouped R² | 0.3268 | −2.5929 | **0.9370** |
+
+PySR searches symbolic expressions. ExtraTrees is a predictive ensemble. CRS exports mathematical expressions and separately supports bounded product certification. The UCI comparison uses seed 71, the split shared by all three methods. The [scorecard](crs_v05/RESULTS.md) also reports averages across two sets of six splits, time transfer, additional data and paired tests. Feynman is a development benchmark. The strict threshold separates the two symbolic solvers more clearly than R² > 0.999.
+
+## Quick start
 
 From the repository root, with NumPy installed:
 
@@ -20,7 +46,7 @@ print(model.expression)
 print(model.predict(X[400:405]))
 ```
 
-[Measured results](crs_v05/RESULTS.md) cover 99 clean and noisy equation tables, grouped UCI splits, and a chronological gas turbine test. Performance varies strongly by domain. The extended PySR run covers volume I and one split per grouped UCI task, not the full suite.
+Run `python -m crs_v05.report` for the complete scorecard. Run `python -m crs_v05.compat` to rebuild the v0.3 experiments in a temporary directory using the original dependencies.
 
 ## Archived v0.3 results
 

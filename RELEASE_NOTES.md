@@ -1,6 +1,6 @@
 # CRS v0.5 — Tabular synthesis and recursive certification
 
-The new crs_v05 package adds empirical expression search over signed and noisy data. A separate compatibility command runs the original v0.3 experiments without changing the archived traces. See [evaluation](crs_v05/RESULTS.md) and [reproduction instructions](crs_v05/README.md). Prediction accuracy is not a certificate of identity or a guarantee under drift.
+CRS v0.5 adds noise-weighted factor recovery, smooth interaction terms and offset calibration from recent observations. On 99 equation tables with 5% label noise, 81 reach R² > 0.999, up from 64. The clean count remains 86. The [scorecard](crs_v05/RESULTS.md) compares PySR and ExtraTrees on shared inputs, including grouped and time-based checks. [Usage and reproduction](crs_v05/README.md) cover the new API and original v0.3 compatibility suite.
 
 # CRS v0.1 — Initial research release
 

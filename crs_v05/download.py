@@ -7,6 +7,9 @@ import pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 
 UCI = {
+    "275": "bike+sharing+dataset",
+    "374": "appliances+energy+prediction",
+    "243": "yacht+hydrodynamics",
     "551": "gas+turbine+co+and+nox+emission+data+set",
     "186": "wine+quality",
     "294": "combined+cycle+power+plant",

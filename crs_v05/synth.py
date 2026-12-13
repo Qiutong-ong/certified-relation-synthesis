@@ -85,6 +85,14 @@ def solve(X, y, V, v, *, mode="auto"):
         from .stable import refine
 
         refine(s)
+        from .regions import fit_regions, repeated
+
+        fit_regions(s)
+        repeated(s)
+        if mode == "auto":
+            from .tolerant import refine as noisy
+
+            noisy(s)
         return s.best[1]
 
 

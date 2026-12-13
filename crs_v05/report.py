@@ -129,6 +129,54 @@ def build(folder):
     a, b = group("stable.transfer", 4), group("trees.transfer", 4)
     for k in a:
         lines.append(f"| {k[0]} | {a[k]:.4f} | {b[k]:.4f} |")
+    lines += [
+        "",
+        "## Additional generalization checks",
+        "",
+        "Six additional group splits (151–156), two chronological tests and one held-out hull test. Values are test R². Previous refers to commit 92e588c.",
+        "",
+        "| Data | CRS | Previous | ExtraTrees |",
+        "|---|---:|---:|---:|",
+    ]
+    runs = [
+        load(folder, file, 29)
+        for file in ["follow.stable", "follow.previous", "follow.trees"]
+    ]
+    keys = [[(r["name"], r["case"], r["test"]) for r in rows] for rows in runs]
+    assert keys[0] == keys[1] == keys[2]
+    for name in [
+        "power",
+        "concrete",
+        "airfoil",
+        "energy",
+        "bike",
+        "appliances",
+        "yacht",
+    ]:
+        scores = [
+            np.mean([1 - r["nrmse"] ** 2 for r in rows if r["name"] == name])
+            for rows in runs
+        ]
+        lines.append(
+            "| " + name + " | " + " | ".join(f"{v:.4f}" for v in scores) + " |"
+        )
+    lines += [
+        "",
+        "## Offset adaptation on gas turbine data",
+        "",
+        "The same rule uses 2014 labels for both estimators after model selection. Only 2015 is scored. Direct predictions use the original fitted coefficients.",
+        "",
+        "| Target | CRS direct | CRS adjusted | ExtraTrees direct | ExtraTrees adjusted |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for name in ("CO", "NOX"):
+        scores = []
+        for rows in (runs[0], runs[2]):
+            r = next(r for r in rows if r["name"] == name)
+            scores.extend([1 - r["nrmse"] ** 2, 1 - r["adjusted"] ** 2])
+        lines.append(
+            "| " + name + " | " + " | ".join(f"{v:.4f}" for v in scores) + " |"
+        )
     return "\n".join(lines) + "\n"
 
 

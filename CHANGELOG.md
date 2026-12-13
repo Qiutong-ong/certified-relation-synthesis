@@ -2,6 +2,10 @@
 
 ## v0.5 — Tabular synthesis and transfer checks
 
+- Refresh v0.5 in place. [Before the refresh](https://github.com/Qiutong-ong/certified-relation-synthesis/tree/92e588c7c2038227a489ab65a07291bf0613c69d).
+- Add bounded interaction selection, repeated-setting models, noise-weighted factor recovery and opt-in offset calibration.
+- Compare additional group assignments, unseen hulls and chronological targets. Retain both direct and calibrated emissions scores.
+
 - Add the NumPy expression solver, stable signed and piecewise search, formula bank and CSV CLI.
 - Add noisy and grouped measurements with separate strict-error and R² scores.
 - Keep v0.3 sources and archives unchanged. Add an isolated rebuild and regression check.
