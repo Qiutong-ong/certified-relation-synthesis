@@ -60,21 +60,30 @@ class Model:
     def predict(self, X):
         X = np.asarray(X, float)
         with np.errstate(all="ignore"):
-            y = np.full(len(X), self.bias)
-            for a, n in zip(self.weights, self.nodes):
+            if X.ndim != 2:
+                raise ValueError("expected sample x feature matrix")
+            y = np.full(len(X), self.bias, dtype=float)
+            for a, n in zip(self.weights, self.nodes, strict=True):
                 y += a * value(n, X)
         return y
 
 
-def solve(X, y, V, v, *, mode="auto"):
+def solve(X, y, V, v, *, mode="auto", refinement=False):
     with np.errstate(all="ignore"):
-        if mode not in ("auto", "stable", "symbolic"):
+        if mode not in ("auto", "stable", "symbolic", "symbolic_guarded"):
             raise ValueError("invalid search mode")
-        s = Search(X, y, V, v)
-        if mode == "symbolic" and s.d > 16:
+        if type(refinement) is not bool:
+            raise ValueError("refinement must be boolean")
+        guarded = mode == "symbolic_guarded"
+        s = Search(X, y, V, v, refinement=refinement or guarded, guarded=guarded)
+        if mode in ("symbolic", "symbolic_guarded") and s.d > 16:
             raise ValueError("symbolic mode supports up to 16 inputs")
-        if mode == "symbolic" or (mode == "auto" and s.d <= 16 and s.n <= 512):
+        if mode in ("symbolic", "symbolic_guarded") or (
+            mode == "auto" and s.d <= 16 and s.n <= 512
+        ):
             m = s.find()
+            if guarded:
+                return s.guarded_pick()
             if mode == "symbolic" or m.validation < 1.0e-9:
                 return m
         if s.n < 24:
@@ -97,7 +106,7 @@ def solve(X, y, V, v, *, mode="auto"):
 
 
 class Search:
-    def __init__(self, X, y, V, v):
+    def __init__(self, X, y, V, v, *, refinement=False, guarded=False):
         X, V = np.asarray(X, float), np.asarray(V, float)
         if (
             X.ndim != 2
@@ -128,7 +137,16 @@ class Search:
         self.nodes = []
         self.val = []
         self.seen = set()
+        if type(refinement) is not bool:
+            raise ValueError("refinement must be boolean")
+        self.refinement = refinement
+        from .refinement import RefinementIndex
+
+        self.index = RefinementIndex() if refinement else None
         self.best = None
+        self.guarded = guarded
+        self.shortlist = {}
+        self.shallow_aliases = None
         self.pick([], np.empty((0, len(self.X))))
 
     def add(self, n):
@@ -139,14 +157,26 @@ class Search:
         s = x.std()
         if s <= 1e-12:
             return
-        a = (x[:12] - x.mean()) / s
+        mean = x.mean()
+        a = (x[:12] - mean) / s
         key = (
             np.rint(a * np.sign(a[np.argmax(abs(a))]) * 1e8).astype(np.int64).tobytes()
         )
-        if key not in self.seen:
+        admit = (
+            self.index.admit(key, z, self.n, self.val, mean=mean, scale=s)
+            if self.index is not None
+            else key not in self.seen
+        )
+        if admit:
             self.nodes.append(n)
             self.val.append(z)
             self.seen.add(key)
+        elif self.shallow_aliases is not None and len(self.shallow_aliases) < 128:
+            representative = self.index.last_match
+            if representative is not None and not np.array_equal(
+                z, self.val[representative]
+            ):
+                self.shallow_aliases.append(n)
 
     def pick(self, nodes, z):
         if not np.isfinite(z).all():
@@ -170,12 +200,32 @@ class Search:
         key = (round(e, 10), size, e)
         if self.best is None or key < self.best[0]:
             self.best = (key, Model(list(nodes), w, bias, e))
+        if self.guarded:
+            previous = self.shortlist.get(size)
+            if previous is None or e < previous[0].validation:
+                self.shortlist[size] = (Model(list(nodes), w, bias, e), r * r)
+
+    def guarded_pick(self):
+        """Prefer a shorter law if its excess loss is small on paired rows."""
+        best_size = self.best[0][1]
+        winner, loss = self.shortlist[best_size]
+        if winner.validation < 1e-9:
+            return winner
+        for size in sorted(self.shortlist):
+            model, candidate = self.shortlist[size]
+            excess = candidate - loss
+            # A descriptive one-SE rule after adaptive search, not a test or CI.
+            if excess.mean() <= excess.std(ddof=1) / np.sqrt(len(excess)):
+                return model
+        return winner
 
     def select(self, ids):
         self.pick([self.nodes[j] for j in ids], np.array([self.val[j] for j in ids]))
 
     def seeds(self):
         xs = range(self.d)
+        if self.guarded:
+            self.shallow_aliases = []
         for i in xs:
             self.add(i)
         for i in xs:
@@ -190,11 +240,15 @@ class Search:
                 for op in ("+", "-", "*", "/", "^"):
                     if j > i or op in ("/", "^"):
                         self.add((op, i, j))
+        aliases = self.shallow_aliases
+        self.shallow_aliases = None
         self.shallow = len(self.nodes)
         for n in self.nodes[self.d : self.shallow]:
             for op in ("sin", "cos", "log", "log1p", "sqrt", "exp"):
                 self.add((op, n))
             self.add(("^", n, 2.0))
+        if aliases:
+            self.contextualize(aliases)
         # An affine equivalence is not preserved by a nonlinear outer operator.
         # Restore both orientations of subtraction before applying asymmetric ops.
         for i in xs:
@@ -220,6 +274,22 @@ class Search:
                         for op in ("sin", "cos", "log1p", "sqrt", "exp"):
                             self.add((op, n))
 
+    def contextualize(self, aliases):
+        """Apply nonlinear contexts before comparing affine output classes."""
+        promoted = []
+        for alias in aliases:
+            for op in ("sin", "cos", "log", "sqrt", "exp"):
+                node = (op, alias)
+                z = value(node, self.X)[: self.n]
+                if not np.isfinite(z).all() or np.max(abs(z)) > 1e15:
+                    continue
+                delta = z - z.mean()
+                length = np.linalg.norm(delta)
+                if length > 1e-12:
+                    promoted.append((abs(delta @ self.Y) / length, node))
+        for _, node in sorted(promoted, key=lambda item: -item[0])[:32]:
+            self.add(node)
+
     def pairs(self):
         # Eliminate offsets by centering, then eliminate two unknown slopes.
         Z = np.asarray(self.val)[:, : self.n]
@@ -239,7 +309,8 @@ class Search:
             v = a[start : start + 192, None]
             e = (a - c * v) ** 2 / np.maximum(1 - c * c, 1e-12) + v * v
             e[abs(c) > 1 - 1e-11] = -1
-            pos = np.argpartition(e.ravel(), -min(16, e.size))[-16:]
+            width = min(16, e.size)
+            pos = np.argpartition(e.ravel(), -width)[-width:]
             for k in pos:
                 i, j = divmod(int(k), len(a))
                 pairs.append((e[i, j], tuple(sorted([i + start, j]))))

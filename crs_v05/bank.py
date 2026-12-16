@@ -36,10 +36,11 @@ class Bank:
         self.rules = {}
 
     def learn(
-        self, name, columns, X, y, training, validation, tolerance=1e-4, *, mode="auto"
+        self, name, columns, X, y, training, validation, tolerance=1e-4, *, mode="auto", refinement=False
     ):
         if (
-            not name
+            not isinstance(name, str) or not name
+            or any(not isinstance(c, str) or not c for c in columns)
             or name in columns
             or name in self.rules
             or len(set(columns)) != len(columns)
@@ -49,6 +50,8 @@ class Bank:
             raise ValueError("cannot overwrite a root")
         X = np.asarray(X, float)
         y = np.asarray(y, float)
+        if type(training) is not int or type(validation) is not int or min(training, validation) < 1:
+            raise ValueError("positive integer split lengths required")
         k = training + validation
         if (
             X.shape != (len(y), len(columns))
@@ -59,7 +62,7 @@ class Bank:
             or not 0 <= tolerance < np.inf
         ):
             raise ValueError("input")
-        m = solve(X[:training], y[:training], X[training:k], y[training:k], mode=mode)
+        m = solve(X[:training], y[:training], X[training:k], y[training:k], mode=mode, refinement=refinement)
         # Export only: remove spurious dependencies if a primitive with a
         # linear calibration reproduces the labels before the holdout.
         if m.validation < 1e-9:
@@ -107,15 +110,20 @@ class Bank:
 
     def predict(self, name, inputs):
         cache = {}
+        active = set()
 
         def get(k):
             if k in cache:
                 return cache[k]
+            if k in active:
+                raise ValueError("cyclic relation dependency")
             if k not in self.rules:
                 a = np.asarray(inputs[k], float)
                 if a.ndim != 1 or not np.isfinite(a).all():
                     raise ValueError("invalid input")
+                cache[k] = a
                 return a
+            active.add(k)
             r = self.rules[k]
             cols = r["columns"]
             nodes = [check_node(n, len(cols)) for n in r["nodes"]]
@@ -132,16 +140,21 @@ class Bank:
             if not np.isfinite(a).all():
                 raise ArithmeticError("outside fitted domain")
             cache[k] = a
+            active.remove(k)
             return a
 
         return get(name)
 
     def invalidate(self, key):
         gone = {key}
-        for k, r in list(self.rules.items()):
-            if k in gone or gone.intersection(r["dependencies"]):
-                gone.add(k)
-                del self.rules[k]
+        # Worklist closure remains correct even if rules were reordered.
+        while True:
+            added = {k for k, r in self.rules.items() if gone.intersection(r["dependencies"])} - gone
+            if not added:
+                break
+            gone.update(added)
+        for k in gone:
+            self.rules.pop(k, None)
         return sorted(gone)
 
     def save(self, path):

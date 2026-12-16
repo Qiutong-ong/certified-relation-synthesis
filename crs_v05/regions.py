@@ -126,7 +126,7 @@ def repeated(s):
     # Repeated settings: prefer axes with few levels that explain most variation.
     from .synth import Search
 
-    trial = Search(x, s.y, s.X[s.n :], s.v)
+    trial = Search(x, s.y, s.X[s.n :], s.v, refinement=s.refinement)
     for i, primary in groups:
         cols = [primary]
         if not np.isin(s.X[s.n :, i], levels[i]).all():

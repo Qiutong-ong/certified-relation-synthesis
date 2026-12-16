@@ -1,0 +1,125 @@
+{
+  "protocol": "fixed RNG splits; single-threaded CPU; time includes candidate training/validation; historical initial base construction common to both paths",
+  "retrieval": [
+    {
+      "dataset": "digits",
+      "rows": 898,
+      "dimension": 64,
+      "heldout_queries": 739,
+      "classification_accuracy": 0.9918809201623816,
+      "adaptation": {
+        "accepted": false,
+        "reason": "measured cost gate rejected",
+        "old_rank": 4,
+        "new_rank": 8,
+        "old_seconds": 0.00019246551562446257,
+        "new_seconds": 0.0001779181093750637,
+        "adaptation_seconds": 0.11239211899999191,
+        "break_even_queries": 1171.3050548848867,
+        "full_seconds": 9.651090624984704e-05,
+        "selected_execution": "screen"
+      },
+      "base_learning_s": 0.00804827199999636,
+      "collection_s": 0.01296495000002551,
+      "adaptation_wall_s": 0.11242353599999433,
+      "base_test_s": 0.1074771050000436,
+      "adaptive_test_s": 0.10148492899998018,
+      "base_total_s": 0.11552537700003995,
+      "adaptive_total_s": 0.22687341500000002,
+      "exact_full_test_s": 0.0554998590000082,
+      "blas_test_s": 0.006283849999988433,
+      "blas_agreement": 739,
+      "exact_matches": 739,
+      "old_rows": 898.0,
+      "new_rows": 898.0,
+      "incremental_compile_s": 0.0001349739999909616,
+      "full_rebuild_s": 0.0017104099999869504,
+      "incremental_matches": 739
+    },
+    {
+      "dataset": "WDBC",
+      "rows": 284,
+      "dimension": 30,
+      "heldout_queries": 125,
+      "classification_accuracy": 0.904,
+      "adaptation": {
+        "accepted": false,
+        "reason": "measured cost gate rejected",
+        "old_rank": 4,
+        "new_rank": 6,
+        "old_seconds": 0.00010028817187546224,
+        "new_seconds": 9.426393750011641e-05,
+        "adaptation_seconds": 0.06243132700001297,
+        "break_even_queries": 1213.0504245782379,
+        "full_seconds": 4.8821781249763774e-05,
+        "selected_execution": "screen"
+      },
+      "base_learning_s": 0.00641077199998108,
+      "collection_s": 0.006262377999973978,
+      "adaptation_wall_s": 0.06245825700000296,
+      "base_test_s": 0.010653472999990754,
+      "adaptive_test_s": 0.013508028000046579,
+      "base_total_s": 0.017064244999971834,
+      "adaptive_total_s": 0.08222866300002352,
+      "exact_full_test_s": 0.007680146999973658,
+      "blas_test_s": 0.000653005000003759,
+      "blas_agreement": 125,
+      "exact_matches": 125,
+      "old_rows": 36.12,
+      "new_rows": 36.12,
+      "incremental_compile_s": 6.320599999298793e-05,
+      "full_rebuild_s": 0.00039396400001123766,
+      "incremental_matches": 125
+    }
+  ],
+  "regression": [
+    {
+      "dataset": "diabetes",
+      "train": 100,
+      "validation": 40,
+      "test": 302,
+      "methods": [
+        {
+          "refinement": false,
+          "seconds": 0.22100092099998392,
+          "nrmse": 0.8601493930157226,
+          "expression": "161.079981041 +412.247235925*(cos((x0/x2))*((x1+x2)+x2))",
+          "seed_candidates": 582,
+          "observed_splits": 0
+        },
+        {
+          "refinement": true,
+          "seconds": 0.20906712200002175,
+          "nrmse": 0.8601493930157226,
+          "expression": "161.079981041 +412.247235925*(cos((x0/x2))*((x1+x2)+x2))",
+          "seed_candidates": 583,
+          "observed_splits": 1
+        }
+      ]
+    },
+    {
+      "dataset": "linnerud",
+      "train": 10,
+      "validation": 5,
+      "test": 5,
+      "methods": [
+        {
+          "refinement": false,
+          "seconds": 0.1425931320000018,
+          "nrmse": 0.991111105424927,
+          "expression": "56.8886621628 -6.36983202248*cos(((x2/x0)/sin(x1)))",
+          "seed_candidates": 672,
+          "observed_splits": 0
+        },
+        {
+          "refinement": true,
+          "seconds": 0.15173509400000285,
+          "nrmse": 0.991111105424927,
+          "expression": "56.8886621628 -6.36983202248*cos(((x2/x0)/sin(x1)))",
+          "seed_candidates": 674,
+          "observed_splits": 2
+        }
+      ]
+    }
+  ]
+}

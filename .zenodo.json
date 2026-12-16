@@ -1,6 +1,6 @@
 {
   "title": "Certified Relation Synthesis (CRS): Recursive Certification and Tabular Synthesis",
-  "description": "Research software for empirical tabular expression search and bounded-error recursive certification. Includes grouped and chronological evaluation, independent replay and drift repair.",
+  "description": "Executable symbolic regression, cross-fold residual structure search, and certified exact inner-product retrieval with learned coordinate ordering.",
   "upload_type": "software",
   "license": "Apache-2.0",
   "creators": [
@@ -21,5 +21,5 @@
     "local repair",
     "symbolic regression"
   ],
-  "version": "0.5"
+  "version": "0.8"
 }

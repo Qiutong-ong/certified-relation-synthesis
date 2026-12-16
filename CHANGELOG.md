@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8
+
+- Add cross-fold residual search and nonlinear context refinement for symbolic expressions.
+- Learn coordinate order for certified exact retrieval, with grouped residual bounds and precise fallback.
+- Publish matched-split competitor results and exact-retrieval ablations.
+
 ## v0.5 — Tabular synthesis and transfer checks
 
 - Refresh v0.5 in place. [Before the refresh](https://github.com/Qiutong-ong/certified-relation-synthesis/tree/92e588c7c2038227a489ab65a07291bf0613c69d).

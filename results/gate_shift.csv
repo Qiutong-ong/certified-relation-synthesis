@@ -1,0 +1,3 @@
+table,seed,upper,passed,status,coverage,error
+adult,903,0.10998174662089821,True,open,0.8007493397211474,0.0673467822351768
+bank,903,0.16484267035071454,False,audit+shift,0.0,

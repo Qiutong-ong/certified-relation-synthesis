@@ -1,0 +1,81 @@
+path,lines,role,AST_parse,top_level_symbols
+crs_next/__init__.py,58,library,OK,
+crs_next/applicationbench.py,96,experiment/utility,OK,run
+crs_next/certbench.py,67,experiment/utility,OK,"argmax_bench, wide_bench"
+crs_next/certificate.py,118,library,OK,"Evidence, up, Obligation, compose, audit_fixed_policy"
+crs_next/certified_argmax.py,224,library,OK,"DecisionReceipt, _dyadic, _quotient, CertifiedArgmax"
+crs_next/certified_wide.py,215,library,OK,"frozen, SealedSnapshot, Receipt, CertifiedWide"
+crs_next/check_frontier.py,63,experiment/utility,OK,main
+crs_next/check_plans.py,78,experiment/utility,OK,run
+crs_next/check_real.py,136,experiment/utility,OK,"methods, audit"
+crs_next/continuous.py,135,library,OK,"expression, source, Continuous"
+crs_next/continuousbench.py,59,experiment/utility,OK,main
+crs_next/download.py,33,experiment/utility,OK,main
+crs_next/eventbench.py,40,experiment/utility,OK,run
+crs_next/frontier.py,182,library,OK,"frontier, Paths, Replay, FrontierPlanner"
+crs_next/frontierbench.py,178,experiment/utility,OK,"simulate, compare, run"
+crs_next/grambench.py,25,experiment/utility,OK,run
+crs_next/grid.py,84,library,OK,Grid
+crs_next/gridbench.py,96,experiment/utility,OK,"native, main"
+crs_next/historybench.py,56,experiment/utility,OK,run
+crs_next/horizon.py,319,library,OK,"finite, Origin, Horizon, PrefixGate, risk_curve, Planner"
+crs_next/horizonbench.py,200,experiment/utility,OK,"generate, evaluate, run"
+crs_next/jointbench.py,104,experiment/utility,OK,run
+crs_next/leadbench.py,47,experiment/utility,OK,run
+crs_next/nativefront.py,159,library,OK,"_stepper, program, NativeFront"
+crs_next/nativepath.py,175,library,OK,"code_for, NativePath"
+crs_next/noisebench.py,196,experiment/utility,OK,"pack, corrupt, External, WorldBounds, measure, choose, run"
+crs_next/planbench.py,220,experiment/utility,OK,run
+crs_next/polishbench.py,71,experiment/utility,OK,"legacy, main, cancellation"
+crs_next/rawcontrol.py,38,experiment/utility,OK,run
+crs_next/realbench.py,230,experiment/utility,OK,"history, outcome, tree_features, train_tree, linear, predictor, run"
+crs_next/realdata.py,105,experiment/utility,OK,"load, panel"
+crs_next/relation.py,82,library,OK,"RelationWide, LeadRelationWide"
+crs_next/relationbench.py,77,experiment/utility,OK,"synthetic, cases, run"
+crs_next/risk.py,201,library,OK,"inputs, Router, certify, FrozenGate, LadderGate"
+crs_next/riskbench.py,262,experiment/utility,OK,"read, tables, run"
+crs_next/robust.py,72,library,OK,"repair, robust_solve"
+crs_next/services.py,140,library,OK,"PanelForecast, CoverageTracker"
+crs_next/shiftbench.py,139,experiment/utility,OK,run
+crs_next/streambench.py,67,experiment/utility,OK,run
+crs_next/summary.py,43,experiment/utility,OK,main
+crs_next/tablebench.py,82,experiment/utility,OK,run
+crs_next/test_certificate.py,130,test,OK,"LedgerTests, ArgmaxTests, WideCertificateTests"
+crs_next/test_frontier.py,67,test,OK,FrontierTest
+crs_next/test_horizon.py,88,test,OK,"linear, HorizonTest"
+crs_next/test_next.py,75,test,OK,TestNext
+crs_next/test_polish.py,83,test,OK,"oracle, PolishTests"
+crs_next/test_relation.py,98,test,OK,RelationTests
+crs_next/test_release.py,58,test,OK,Release
+crs_next/test_trajectory.py,65,test,OK,"Drift, Tests"
+crs_next/test_wide.py,72,test,OK,WideTests
+crs_next/trajectory.py,415,library,OK,"wrap, flatten, windows, collapse, basis, robust, candidates, rollout, Trajectory, EventGuard"
+crs_next/transferbench.py,115,experiment/utility,OK,run
+crs_next/transport.py,60,library,OK,transport
+crs_next/wide.py,409,library,OK,"_clean, _links, _shared_statistics, _ridge, _features, _blend, _LeadPlan, Wide, _sparse_features, _network_features, PeriodicWide"
+crs_next/world.py,143,library,OK,"library, design, residual_fit, World"
+crs_next/worldbench.py,98,experiment/utility,OK,"angle, collect, run"
+crs_v05/__init__.py,7,library,OK,
+crs_v05/balance.py,181,library,OK,"pow_node, atoms, search"
+crs_v05/bank.py,184,library,OK,"check_node, used, Bank"
+crs_v05/calibration.py,41,library,OK,"offset, calibrate"
+crs_v05/cli.py,39,experiment/utility,OK,main
+crs_v05/constants.py,124,library,OK,recover
+crs_v05/download.py,59,experiment/utility,OK,fetch
+crs_v05/evaluate.py,121,experiment/utility,OK,"industrial, transfer, physics, run"
+crs_v05/fast.py,85,library,OK,complement
+crs_v05/followup.py,98,experiment/utility,OK,"external, run"
+crs_v05/growth.py,101,library,OK,"monomial, search"
+crs_v05/initial.py,78,experiment/utility,OK,pysr_fit
+crs_v05/regions.py,152,library,OK,"gates, fit_regions, repeated"
+crs_v05/report.py,191,experiment/utility,OK,"load, metrics, build"
+crs_v05/retry.py,83,experiment/utility,OK,"error, fit"
+crs_v05/scale.py,68,experiment/utility,OK,search
+crs_v05/stable.py,118,library,OK,"candidates, path, regimes, refine"
+crs_v05/synth.py,424,library,OK,"value, render, cost, Model, solve, Search"
+crs_v05/test_balance.py,48,test,OK,TestBalance
+crs_v05/test_general.py,33,test,OK,General
+crs_v05/test_regression.py,35,test,OK,Regression
+crs_v05/test_search.py,74,test,OK,TestSearch
+crs_v05/test_stable.py,42,test,OK,TestStable
+crs_v05/tolerant.py,79,library,OK,refine

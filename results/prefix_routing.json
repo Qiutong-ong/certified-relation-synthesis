@@ -1,0 +1,138 @@
+{
+  "mnist": [
+    {
+      "seed": 71121,
+      "build_s": 0.8645964600000298,
+      "prefix": [
+        176,
+        240
+      ],
+      "threshold": 0.43422806709756034,
+      "short_queries": 246,
+      "fixed_prefix": 240,
+      "queries": 384,
+      "seconds": {
+        "routed": 0.6086232670004392,
+        "fixed": 0.4609842509998998,
+        "full": 1.3488465959999303
+      },
+      "products_proxy": {
+        "routed": 2813389.4166666665,
+        "fixed": 2956556.375,
+        "full": 9408000.0
+      }
+    },
+    {
+      "seed": 71122,
+      "build_s": 1.0056108079988917,
+      "prefix": [
+        176,
+        240
+      ],
+      "threshold": 0.5508515381252143,
+      "short_queries": 149,
+      "fixed_prefix": 240,
+      "queries": 384,
+      "seconds": {
+        "routed": 0.7981009670002095,
+        "fixed": 0.6376887919996079,
+        "full": 1.5631290119999903
+      },
+      "products_proxy": {
+        "routed": 2683197.25,
+        "fixed": 2938540.7083333335,
+        "full": 9408000.0
+      }
+    },
+    {
+      "seed": 71123,
+      "build_s": 0.9420459939992725,
+      "prefix": [
+        176,
+        240
+      ],
+      "threshold": 0.47627766471693717,
+      "short_queries": 229,
+      "fixed_prefix": 240,
+      "queries": 384,
+      "seconds": {
+        "routed": 0.8240100249986426,
+        "fixed": 0.4615569220004545,
+        "full": 1.5682475380017422
+      },
+      "products_proxy": {
+        "routed": 2691847.0833333335,
+        "fixed": 2958865.5,
+        "full": 9408000.0
+      }
+    }
+  ],
+  "fashion": [
+    {
+      "seed": 71121,
+      "build_s": 1.5182739899992157,
+      "prefix": [
+        320,
+        320
+      ],
+      "threshold": null,
+      "short_queries": 0,
+      "fixed_prefix": 320,
+      "queries": 384,
+      "seconds": {
+        "routed": 1.9881076109995774,
+        "fixed": 2.2463524300001154,
+        "full": 1.62589380099962
+      },
+      "products_proxy": {
+        "routed": 8925407.833333334,
+        "fixed": 8925407.833333334,
+        "full": 9408000.0
+      }
+    },
+    {
+      "seed": 71122,
+      "build_s": 1.6371080089993484,
+      "prefix": [
+        320,
+        320
+      ],
+      "threshold": null,
+      "short_queries": 0,
+      "fixed_prefix": 320,
+      "queries": 384,
+      "seconds": {
+        "routed": 2.0739247580004303,
+        "fixed": 1.9095056830010435,
+        "full": 1.6691582789990207
+      },
+      "products_proxy": {
+        "routed": 8819175.833333334,
+        "fixed": 8819175.833333334,
+        "full": 9408000.0
+      }
+    },
+    {
+      "seed": 71123,
+      "build_s": 1.5450599390005664,
+      "prefix": [
+        320,
+        320
+      ],
+      "threshold": null,
+      "short_queries": 0,
+      "fixed_prefix": 320,
+      "queries": 384,
+      "seconds": {
+        "routed": 1.8795979960013938,
+        "fixed": 1.7440997020003124,
+        "full": 1.4077979449994018
+      },
+      "products_proxy": {
+        "routed": 9190230.375,
+        "fixed": 9190230.375,
+        "full": 9408000.0
+      }
+    }
+  ]
+}

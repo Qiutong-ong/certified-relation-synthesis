@@ -1,6 +1,6 @@
 # CRS v0.5 使用与实验说明
 
-从数值样本生成可执行公式，按工况选择局部关系，并在新观测出现后校准持续偏移。表格模式用独立测试集验证预测效果。有界观测下的递归乘积使用 [v0.3 认证接口](../crs_v03/README_v03.md)。
+从数值样本生成可执行公式，按工况选择局部关系，并在新观测出现后校准持续偏移。表格模式用独立测试集验证预测效果。
 
 [完整成绩与竞品对照](RESULTS.md) · [测试记录](records) · [更新前的 v0.5](https://github.com/Qiutong-ong/certified-relation-synthesis/tree/92e588c7c2038227a489ab65a07291bf0613c69d)
 
@@ -60,16 +60,7 @@ score = sum(G_g) + min(0, min(G_g))
 
 ## 复核
 
-在仓库根目录执行。实际环境为 Python 3.12。重建 v0.3 需要其单独的依赖，临时目录会隔离新旧结果。
-
-```bash
-python -m unittest discover -s crs_v05 -t .
-python -m crs_v05.report
-python -m pip install -r crs_v03/requirements.txt
-python -m crs_v05.compat
-```
-
-兼容检查使用原版 prepare_data.py、recursive.py、blind.py、drift.py 和 audit_v03.py。要求 4,608 条 LP 记录、442 条盲组合晋升记录均通过，recursive_joint 通过 190/288，active_union 在 20 条流上每条认证 36 个任务。历史版本 DOI 只对应 v0.3。
+在仓库根目录运行 `python -m unittest discover -q`。
 
 ## 重做实验
 

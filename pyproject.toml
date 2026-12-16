@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certified-relation-synthesis"
+version = "0.8.0"
+description = "Relation synthesis, numerical execution and selective prediction"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.14"]
+
+[tool.setuptools]
+packages = ["crs_v05", "crs_next"]
+
+[tool.setuptools.package-data]
+crs_v05 = ["inputs.json", "records/*", "RESULTS.md"]
+crs_next = ["sha256.txt"]

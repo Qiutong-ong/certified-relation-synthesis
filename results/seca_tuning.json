@@ -1,0 +1,2920 @@
+{
+  "digits": [
+    {
+      "seed": 24019,
+      "rows": 898,
+      "dimension": 64,
+      "test": 739,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.003627602000051411,
+          "test_s": 0.0369171689999348,
+          "total_s": 0.04054477099998621,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002799462999973912,
+          "test_s": 0.025687839999932294,
+          "total_s": 0.028487302999906206,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.019500265000033323,
+          "test_s": 0.03675082899997051,
+          "total_s": 0.05625109400000383,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 8.320799999950168e-05,
+            "new_seconds": 9.448624999919275e-05,
+            "adaptation_seconds": 0.013339283000050273,
+            "break_even_queries": 457.03606118135474,
+            "full_seconds": 4.954662500011864e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.010537785999986227,
+          "test_s": 0.07356925800002045,
+          "total_s": 0.08410704400000668,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07895008499997402,
+          "test_s": 0.08129973400002655,
+          "total_s": 0.16024981900000057,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011346960937430595,
+            "new_seconds": 9.60394062499148e-05,
+            "adaptation_seconds": 0.07210018200009927,
+            "break_even_queries": 1111.527966040147,
+            "full_seconds": 4.860378125037812e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07026382200001535,
+          "test_s": 0.07416775099989081,
+          "total_s": 0.14443157299990617,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010694070312489146,
+            "new_seconds": 9.994264062562763e-05,
+            "adaptation_seconds": 0.0644149390000166,
+            "break_even_queries": 1144.437608135444,
+            "full_seconds": 5.065546875115956e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0023603500000035638,
+          "test_s": 0.026805536000097163,
+          "total_s": 0.029165886000100727,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.022913555000059205,
+          "test_s": 0.03485322599999563,
+          "total_s": 0.057766781000054834,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010021425000417139,
+            "new_seconds": 0.0001014811875066357,
+            "adaptation_seconds": 0.014735257999973328,
+            "break_even_queries": 550.4572148709686,
+            "full_seconds": 6.542743749804458e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.00283815099999174,
+          "test_s": 0.04018243500001972,
+          "total_s": 0.04302058600001146,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.006287494000048355,
+          "test_s": 0.07777422200001638,
+          "total_s": 0.08406171600006473,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.006962682999983372,
+          "test_s": 0.08176840600003743,
+          "total_s": 0.0887310890000208,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003298756000049252,
+          "test_s": 0.0406277309999723,
+          "total_s": 0.04392648700002155,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02087715200002549,
+          "test_s": 0.039856482999994114,
+          "total_s": 0.0607336350000196,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.590968750217144e-05,
+            "new_seconds": 0.00010965974999521677,
+            "adaptation_seconds": 0.01458151600002111,
+            "break_even_queries": 402.4055166216908,
+            "full_seconds": 4.822025000095209e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08166538700004367,
+          "test_s": 0.08512581100001171,
+          "total_s": 0.16679119800005537,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.467109375016491e-05,
+            "new_seconds": 9.55952968748619e-05,
+            "adaptation_seconds": 0.07509401300001173,
+            "break_even_queries": 1983.9611102290414,
+            "full_seconds": 5.682054687561333e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002185177000001204,
+          "test_s": 0.031033412999931898,
+          "total_s": 0.0332185899999331,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0030898709999291896,
+          "test_s": 0.040590080000015405,
+          "total_s": 0.043679950999944595,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02341339899999184,
+          "test_s": 0.044687924999948336,
+          "total_s": 0.06810132399994018,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00012220556249786796,
+            "new_seconds": 9.759906249939831e-05,
+            "adaptation_seconds": 0.017453107000051205,
+            "break_even_queries": 332.6912360809347,
+            "full_seconds": 4.5953062496550956e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002213067999946361,
+          "test_s": 0.029793203000053836,
+          "total_s": 0.0320062710000002,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.09574791399995775,
+          "test_s": 0.08874971800003095,
+          "total_s": 0.1844976319999887,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011725718750099645,
+            "new_seconds": 0.00011405345312454074,
+            "adaptation_seconds": 0.08124775099997805,
+            "break_even_queries": 1382.4499669358636,
+            "full_seconds": 5.848634375027473e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.012240273999964302,
+          "test_s": 0.07748391300003732,
+          "total_s": 0.08972418700000162,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.006308786999966287,
+          "test_s": 0.08156607099999746,
+          "total_s": 0.08787485799996375,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02586322399997698,
+          "test_s": 0.08187901400003739,
+          "total_s": 0.10774223800001437,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011042781249415157,
+            "new_seconds": 9.478175000054989e-05,
+            "adaptation_seconds": 0.0162430629999335,
+            "break_even_queries": null,
+            "full_seconds": 7.885768750526267e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0026864730000397685,
+          "test_s": 0.029193017000011423,
+          "total_s": 0.03187949000005119,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003032264000012219,
+          "test_s": 0.0374587960000099,
+          "total_s": 0.04049106000002212,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08704078900007062,
+          "test_s": 0.09569654699998864,
+          "total_s": 0.18273733600005926,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001055105781251342,
+            "new_seconds": 0.0001331223750007382,
+            "adaptation_seconds": 0.07930618199998207,
+            "break_even_queries": 1355.7054070585968,
+            "full_seconds": 4.7012484374775454e-05,
+            "selected_execution": "screen"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 24020,
+      "rows": 898,
+      "dimension": 64,
+      "test": 739,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.003307038000002649,
+          "test_s": 0.04127474200004144,
+          "total_s": 0.04458178000004409,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.023989268000036645,
+          "test_s": 0.03922070399994482,
+          "total_s": 0.06320997199998146,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001306439999950726,
+            "new_seconds": 0.00015077181249267824,
+            "adaptation_seconds": 0.01786364700001286,
+            "break_even_queries": 320.3142778488497,
+            "full_seconds": 5.386756249947666e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002239679000012984,
+          "test_s": 0.027341894999949545,
+          "total_s": 0.02958157399996253,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.008188511999946968,
+          "test_s": 0.09003114100005405,
+          "total_s": 0.09821965300000102,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08667984500004877,
+          "test_s": 0.08537206299990885,
+          "total_s": 0.17205190799995762,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001236947031255653,
+            "new_seconds": 0.00010912774999916053,
+            "adaptation_seconds": 0.07842743599996993,
+            "break_even_queries": 1285.2147042155666,
+            "full_seconds": 6.267187499986449e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.007052487999999357,
+          "test_s": 0.09272451900005763,
+          "total_s": 0.09977700700005698,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0041317029999845545,
+          "test_s": 0.048588004000066576,
+          "total_s": 0.05271970700005113,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.11480257300001995,
+          "test_s": 0.09082458800003224,
+          "total_s": 0.20562716100005218,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00014419251562536317,
+            "new_seconds": 0.00018582625000007624,
+            "adaptation_seconds": 0.10241065000002436,
+            "break_even_queries": 1274.2102869756368,
+            "full_seconds": 6.382065624954691e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003727933000050143,
+          "test_s": 0.03933696000001419,
+          "total_s": 0.04306489300006433,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.022239897999952518,
+          "test_s": 0.040501756000026035,
+          "total_s": 0.06274165399997855,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011287212500121768,
+            "new_seconds": 9.429412499883938e-05,
+            "adaptation_seconds": 0.014269744999978684,
+            "break_even_queries": 302.64650753536625,
+            "full_seconds": 4.679743749846921e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07984099899999819,
+          "test_s": 0.07318587899999329,
+          "total_s": 0.15302687799999148,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010284717187403203,
+            "new_seconds": 0.00010790214062517123,
+            "adaptation_seconds": 0.07268519399997331,
+            "break_even_queries": 1293.573614952211,
+            "full_seconds": 4.6657718749898436e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.008606441999972958,
+          "test_s": 0.07597193300000527,
+          "total_s": 0.08457837499997822,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003191495000010036,
+          "test_s": 0.05009846199993717,
+          "total_s": 0.05328995699994721,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.0328494130000081,
+          "test_s": 0.10555955999996058,
+          "total_s": 0.13840897299996868,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001681279374992073,
+            "new_seconds": 9.773612499941464e-05,
+            "adaptation_seconds": 0.02358826299996508,
+            "break_even_queries": 838.5484469978064,
+            "full_seconds": 9.277624999270984e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002918622999914078,
+          "test_s": 0.03906564999999773,
+          "total_s": 0.04198427299991181,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.00869027900000674,
+          "test_s": 0.11582998799997313,
+          "total_s": 0.12452026699997987,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.06895663999989665,
+          "test_s": 0.08131188800007294,
+          "total_s": 0.1502685279999696,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.374282812579793e-05,
+            "new_seconds": 9.837651562527583e-05,
+            "adaptation_seconds": 0.0629799839999805,
+            "break_even_queries": 1405.6531968746133,
+            "full_seconds": 4.893804687533532e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.002839493000010407,
+          "test_s": 0.035178946999963046,
+          "total_s": 0.03801843999997345,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02106138099998134,
+          "test_s": 0.045205090999957065,
+          "total_s": 0.0662664719999384,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.471725000764764e-05,
+            "new_seconds": 9.116693750144123e-05,
+            "adaptation_seconds": 0.013974811000025511,
+            "break_even_queries": 307.96106082317283,
+            "full_seconds": 4.292281250428687e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0026983699999618693,
+          "test_s": 0.03506397399996786,
+          "total_s": 0.037762343999929726,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0030903419999503967,
+          "test_s": 0.0356862920000367,
+          "total_s": 0.0387766339999871,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.0068282600000202365,
+          "test_s": 0.09664456600000904,
+          "total_s": 0.10347282600002927,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02537082600008489,
+          "test_s": 0.051178632999949514,
+          "total_s": 0.0765494590000344,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00015573368749954852,
+            "new_seconds": 9.895487499989031e-05,
+            "adaptation_seconds": 0.01861327300002813,
+            "break_even_queries": 259.2030385963777,
+            "full_seconds": 6.0405499993976264e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.09852943100008815,
+          "test_s": 0.07926438899994537,
+          "total_s": 0.17779382000003352,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010707309374957674,
+            "new_seconds": 0.0002497963437502193,
+            "adaptation_seconds": 0.09123201199997766,
+            "break_even_queries": 2359.107939284506,
+            "full_seconds": 6.840084375170363e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0022690629999715384,
+          "test_s": 0.03901408199999423,
+          "total_s": 0.04128314499996577,
+          "matches": 739,
+          "adaptation": null
+        }
+      ]
+    },
+    {
+      "seed": 24021,
+      "rows": 898,
+      "dimension": 64,
+      "test": 739,
+      "timings": [
+        {
+          "method": "screen",
+          "feedback_s": 0.008567663999997421,
+          "test_s": 0.1155760739999323,
+          "total_s": 0.12414373799992973,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.09345007299998542,
+          "test_s": 0.08604542800003401,
+          "total_s": 0.17949550100001943,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001355680937500381,
+            "new_seconds": 0.00011423121875075992,
+            "adaptation_seconds": 0.08287129500001811,
+            "break_even_queries": 1131.8704889375745,
+            "full_seconds": 6.235185937519816e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003088679000029515,
+          "test_s": 0.03826553299995794,
+          "total_s": 0.041354211999987456,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.023278294999954596,
+          "test_s": 0.039189345999943725,
+          "total_s": 0.06246764099989832,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.317368751027288e-05,
+            "new_seconds": 8.850043749220049e-05,
+            "adaptation_seconds": 0.014026598999976159,
+            "break_even_queries": 320.8481547372122,
+            "full_seconds": 4.155768749569688e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.004425055000069733,
+          "test_s": 0.04213954699991973,
+          "total_s": 0.04656460199998946,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.003127528000050006,
+          "test_s": 0.032053312000016376,
+          "total_s": 0.03518084000006638,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.009784323999951994,
+          "test_s": 0.1001296839999668,
+          "total_s": 0.1099140079999188,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07385036199991646,
+          "test_s": 0.08092204000001857,
+          "total_s": 0.15477240199993503,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.000104185140624935,
+            "new_seconds": 9.919323437479477e-05,
+            "adaptation_seconds": 0.06730994600002305,
+            "break_even_queries": 1322.5078451121958,
+            "full_seconds": 5.328945312577105e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.003482472999962738,
+          "test_s": 0.10119919700002811,
+          "total_s": 0.10468166999999085,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.022405999999932646,
+          "test_s": 0.03962963000003583,
+          "total_s": 0.06203562999996848,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010541218750148573,
+            "new_seconds": 9.075881249742679e-05,
+            "adaptation_seconds": 0.015161450999926274,
+            "break_even_queries": 292.8935393045434,
+            "full_seconds": 5.319400000303176e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.025477051999928335,
+          "test_s": 0.04377654600000369,
+          "total_s": 0.06925359799993203,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011703531250617516,
+            "new_seconds": 0.00010455650000551486,
+            "adaptation_seconds": 0.01680443899999773,
+            "break_even_queries": 337.0730332794775,
+            "full_seconds": 5.831300000380679e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.00559104399997068,
+          "test_s": 0.03791690700006711,
+          "total_s": 0.04350795100003779,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08137351099992429,
+          "test_s": 0.0806600939999953,
+          "total_s": 0.1620336049999196,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011954595312602123,
+            "new_seconds": 9.655925000018328e-05,
+            "adaptation_seconds": 0.07427455199990618,
+            "break_even_queries": 1164.4323083662098,
+            "full_seconds": 5.57598906247847e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002143933999946057,
+          "test_s": 0.028167800999995052,
+          "total_s": 0.03031173499994111,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.007045858999958909,
+          "test_s": 0.0819358790000706,
+          "total_s": 0.08898173800002951,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.008116443000062645,
+          "test_s": 0.08126477700000123,
+          "total_s": 0.08938122000006388,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.004668152000022019,
+          "test_s": 0.046070396999994045,
+          "total_s": 0.050738549000016064,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02412559300000794,
+          "test_s": 0.03967513899999631,
+          "total_s": 0.06380073200000425,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00011372156249933596,
+            "new_seconds": 0.0001229573750052282,
+            "adaptation_seconds": 0.01742038899999443,
+            "break_even_queries": 428.3732936619709,
+            "full_seconds": 6.113281250463842e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07591178100005891,
+          "test_s": 0.0849733909999486,
+          "total_s": 0.16088517200000751,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.659650000060083e-05,
+            "new_seconds": 9.725060937526564e-05,
+            "adaptation_seconds": 0.06926850100001047,
+            "break_even_queries": 1552.2086854327097,
+            "full_seconds": 5.197073437379629e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002626411000051121,
+          "test_s": 0.030543744999931732,
+          "total_s": 0.03317015599998285,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.029242171999953825,
+          "test_s": 0.04377718700004607,
+          "total_s": 0.0730193589999999,
+          "matches": 739,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001857057499989878,
+            "new_seconds": 0.00011454724999282462,
+            "adaptation_seconds": 0.0201412019999907,
+            "break_even_queries": 493.8051744046702,
+            "full_seconds": 5.654093750706579e-05,
+            "selected_execution": "full"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0022722479999401912,
+          "test_s": 0.028243213999985528,
+          "total_s": 0.03051546199992572,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08470360499995877,
+          "test_s": 0.0817862229999946,
+          "total_s": 0.16648982799995338,
+          "matches": 739,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001181347656249443,
+            "new_seconds": 0.00012240214062586574,
+            "adaptation_seconds": 0.07642617800001972,
+            "break_even_queries": 1207.540442540296,
+            "full_seconds": 5.484398437438642e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.006980829999974958,
+          "test_s": 0.0776695340000515,
+          "total_s": 0.08465036400002646,
+          "matches": 739,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0027714309999282705,
+          "test_s": 0.040277087000049505,
+          "total_s": 0.043048517999977776,
+          "matches": 739,
+          "adaptation": null
+        }
+      ]
+    }
+  ],
+  "wdbc": [
+    {
+      "seed": 24019,
+      "rows": 284,
+      "dimension": 30,
+      "test": 125,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.0024240170000666694,
+          "test_s": 0.004819931000042743,
+          "total_s": 0.0072439480001094125,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0018970920000356273,
+          "test_s": 0.003549674999931085,
+          "total_s": 0.005446766999966712,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.014178318000062973,
+          "test_s": 0.01096788499989998,
+          "total_s": 0.025146202999962952,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 6.050687500191998e-05,
+            "new_seconds": 6.488474999599703e-05,
+            "adaptation_seconds": 0.009359238000001824,
+            "break_even_queries": 557.753192226803,
+            "full_seconds": 3.5897875008572555e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004815894999978809,
+          "test_s": 0.009485908999977255,
+          "total_s": 0.014301803999956064,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.05101172999991377,
+          "test_s": 0.012733979000017825,
+          "total_s": 0.0637457089999316,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 7.172460937354685e-05,
+            "new_seconds": 7.007146875004366e-05,
+            "adaptation_seconds": 0.045567688000005546,
+            "break_even_queries": 1241.4445568597087,
+            "full_seconds": 3.5019234374544794e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.053678272999945875,
+          "test_s": 0.008404408000046715,
+          "total_s": 0.06208268099999259,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 6.409762499970384e-05,
+            "new_seconds": 7.594284374867755e-05,
+            "adaptation_seconds": 0.04847789799998736,
+            "break_even_queries": 2094.920386482159,
+            "full_seconds": 4.095693750016949e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0022036939999452443,
+          "test_s": 0.0030445830000189744,
+          "total_s": 0.005248276999964219,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.014293903000066166,
+          "test_s": 0.009432898999989447,
+          "total_s": 0.023726802000055613,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 6.234962500428765e-05,
+            "new_seconds": 7.350456249355375e-05,
+            "adaptation_seconds": 0.009989419000021371,
+            "break_even_queries": 523.2116800627483,
+            "full_seconds": 4.03708750056353e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0030058639999879233,
+          "test_s": 0.0055869479999728355,
+          "total_s": 0.008592811999960759,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.005612605999999687,
+          "test_s": 0.008629417999941325,
+          "total_s": 0.014242023999941011,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004303681999999753,
+          "test_s": 0.008920495999973355,
+          "total_s": 0.013224177999973108,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0023595089999162155,
+          "test_s": 0.004051983000067594,
+          "total_s": 0.006411491999983809,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.014031516000045485,
+          "test_s": 0.009483235999937278,
+          "total_s": 0.023514751999982764,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 6.0692187503263995e-05,
+            "new_seconds": 6.518143750611216e-05,
+            "adaptation_seconds": 0.009567702000026657,
+            "break_even_queries": 495.2739410476294,
+            "full_seconds": 3.4773062495219165e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.06271110900001986,
+          "test_s": 0.009740011999952003,
+          "total_s": 0.07245112099997186,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 9.8000484374694e-05,
+            "new_seconds": 6.790540625090102e-05,
+            "adaptation_seconds": 0.05840852799997265,
+            "break_even_queries": 1066.0773312471931,
+            "full_seconds": 4.321221875080994e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0014973789999430664,
+          "test_s": 0.003031423000038558,
+          "total_s": 0.004528801999981624,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0024079519999986587,
+          "test_s": 0.0047468809999600126,
+          "total_s": 0.007154832999958671,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.017983827999955793,
+          "test_s": 0.009701074000076915,
+          "total_s": 0.027684902000032707,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 8.801906250255342e-05,
+            "new_seconds": 7.334125000113545e-05,
+            "adaptation_seconds": 0.012308597000014743,
+            "break_even_queries": 418.75768562450315,
+            "full_seconds": 5.0554375000899654e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0020040829999743437,
+          "test_s": 0.0035122580000006565,
+          "total_s": 0.005516340999975,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.05466233699996792,
+          "test_s": 0.008277677000023687,
+          "total_s": 0.0629400139999916,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 7.592845312487384e-05,
+            "new_seconds": 7.858073437461144e-05,
+            "adaptation_seconds": 0.05016229900002145,
+            "break_even_queries": 1612.7711733850838,
+            "full_seconds": 4.482528125038243e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004987214000038875,
+          "test_s": 0.008693883999967511,
+          "total_s": 0.013681098000006386,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004840902000069036,
+          "test_s": 0.010832230000005438,
+          "total_s": 0.015673132000074474,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.014574835999951574,
+          "test_s": 0.008043354000051295,
+          "total_s": 0.02261819000000287,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 7.755574999634973e-05,
+            "new_seconds": 6.69891875020312e-05,
+            "adaptation_seconds": 0.009707654000067123,
+            "break_even_queries": 300.837621497947,
+            "full_seconds": 3.8023624995275895e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.00162811600000623,
+          "test_s": 0.0037397809999220044,
+          "total_s": 0.0053678969999282344,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.00295479700002943,
+          "test_s": 0.005309169000042857,
+          "total_s": 0.008263966000072287,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.04957338099995923,
+          "test_s": 0.00788187000000562,
+          "total_s": 0.057455250999964846,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 6,
+            "old_seconds": 6.595746874893393e-05,
+            "new_seconds": 6.365085937609649e-05,
+            "adaptation_seconds": 0.045239032000040424,
+            "break_even_queries": 1613.882109039624,
+            "full_seconds": 3.792628124976716e-05,
+            "selected_execution": "screen"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 24020,
+      "rows": 284,
+      "dimension": 30,
+      "test": 125,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.0025227859999858993,
+          "test_s": 0.005303759999947033,
+          "total_s": 0.007826545999932932,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.014397858999927848,
+          "test_s": 0.009009700999968118,
+          "total_s": 0.023407559999895966,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 7.30828124915206e-05,
+            "new_seconds": 6.264200000316578e-05,
+            "adaptation_seconds": 0.009357525999917016,
+            "break_even_queries": 289.62710716954496,
+            "full_seconds": 3.079331250432915e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0018554690000200935,
+          "test_s": 0.0030856250000397267,
+          "total_s": 0.00494109400005982,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004931528999918555,
+          "test_s": 0.009304386000053455,
+          "total_s": 0.01423591499997201,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.05585025899995344,
+          "test_s": 0.009213858999942204,
+          "total_s": 0.06506411799989564,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 7.789078124886828e-05,
+            "new_seconds": 7.564223437483975e-05,
+            "adaptation_seconds": 0.04779817299993283,
+            "break_even_queries": 1296.7276941994792,
+            "full_seconds": 4.103017187517821e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004805379000003995,
+          "test_s": 0.015613924000035695,
+          "total_s": 0.02041930300003969,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0018119030000889325,
+          "test_s": 0.0031980649999923116,
+          "total_s": 0.005009968000081244,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.047260863000019526,
+          "test_s": 0.008436515999960648,
+          "total_s": 0.055697378999980174,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 6.561851562381094e-05,
+            "new_seconds": 6.48389062511967e-05,
+            "adaptation_seconds": 0.04262948600000982,
+            "break_even_queries": 1376.6087442407486,
+            "full_seconds": 3.465148437520327e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0024870910000345248,
+          "test_s": 0.010335000999930344,
+          "total_s": 0.012822091999964869,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.012523241000053531,
+          "test_s": 0.008463897999945402,
+          "total_s": 0.020987138999998933,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 6.708562500534754e-05,
+            "new_seconds": 5.280837499554991e-05,
+            "adaptation_seconds": 0.008619803000101456,
+            "break_even_queries": 293.9968194876639,
+            "full_seconds": 3.05548125041355e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.05177937799999199,
+          "test_s": 0.009785570999952142,
+          "total_s": 0.061564948999944136,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 7.197764062460976e-05,
+            "new_seconds": 6.343537500086427e-05,
+            "adaptation_seconds": 0.0473124000000098,
+            "break_even_queries": 1351.022304033947,
+            "full_seconds": 3.695793750146947e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.00458540699992227,
+          "test_s": 0.00898673700010022,
+          "total_s": 0.01357214400002249,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.002564298999914172,
+          "test_s": 0.005793498999992153,
+          "total_s": 0.008357797999906325,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.0137226299999611,
+          "test_s": 0.008438589999968826,
+          "total_s": 0.022161219999929926,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 6.141643749657533e-05,
+            "new_seconds": 6.315906249909631e-05,
+            "adaptation_seconds": 0.009372948999953223,
+            "break_even_queries": 343.9929901774421,
+            "full_seconds": 3.181293750031955e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0017057530000101906,
+          "test_s": 0.003151082999920618,
+          "total_s": 0.004856835999930809,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004818268000008175,
+          "test_s": 0.010367179000013493,
+          "total_s": 0.015185447000021668,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.0613955439999927,
+          "test_s": 0.010669245000030969,
+          "total_s": 0.07206478900002367,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.311562499902948e-05,
+            "new_seconds": 8.363631249963532e-05,
+            "adaptation_seconds": 0.05474255800004357,
+            "break_even_queries": 1307.5181737677992,
+            "full_seconds": 5.1248093749123314e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0025248080000892514,
+          "test_s": 0.004734411999947952,
+          "total_s": 0.007259220000037203,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.019711484000026758,
+          "test_s": 0.01316348700004255,
+          "total_s": 0.03287497100006931,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.961143749848134e-05,
+            "new_seconds": 6.838193750269284e-05,
+            "adaptation_seconds": 0.012763052999957836,
+            "break_even_queries": 323.3751940293896,
+            "full_seconds": 5.704849999688122e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.001993546999983664,
+          "test_s": 0.0035202000000253975,
+          "total_s": 0.005513747000009062,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0027320010000266848,
+          "test_s": 0.005794209999976374,
+          "total_s": 0.008526211000003059,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004321559000004527,
+          "test_s": 0.010516444000018055,
+          "total_s": 0.014838003000022582,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.015897851999966406,
+          "test_s": 0.00999349500000335,
+          "total_s": 0.025891346999969755,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 7.138831249875466e-05,
+            "new_seconds": 6.727343750156933e-05,
+            "adaptation_seconds": 0.010627641000041876,
+            "break_even_queries": 1280.8244669913863,
+            "full_seconds": 5.111831250559362e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.057662583000023915,
+          "test_s": 0.013345711999932064,
+          "total_s": 0.07100829499995598,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 8.892617187505891e-05,
+            "new_seconds": 7.533693750083614e-05,
+            "adaptation_seconds": 0.050834683999937624,
+            "break_even_queries": 929.9717774557056,
+            "full_seconds": 3.426356250102458e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.002242193000029147,
+          "test_s": 0.00607333099992502,
+          "total_s": 0.008315523999954166,
+          "matches": 125,
+          "adaptation": null
+        }
+      ]
+    },
+    {
+      "seed": 24021,
+      "rows": 284,
+      "dimension": 30,
+      "test": 125,
+      "timings": [
+        {
+          "method": "screen",
+          "feedback_s": 0.004999522000048273,
+          "test_s": 0.014178357999981017,
+          "total_s": 0.01917788000002929,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.07682445900002222,
+          "test_s": 0.011662322000006498,
+          "total_s": 0.08848678100002871,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00010251807812444724,
+            "new_seconds": 9.29386406252064e-05,
+            "adaptation_seconds": 0.07072275400003036,
+            "break_even_queries": 1240.2146156952338,
+            "full_seconds": 4.549346875037941e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.002731130000029225,
+          "test_s": 0.008763680000015484,
+          "total_s": 0.011494810000044708,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.02823235800008206,
+          "test_s": 0.011171671999932187,
+          "total_s": 0.039404030000014245,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001028776874960613,
+            "new_seconds": 6.38606875043024e-05,
+            "adaptation_seconds": 0.015163112999971418,
+            "break_even_queries": null,
+            "full_seconds": 8.040562500610804e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0016594329999861657,
+          "test_s": 0.0033517759999313057,
+          "total_s": 0.005011208999917471,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0019469769999886921,
+          "test_s": 0.004311895000000732,
+          "total_s": 0.006258871999989424,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.008177665999937744,
+          "test_s": 0.008702808000066398,
+          "total_s": 0.016880474000004142,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.05405701400002272,
+          "test_s": 0.012074884999947244,
+          "total_s": 0.06613189899996996,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 7.597570312611879e-05,
+            "new_seconds": 6.936964062553841e-05,
+            "adaptation_seconds": 0.049236663000101544,
+            "break_even_queries": 1511.8676488632925,
+            "full_seconds": 4.340892187570944e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0034320070000148917,
+          "test_s": 0.007355535999977292,
+          "total_s": 0.010787542999992183,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.026618192999990242,
+          "test_s": 0.013184459000058268,
+          "total_s": 0.03980265200004851,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0001758778124951732,
+            "new_seconds": 8.528493749793142e-05,
+            "adaptation_seconds": 0.020440685000039593,
+            "break_even_queries": 306.8106607422676,
+            "full_seconds": 5.973068749653976e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.024026784000056978,
+          "test_s": 0.01463577799995619,
+          "total_s": 0.03866256200001317,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 8.835387500027991e-05,
+            "new_seconds": 9.962399999352556e-05,
+            "adaptation_seconds": 0.013276095999913196,
+            "break_even_queries": 422.4541203100988,
+            "full_seconds": 3.615512499521856e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0031440320000228894,
+          "test_s": 0.004465607000042837,
+          "total_s": 0.007609639000065727,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.06798380200007159,
+          "test_s": 0.009026337000022977,
+          "total_s": 0.07701013900009457,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.955971875008629e-05,
+            "new_seconds": 9.60373750000798e-05,
+            "adaptation_seconds": 0.05883701499999461,
+            "break_even_queries": 1142.007567323208,
+            "full_seconds": 4.8039031248947595e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0016609960000550927,
+          "test_s": 0.003976308000005702,
+          "total_s": 0.005637304000060794,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.007215083999994931,
+          "test_s": 0.011165201999915553,
+          "total_s": 0.018380285999910484,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004521891000081268,
+          "test_s": 0.009781344999964858,
+          "total_s": 0.014303236000046127,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.0029608059999191028,
+          "test_s": 0.005133234000027187,
+          "total_s": 0.00809403999994629,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.01821993399994426,
+          "test_s": 0.009986655000034261,
+          "total_s": 0.02820658899997852,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.966412500261868e-05,
+            "new_seconds": 7.801831250020541e-05,
+            "adaptation_seconds": 0.012868011000023216,
+            "break_even_queries": 308.72143306234824,
+            "full_seconds": 4.5143750007525796e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.08081839300007232,
+          "test_s": 0.020990864999930636,
+          "total_s": 0.10180925800000296,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00012756868749974615,
+            "new_seconds": 0.000123101171874751,
+            "adaptation_seconds": 0.07589587799998299,
+            "break_even_queries": 1225.0310188476822,
+            "full_seconds": 6.561443749930618e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.0016538749999881475,
+          "test_s": 0.0030752789999723973,
+          "total_s": 0.004729153999960545,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.016547792000096706,
+          "test_s": 0.007492131999924823,
+          "total_s": 0.02403992400002153,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 9.100481249646464e-05,
+            "new_seconds": 6.842624999592317e-05,
+            "adaptation_seconds": 0.010378216000049179,
+            "break_even_queries": 184.44833270878857,
+            "full_seconds": 3.254593750057211e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.001515496000024541,
+          "test_s": 0.002706913999986682,
+          "total_s": 0.004222410000011223,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.04990080400000352,
+          "test_s": 0.009282493000000613,
+          "total_s": 0.05918329700000413,
+          "matches": 125,
+          "adaptation": {
+            "accepted": false,
+            "reason": "measured cost gate rejected",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 6.25858125005152e-05,
+            "new_seconds": 6.600174999960018e-05,
+            "adaptation_seconds": 0.045342778999952316,
+            "break_even_queries": 1607.398543101855,
+            "full_seconds": 3.437701562525319e-05,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.004569693999997071,
+          "test_s": 0.010109940000006645,
+          "total_s": 0.014679634000003716,
+          "matches": 125,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.002811431000054654,
+          "test_s": 0.004312524999932066,
+          "total_s": 0.00712395599998672,
+          "matches": 125,
+          "adaptation": null
+        }
+      ]
+    }
+  ],
+  "synthetic_shift": [
+    {
+      "seed": 24019,
+      "rows": 8192,
+      "dimension": 192,
+      "test": 1024,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.025381757999980437,
+          "test_s": 0.5324980000000323,
+          "total_s": 0.5578797580000128,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.01822736500002975,
+          "test_s": 0.40330217999996876,
+          "total_s": 0.4215295449999985,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.1232546869999851,
+          "test_s": 0.1826362340000287,
+          "total_s": 0.3058909210000138,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0007425970625050127,
+            "new_seconds": 0.00018396506249729327,
+            "adaptation_seconds": 0.08652297899993755,
+            "break_even_queries": 195.1953061784161,
+            "full_seconds": 0.0004726210000001174,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.043676054000002296,
+          "test_s": 0.6152023229999486,
+          "total_s": 0.6588783769999509,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.34689659800005757,
+          "test_s": 0.18825986699994246,
+          "total_s": 0.535156465,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005732589687497125,
+            "new_seconds": 0.00019873009375004358,
+            "adaptation_seconds": 0.31164808599999105,
+            "break_even_queries": 832.1069663861473,
+            "full_seconds": 0.00044174793750073604,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.40258731200003695,
+          "test_s": 0.1939687279999589,
+          "total_s": 0.5965560399999958,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006214114531246651,
+            "new_seconds": 0.00019705725000029872,
+            "adaptation_seconds": 0.35994144200003575,
+            "break_even_queries": 848.2099136756918,
+            "full_seconds": 0.0005278580625009965,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.019861610999896584,
+          "test_s": 0.3569918860000598,
+          "total_s": 0.3768534969999564,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.1031832599999234,
+          "test_s": 0.18965699500006394,
+          "total_s": 0.29284025499998734,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005520502500075963,
+            "new_seconds": 0.00019999918750102097,
+            "adaptation_seconds": 0.06642863599995508,
+            "break_even_queries": 204.7979948291806,
+            "full_seconds": 0.0004411160625039656,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.027488334999929975,
+          "test_s": 0.42501392700000906,
+          "total_s": 0.45250226199993904,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.041899473999933434,
+          "test_s": 0.6577105860000074,
+          "total_s": 0.6996100599999409,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.04047587700006261,
+          "test_s": 0.7999474030000329,
+          "total_s": 0.8404232800000955,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.029897239999968406,
+          "test_s": 0.5032105550000097,
+          "total_s": 0.5331077949999781,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.132790436999926,
+          "test_s": 0.21211837700002434,
+          "total_s": 0.3449088139999503,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006948963750090797,
+            "new_seconds": 0.0002307574999989015,
+            "adaptation_seconds": 0.07924996700000975,
+            "break_even_queries": 192.20232303275398,
+            "full_seconds": 0.00048657024999698706,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.4233366070000102,
+          "test_s": 0.2124042880000161,
+          "total_s": 0.6357408950000263,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006746298437505516,
+            "new_seconds": 0.00026599499999946374,
+            "adaptation_seconds": 0.38754162000009273,
+            "break_even_queries": 948.3812404312648,
+            "full_seconds": 0.0005431202343739727,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.022302253000020755,
+          "test_s": 0.4007939369998894,
+          "total_s": 0.42309618999991017,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.03586238699995192,
+          "test_s": 0.5098670869999751,
+          "total_s": 0.545729473999927,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.11003971300010562,
+          "test_s": 0.21209339899996849,
+          "total_s": 0.3221331120000741,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006376369374976321,
+            "new_seconds": 0.0001872536875069386,
+            "adaptation_seconds": 0.07077648599999975,
+            "break_even_queries": 163.28017505971715,
+            "full_seconds": 0.000471422999993365,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.02329155500001434,
+          "test_s": 0.4003583850000041,
+          "total_s": 0.42364994000001843,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.40715200199997525,
+          "test_s": 0.22270755100009865,
+          "total_s": 0.6298595530000739,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.000712502921874858,
+            "new_seconds": 0.00019945415625066687,
+            "adaptation_seconds": 0.36237407499993424,
+            "break_even_queries": 706.3150703794378,
+            "full_seconds": 0.00048035648437583234,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.04820265300008941,
+          "test_s": 0.7009613389999458,
+          "total_s": 0.7491639920000353,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.04283568699997886,
+          "test_s": 0.6918215020000389,
+          "total_s": 0.7346571890000178,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.10587958199994318,
+          "test_s": 0.1921289040000147,
+          "total_s": 0.2980084859999579,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005210503749992768,
+            "new_seconds": 0.00018503975000072614,
+            "adaptation_seconds": 0.05979365799998959,
+            "break_even_queries": 196.1848434427786,
+            "full_seconds": 0.00036815162499692633,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.021526001000097494,
+          "test_s": 0.3780047549998926,
+          "total_s": 0.3995307559999901,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.03760814700001447,
+          "test_s": 0.47349191499995413,
+          "total_s": 0.5111000619999686,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.3367061259999673,
+          "test_s": 0.19294459399998232,
+          "total_s": 0.5296507199999496,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005653708281254666,
+            "new_seconds": 0.00018664404687385172,
+            "adaptation_seconds": 0.30261474899998575,
+            "break_even_queries": 799.031819191412,
+            "full_seconds": 0.0004536557343755021,
+            "selected_execution": "screen"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 24020,
+      "rows": 8192,
+      "dimension": 192,
+      "test": 1024,
+      "timings": [
+        {
+          "method": "full",
+          "feedback_s": 0.02584849199990913,
+          "test_s": 0.39443589000006796,
+          "total_s": 0.4202843819999771,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.09204845800002204,
+          "test_s": 0.17525976599995374,
+          "total_s": 0.2673082239999758,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005153756249995922,
+            "new_seconds": 0.00019531468750955128,
+            "adaptation_seconds": 0.059863697999958276,
+            "break_even_queries": 187.99545428892608,
+            "full_seconds": 0.0003528754374997334,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.028041690999998536,
+          "test_s": 0.34534439599997313,
+          "total_s": 0.37338608699997167,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.039022234999947614,
+          "test_s": 0.7131726689999596,
+          "total_s": 0.7521949039999072,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.2939500990000852,
+          "test_s": 0.16962913299994398,
+          "total_s": 0.46357923200002915,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0004792396406241295,
+            "new_seconds": 0.00016051274999995258,
+            "adaptation_seconds": 0.2600519439999971,
+            "break_even_queries": 815.9083894387634,
+            "full_seconds": 0.0003565647500014535,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.031219913999962046,
+          "test_s": 0.5055759130000297,
+          "total_s": 0.5367958269999917,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.017634261000011975,
+          "test_s": 0.3042730010000696,
+          "total_s": 0.3219072620000816,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.2971527409999908,
+          "test_s": 0.17235911099999157,
+          "total_s": 0.46951185199998235,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0004989961718742109,
+            "new_seconds": 0.00016507181249991731,
+            "adaptation_seconds": 0.2654684350000025,
+            "break_even_queries": 794.99571548909,
+            "full_seconds": 0.00036652821875016173,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.02381324099997073,
+          "test_s": 0.38622859999998127,
+          "total_s": 0.410041840999952,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.11393617100009124,
+          "test_s": 0.18297673699998995,
+          "total_s": 0.2969129080000812,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006396698749995267,
+            "new_seconds": 0.00019732018749607505,
+            "adaptation_seconds": 0.07298235300004308,
+            "break_even_queries": 174.63271871139446,
+            "full_seconds": 0.0003881573750064149,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.29271124599995346,
+          "test_s": 0.17096558900004766,
+          "total_s": 0.4636768350000011,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005083971406243393,
+            "new_seconds": 0.00015690920312572132,
+            "adaptation_seconds": 0.2607058060000327,
+            "break_even_queries": 741.7204921891744,
+            "full_seconds": 0.00034699484375089185,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.031198732999996537,
+          "test_s": 0.516437036999946,
+          "total_s": 0.5476357699999426,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.08088150800006133,
+          "test_s": 0.4004121859999259,
+          "total_s": 0.4812936939999872,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.08723343999997724,
+          "test_s": 0.16977937000001475,
+          "total_s": 0.257012809999992,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.00048101312500392623,
+            "new_seconds": 0.00016636468750164113,
+            "adaptation_seconds": 0.055754163999949924,
+            "break_even_queries": 189.7129304720333,
+            "full_seconds": 0.00037244931249347246,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.022109331000024213,
+          "test_s": 0.35228955900004166,
+          "total_s": 0.3743988900000659,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.03752533600004426,
+          "test_s": 0.5365684949999832,
+          "total_s": 0.5740938310000274,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.32344432100001086,
+          "test_s": 0.18452093700000205,
+          "total_s": 0.5079652580000129,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0004817689375009593,
+            "new_seconds": 0.00018743679687638348,
+            "adaptation_seconds": 0.2878549050000174,
+            "break_even_queries": 977.9934477736151,
+            "full_seconds": 0.0004103659062515419,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.028171275999966383,
+          "test_s": 0.36528117000000293,
+          "total_s": 0.3934524459999693,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.0897938029999068,
+          "test_s": 0.16752742200003468,
+          "total_s": 0.2573212249999415,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0004954549375000283,
+            "new_seconds": 0.00016296137498983398,
+            "adaptation_seconds": 0.05596712499993828,
+            "break_even_queries": 178.70087179124351,
+            "full_seconds": 0.0003518958125070526,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.017210942000019713,
+          "test_s": 0.3332625310000594,
+          "total_s": 0.35047347300007914,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.026047272000027988,
+          "test_s": 0.3603459060000205,
+          "total_s": 0.38639317800004847,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.03069556300010845,
+          "test_s": 0.5346171919999279,
+          "total_s": 0.5653127550000363,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.0949864259999913,
+          "test_s": 0.22702032600000166,
+          "total_s": 0.32200675199999296,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005446265625010938,
+            "new_seconds": 0.00017954650000007177,
+            "adaptation_seconds": 0.06487052599993604,
+            "break_even_queries": 240.00209403397804,
+            "full_seconds": 0.0003662098749970255,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.3702692040000102,
+          "test_s": 0.19509946499999842,
+          "total_s": 0.5653686690000086,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.000545333874999443,
+            "new_seconds": 0.00020287415624942184,
+            "adaptation_seconds": 0.34039973700009796,
+            "break_even_queries": 993.984747293953,
+            "full_seconds": 0.000479455281251262,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.018553628000063327,
+          "test_s": 0.3332078949999868,
+          "total_s": 0.35176152300005015,
+          "matches": 1024,
+          "adaptation": null
+        }
+      ]
+    },
+    {
+      "seed": 24021,
+      "rows": 8192,
+      "dimension": 192,
+      "test": 1024,
+      "timings": [
+        {
+          "method": "screen",
+          "feedback_s": 0.03179187799992178,
+          "test_s": 0.6636919290000378,
+          "total_s": 0.6954838069999596,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.382985819000055,
+          "test_s": 0.19339841799990154,
+          "total_s": 0.5763842369999566,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006299388437511766,
+            "new_seconds": 0.00020004879687540722,
+            "adaptation_seconds": 0.3467073030000165,
+            "break_even_queries": 806.5022801056122,
+            "full_seconds": 0.0004784217031250648,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.027843430999951124,
+          "test_s": 0.46290726400002313,
+          "total_s": 0.49075069499997426,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.1079721950000021,
+          "test_s": 0.1849986469999294,
+          "total_s": 0.2929708419999315,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.000598035187493906,
+            "new_seconds": 0.0002111172499965619,
+            "adaptation_seconds": 0.06917112299993278,
+            "break_even_queries": 189.7589521618079,
+            "full_seconds": 0.00044307274999511037,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.019657443000028252,
+          "test_s": 0.3862872380000226,
+          "total_s": 0.4059446810000509,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.017317343000058827,
+          "test_s": 0.39558312099995874,
+          "total_s": 0.41290046400001756,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.0362162310000258,
+          "test_s": 0.6088699309999583,
+          "total_s": 0.6450861619999841,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.294865370000025,
+          "test_s": 0.1751729750000095,
+          "total_s": 0.4700383450000345,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0004801478906255596,
+            "new_seconds": 0.00015940357812560535,
+            "adaptation_seconds": 0.26154351399998177,
+            "break_even_queries": 815.4268175839254,
+            "full_seconds": 0.0003508406562495736,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.02666359200009083,
+          "test_s": 0.4291532400000051,
+          "total_s": 0.45581683200009593,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.10657793100006074,
+          "test_s": 0.19839339399993605,
+          "total_s": 0.3049713249999968,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0006221409374944642,
+            "new_seconds": 0.00019042599999608,
+            "adaptation_seconds": 0.07030535399997007,
+            "break_even_queries": 187.05041629134757,
+            "full_seconds": 0.0004086971250032434,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.12670884800002113,
+          "test_s": 0.2082141479999109,
+          "total_s": 0.334922995999932,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0007558069999973327,
+            "new_seconds": 0.0002026476250023279,
+            "adaptation_seconds": 0.0835260379999454,
+            "break_even_queries": 227.16374998708213,
+            "full_seconds": 0.0005716533750046437,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.02689844600001834,
+          "test_s": 0.4672321179999699,
+          "total_s": 0.4941305639999882,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.32971123400000124,
+          "test_s": 0.18634736199999224,
+          "total_s": 0.5160585959999935,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005483125937484346,
+            "new_seconds": 0.0001633412499995046,
+            "adaptation_seconds": 0.2906975030000467,
+            "break_even_queries": 755.1146539094956,
+            "full_seconds": 0.000435439828125439,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.021608806000017466,
+          "test_s": 0.3615826420000303,
+          "total_s": 0.3831914480000478,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.03404278300001806,
+          "test_s": 0.5970437260000381,
+          "total_s": 0.6310865090000561,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.03644528699999228,
+          "test_s": 0.7252566780000507,
+          "total_s": 0.761701965000043,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.027010935000021163,
+          "test_s": 0.460941858999945,
+          "total_s": 0.48795279399996616,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.10368464200007566,
+          "test_s": 0.22145158699993317,
+          "total_s": 0.3251362290000088,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005952404375051401,
+            "new_seconds": 0.0001537350624971623,
+            "adaptation_seconds": 0.06670910499997262,
+            "break_even_queries": 199.40122037680064,
+            "full_seconds": 0.0003742614374928621,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.3242531409999856,
+          "test_s": 0.17484843599993383,
+          "total_s": 0.4991015769999194,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005481617500002756,
+            "new_seconds": 0.00017847282812333276,
+            "adaptation_seconds": 0.29199347799999487,
+            "break_even_queries": 789.8356177878379,
+            "full_seconds": 0.0003868116249989839,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.022063371999934134,
+          "test_s": 0.3339226770000323,
+          "total_s": 0.35598604899996644,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "tuned",
+          "feedback_s": 0.10069393599997056,
+          "test_s": 0.16449006999994253,
+          "total_s": 0.2651840059999131,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005056176875015694,
+            "new_seconds": 0.0001983310625064405,
+            "adaptation_seconds": 0.06470732999991924,
+            "break_even_queries": 237.5237921351747,
+            "full_seconds": 0.00043876687500699063,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "batch",
+          "feedback_s": 0.016195670999991307,
+          "test_s": 0.31234327499998926,
+          "total_s": 0.32853894599998057,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "original",
+          "feedback_s": 0.3622082859999409,
+          "test_s": 0.1881885190000503,
+          "total_s": 0.5503968049999912,
+          "matches": 1024,
+          "adaptation": {
+            "accepted": true,
+            "reason": "measured cost gate passed",
+            "old_rank": 4,
+            "new_rank": 8,
+            "old_seconds": 0.0005531323593750415,
+            "new_seconds": 0.00020067960937453222,
+            "adaptation_seconds": 0.3239987669999209,
+            "break_even_queries": 919.2686594144968,
+            "full_seconds": 0.00045589115624977694,
+            "selected_execution": "screen"
+          }
+        },
+        {
+          "method": "screen",
+          "feedback_s": 0.033778444000063246,
+          "test_s": 0.5460801929999661,
+          "total_s": 0.5798586370000294,
+          "matches": 1024,
+          "adaptation": null
+        },
+        {
+          "method": "full",
+          "feedback_s": 0.026522559,
+          "test_s": 0.4546018810000305,
+          "total_s": 0.4811244400000305,
+          "matches": 1024,
+          "adaptation": null
+        }
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "dataset": "diabetes",
+      "train": 100,
+      "validation": 40,
+      "test": 302,
+      "methods": [
+        {
+          "refinement": false,
+          "seconds": 0.16499383099994702,
+          "nrmse": 0.8601493930157226,
+          "expression": "161.079981041 +412.247235925*(cos((x0/x2))*((x1+x2)+x2))",
+          "seed_candidates": 582,
+          "observed_splits": 0
+        },
+        {
+          "refinement": true,
+          "seconds": 0.18649080800003048,
+          "nrmse": 0.8601493930157226,
+          "expression": "161.079981041 +412.247235925*(cos((x0/x2))*((x1+x2)+x2))",
+          "seed_candidates": 583,
+          "observed_splits": 1
+        }
+      ]
+    },
+    {
+      "dataset": "linnerud",
+      "train": 10,
+      "validation": 5,
+      "test": 5,
+      "methods": [
+        {
+          "refinement": false,
+          "seconds": 0.16450022599997283,
+          "nrmse": 0.991111105424927,
+          "expression": "56.8886621628 -6.36983202248*cos(((x2/x0)/sin(x1)))",
+          "seed_candidates": 672,
+          "observed_splits": 0
+        },
+        {
+          "refinement": true,
+          "seconds": 0.18839923300004102,
+          "nrmse": 0.991111105424927,
+          "expression": "56.8886621628 -6.36983202248*cos(((x2/x0)/sin(x1)))",
+          "seed_candidates": 674,
+          "observed_splits": 2
+        }
+      ]
+    }
+  ]
+}

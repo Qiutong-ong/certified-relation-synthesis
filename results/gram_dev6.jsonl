@@ -1,0 +1,2 @@
+{"batch": null, "seconds": 0.5049930640000184, "peak_MiB": 525.21484375, "initial_peak_MiB": 141.515625, "gram_trace": 33548336.0, "cross_norm": 64986.04296875}
+{"batch": 8192, "seconds": 0.5159696819999908, "peak_MiB": 204.53515625, "initial_peak_MiB": 141.5234375, "gram_trace": 33548335.45263672, "cross_norm": 64986.048342158065}
