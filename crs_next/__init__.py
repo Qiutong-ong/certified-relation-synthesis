@@ -7,6 +7,7 @@ from .certificate import Evidence, Obligation, compose, audit_fixed_policy
 from .certified_wide import CertifiedWide, Receipt
 from .certified_argmax import CertifiedArgmax, DecisionReceipt
 from .adaptive_argmax import AdaptiveArgmax, Adaptation
+from .native_argmax import NativeCoordinateArgmax, NativeFullArgmax, TimedCoordinateArgmax
 from .coordinate_argmax import CoordinateArgmax, LearnedPrefixArgmax, coordinate_order
 from .frontier import FrontierPlanner, Replay, frontier
 from .grid import Grid
@@ -27,6 +28,9 @@ __all__ = [
     "CertifiedWide",
     "CertifiedArgmax",
     "CoordinateArgmax",
+    "NativeCoordinateArgmax",
+    "NativeFullArgmax",
+    "TimedCoordinateArgmax",
     "LearnedPrefixArgmax",
     "coordinate_order",
     "DecisionReceipt",

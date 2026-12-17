@@ -1,0 +1,15 @@
+test_certificate_admission (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_certificate_admission) ... ok
+test_certificate_scope_and_fallback (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_certificate_scope_and_fallback) ... ok
+test_directional_compile (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_directional_compile) ... ok
+test_disjoint_environments (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_disjoint_environments) ... ok
+test_fused_residual_equivalence (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_fused_residual_equivalence) ... ok
+test_gain_identity (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_gain_identity) ... ok
+test_nonlinear_transfer (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_nonlinear_transfer) ... ok
+test_quadratic_anchor_fallback (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_quadratic_anchor_fallback) ... ok
+test_shared_compile (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_shared_compile) ... ok
+test_source_psd (crs_v05.test_predictiveledger.PredictiveLedgerTests.test_source_psd) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.115s
+
+OK

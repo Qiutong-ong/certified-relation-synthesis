@@ -1,0 +1,3362 @@
+[
+  {
+    "seed": 0,
+    "k": 0,
+    "rmse": [
+      1.056629511180259,
+      2.027853676337717,
+      1.056629511180259,
+      1.056629511180259,
+      1.056629511180259,
+      1.056629511180259
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-0-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 0,
+    "k": 3,
+    "rmse": [
+      1.060283866562436,
+      1.7635661209635223,
+      1.059631304442063,
+      0.9329079393461541,
+      0.9332335188844864,
+      0.9332335188844864
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.22720960579520824,
+      "worst_group_gain": 0.2272096057952082,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-0-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 0,
+    "k": 6,
+    "rmse": [
+      1.0633762495423589,
+      1.4484118929721275,
+      1.0521646125492266,
+      0.785788324173808,
+      0.785788324173808,
+      0.785788324173808
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.49946779370027183,
+      "worst_group_gain": 0.4994677937002718,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-0-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 0,
+    "k": 12,
+    "rmse": [
+      1.0602422407067065,
+      0.35327806448205396,
+      0.35327806448205396,
+      0.35327806448205396,
+      0.35327806448205396,
+      0.35327806448205396
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.9861327321516413,
+      "worst_group_gain": 0.9861327321516413,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-0-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 1,
+    "k": 0,
+    "rmse": [
+      1.0558521682815303,
+      2.0211429506477505,
+      1.0558521682815303,
+      1.0558521682815303,
+      1.0558521682815303,
+      1.0558521682815303
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-1-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 1,
+    "k": 3,
+    "rmse": [
+      1.0550137001083777,
+      1.7564214095503106,
+      1.0550137001083777,
+      0.9303141009994467,
+      0.9303223630013032,
+      0.9303223630013032
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.22927970313902118,
+      "worst_group_gain": 0.2292797031390211,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-1-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 1,
+    "k": 6,
+    "rmse": [
+      1.0535872373909623,
+      1.4448204069451094,
+      1.037441941559438,
+      0.7822135814093877,
+      0.7822135814093877,
+      0.7822135814093877
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.4704911518450444,
+      "worst_group_gain": 0.47049115184504486,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-1-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 1,
+    "k": 12,
+    "rmse": [
+      1.0598123516343223,
+      0.3538197829582994,
+      0.3540860589483272,
+      0.3538197829582994,
+      0.3540860589483271,
+      0.3540860589483271
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9567527690826105,
+      "worst_group_gain": 0.9567527690826102,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-1-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 2,
+    "k": 0,
+    "rmse": [
+      1.0666831916546782,
+      2.041613587904791,
+      1.0666831916546782,
+      1.0666831916546782,
+      1.0666831916546782,
+      1.0666831916546782
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-2-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 2,
+    "k": 3,
+    "rmse": [
+      1.0626543272686417,
+      1.7649940387065393,
+      1.0626543272686417,
+      0.9325425250917743,
+      0.9325425250917743,
+      0.9325425250917743
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24077270179979648,
+      "worst_group_gain": 0.2407727017997966,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-2-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 2,
+    "k": 6,
+    "rmse": [
+      1.0711596337622213,
+      1.4624279219826997,
+      1.033145323051136,
+      0.7936895794249981,
+      0.7939360529378002,
+      0.7939360529378002
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.50878473522055,
+      "worst_group_gain": 0.5087847352205501,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-2-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 2,
+    "k": 12,
+    "rmse": [
+      1.0583351156556362,
+      0.34727582781737193,
+      0.34726797927555897,
+      0.34727582781737193,
+      0.34726797927555897,
+      0.34726797927555897
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.034184983314482,
+      "worst_group_gain": 1.0341849833144814,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-2-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 3,
+    "k": 0,
+    "rmse": [
+      1.0579950171323347,
+      2.0263690461011503,
+      1.0579950171323347,
+      1.0579950171323347,
+      1.0579950171323347,
+      1.0579950171323347
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-3-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 3,
+    "k": 3,
+    "rmse": [
+      1.0554738044969216,
+      1.7580223257555236,
+      1.0554738044969216,
+      0.9286536806011864,
+      0.9286911763145982,
+      0.9286911763145982
+    ],
+    "overlap": 1.000000000000001,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.21562946470254654,
+      "worst_group_gain": 0.2156294647025465,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-3-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 3,
+    "k": 6,
+    "rmse": [
+      1.0546204385706608,
+      1.4430676856567048,
+      1.0287420671206622,
+      0.7820449665349466,
+      0.7820449665349467,
+      0.7820449665349467
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.49136405264788674,
+      "worst_group_gain": 0.49136405264788685,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-3-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 3,
+    "k": 12,
+    "rmse": [
+      1.0551066187387914,
+      0.3483773249259376,
+      0.3487456566761138,
+      0.3483773249259376,
+      0.34874565667611385,
+      0.34874565667611385
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9832062274769654,
+      "worst_group_gain": 0.983206227476965,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-3-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 4,
+    "k": 0,
+    "rmse": [
+      1.0594023922235303,
+      2.027225400731996,
+      1.0594023922235303,
+      1.0594023922235303,
+      1.0594023922235303,
+      1.0594023922235303
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-4-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 4,
+    "k": 3,
+    "rmse": [
+      1.0580625639759929,
+      1.7739743903217995,
+      1.0580625639759929,
+      0.9371818494646731,
+      0.9375004942463708,
+      0.9375004942463708
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25365825539034303,
+      "worst_group_gain": 0.25365825539034315,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-4-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 4,
+    "k": 6,
+    "rmse": [
+      1.0528735955329043,
+      1.4703989621891953,
+      1.014444198018197,
+      0.7964462780975208,
+      0.7964462780975208,
+      0.7964462780975208
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.44915387360638903,
+      "worst_group_gain": 0.44915387360638914,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-4-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 4,
+    "k": 12,
+    "rmse": [
+      1.0548685018557122,
+      0.3501147407693916,
+      0.35011474076939153,
+      0.3501147407693916,
+      0.35011474076939153,
+      0.35011474076939153
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.9481966272844992,
+      "worst_group_gain": 0.9481966272844995,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-4-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 5,
+    "k": 0,
+    "rmse": [
+      1.0645697420121367,
+      2.041557860036684,
+      1.0645697420121367,
+      1.0645697420121367,
+      1.0645697420121367,
+      1.0645697420121367
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-5-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 5,
+    "k": 3,
+    "rmse": [
+      1.0688914076152103,
+      1.7783170199629748,
+      1.0662173214472854,
+      0.9407315179485474,
+      0.940924377141338,
+      0.940924377141338
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24766021042953126,
+      "worst_group_gain": 0.2476602104295312,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-5-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 5,
+    "k": 6,
+    "rmse": [
+      1.0652910771129198,
+      1.4664775377330532,
+      1.043075575563705,
+      0.7929889936383756,
+      0.7930298891996266,
+      0.7930298891996266
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5558543837295906,
+      "worst_group_gain": 0.5558543837295906,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-5-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 5,
+    "k": 12,
+    "rmse": [
+      1.0607228939127273,
+      0.34542566128141894,
+      0.34542566128141894,
+      0.34542566128141894,
+      0.345425661281419,
+      0.345425661281419
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0751638409927309,
+      "worst_group_gain": 1.0751638409927309,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-5-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 6,
+    "k": 0,
+    "rmse": [
+      1.0495064227094657,
+      2.01076603115641,
+      1.0495064227094657,
+      1.0495064227094657,
+      1.0495064227094657,
+      1.0495064227094657
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-6-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 6,
+    "k": 3,
+    "rmse": [
+      1.0541283621547441,
+      1.7503810396464472,
+      1.0541283621547441,
+      0.9273513898323833,
+      0.9273513898323833,
+      0.9273513898323833
+    ],
+    "overlap": 0.9999999999999991,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25483074950705603,
+      "worst_group_gain": 0.25483074950705603,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-6-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 6,
+    "k": 6,
+    "rmse": [
+      1.0556830078842987,
+      1.4363523320379281,
+      1.02852039499328,
+      0.7794568464106972,
+      0.7794568464106972,
+      0.7794568464106972
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.4894618680722117,
+      "worst_group_gain": 0.48946186807221137,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-6-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 6,
+    "k": 12,
+    "rmse": [
+      1.0515766801827255,
+      0.3500831261752541,
+      0.3504998811791267,
+      0.3500831261752541,
+      0.3504998811791268,
+      0.3504998811791267
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.9912632551884559,
+      "worst_group_gain": 0.9912632551884556,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-6-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 7,
+    "k": 0,
+    "rmse": [
+      1.0601025861384252,
+      2.0309377625934046,
+      1.0601025861384252,
+      1.0601025861384252,
+      1.0601025861384252,
+      1.0601025861384252
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-7-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 7,
+    "k": 3,
+    "rmse": [
+      1.0571455897902007,
+      1.7631647277887252,
+      1.0571455897902007,
+      0.9300798695899959,
+      0.930327001059155,
+      0.930327001059155
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2311114062720792,
+      "worst_group_gain": 0.23111140627207935,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-7-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 7,
+    "k": 6,
+    "rmse": [
+      1.0592433333118962,
+      1.4453372003477714,
+      1.0413129076627858,
+      0.7825462413408802,
+      0.7825462413408801,
+      0.7825462413408801
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.44710645623722356,
+      "worst_group_gain": 0.44710645623722345,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-7-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 7,
+    "k": 12,
+    "rmse": [
+      1.063479144760402,
+      0.3493700249871814,
+      0.350659000475185,
+      0.3493700249871814,
+      0.350659000475185,
+      0.350659000475185
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9754306154428174,
+      "worst_group_gain": 0.9754306154428177,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-7-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 8,
+    "k": 0,
+    "rmse": [
+      1.0609725126251366,
+      2.037670509967763,
+      1.0609725126251366,
+      1.0609725126251366,
+      1.0609725126251366,
+      1.0609725126251366
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-8-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 8,
+    "k": 3,
+    "rmse": [
+      1.0664102733677008,
+      1.7781010832323725,
+      1.0664102733677008,
+      0.9402894462626342,
+      0.9402894462626342,
+      0.9402894462626342
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2456443095554323,
+      "worst_group_gain": 0.24564430955543226,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-8-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 8,
+    "k": 6,
+    "rmse": [
+      1.063840323548855,
+      1.471537746553629,
+      1.0329551263907017,
+      0.796164923260592,
+      0.7961705511772126,
+      0.7961705511772126
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.48063052929832156,
+      "worst_group_gain": 0.4806305292983216,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-8-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 8,
+    "k": 12,
+    "rmse": [
+      1.0689129680614424,
+      0.3460691685972795,
+      0.3462112982920223,
+      0.3460691685972795,
+      0.3462112982920223,
+      0.3462112982920223
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.9961653446010562,
+      "worst_group_gain": 0.9961653446010558,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-8-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 9,
+    "k": 0,
+    "rmse": [
+      1.064884009625083,
+      2.0387050647282505,
+      1.064884009625083,
+      1.064884009625083,
+      1.064884009625083,
+      1.064884009625083
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-9-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 9,
+    "k": 3,
+    "rmse": [
+      1.0587987994915535,
+      1.7650830471829881,
+      1.0587987994915535,
+      0.9322234652594213,
+      0.9322234652594213,
+      0.9322234652594213
+    ],
+    "overlap": 0.9999999999999988,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.27145904103164475,
+      "worst_group_gain": 0.27145904103164487,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-9-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 9,
+    "k": 6,
+    "rmse": [
+      1.063952994748189,
+      1.480881999671665,
+      1.036898478596612,
+      0.801082802590681,
+      0.8011121823209454,
+      0.8011121823209454
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5177738151272766,
+      "worst_group_gain": 0.5177738151272768,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-9-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 9,
+    "k": 12,
+    "rmse": [
+      1.0609948246547616,
+      0.3515985130278083,
+      0.35159851302780826,
+      0.3515985130278083,
+      0.3515985130278083,
+      0.35159851302780826
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.9743704649822252,
+      "worst_group_gain": 0.9743704649822252,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-9-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 10,
+    "k": 0,
+    "rmse": [
+      1.067616846532247,
+      2.045404930968421,
+      1.067616846532247,
+      1.067616846532247,
+      1.067616846532247,
+      1.067616846532247
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-10-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 10,
+    "k": 3,
+    "rmse": [
+      1.066085622434303,
+      1.7912564943478024,
+      1.062552309264978,
+      0.9455016019891375,
+      0.9455016019891376,
+      0.9455016019891376
+    ],
+    "overlap": 1.0000000000000009,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2642089386624759,
+      "worst_group_gain": 0.2642089386624759,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-10-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 10,
+    "k": 6,
+    "rmse": [
+      1.0697551502684577,
+      1.479712510749035,
+      1.0664182214271611,
+      0.8001693468557252,
+      0.8003885841820696,
+      0.8003885841820696
+    ],
+    "overlap": 1.0000000000000009,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5157266070540409,
+      "worst_group_gain": 0.5157266070540409,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-10-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 10,
+    "k": 12,
+    "rmse": [
+      1.0652873097584492,
+      0.3484284930456176,
+      0.34842849304561757,
+      0.3484284930456176,
+      0.34842849304561757,
+      0.34842849304561757
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9990048341481778,
+      "worst_group_gain": 0.9990048341481772,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-10-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 11,
+    "k": 0,
+    "rmse": [
+      1.0593366828122492,
+      2.0215443479297264,
+      1.0593366828122492,
+      1.0593366828122492,
+      1.0593366828122492,
+      1.0593366828122492
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-11-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 11,
+    "k": 3,
+    "rmse": [
+      1.0493804747756341,
+      1.7562517520432233,
+      1.0493875000403323,
+      0.9272361700373009,
+      0.9273080337068448,
+      0.9273080337068448
+    ],
+    "overlap": 1.0000000000000016,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2486930049536585,
+      "worst_group_gain": 0.24869300495365856,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-11-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 11,
+    "k": 6,
+    "rmse": [
+      1.05597177876021,
+      1.4524575801046051,
+      1.0237566281031163,
+      0.7873517859445195,
+      0.7873517859445195,
+      0.7873517859445195
+    ],
+    "overlap": 0.9999999999999991,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.4935321361761614,
+      "worst_group_gain": 0.4935321361761612,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-11-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 11,
+    "k": 12,
+    "rmse": [
+      1.044433213594523,
+      0.3507701350465299,
+      0.3507701350465299,
+      0.3507701350465299,
+      0.3507701350465299,
+      0.3507701350465299
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9712902176135427,
+      "worst_group_gain": 0.9712902176135424,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-11-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 12,
+    "k": 0,
+    "rmse": [
+      1.0659251892855055,
+      2.043914096873053,
+      1.0659251892855055,
+      1.0659251892855055,
+      1.0659251892855055,
+      1.0659251892855055
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-12-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 12,
+    "k": 3,
+    "rmse": [
+      1.0647987723494792,
+      1.7776246868300334,
+      1.0483457638767124,
+      0.9366331665326041,
+      0.9366687057421594,
+      0.9366687057421594
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.23310472910937993,
+      "worst_group_gain": 0.2331047291093799,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-12-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 12,
+    "k": 6,
+    "rmse": [
+      1.0636880321022544,
+      1.4672688036391803,
+      1.0155486309504753,
+      0.792854610836659,
+      0.7929809502234437,
+      0.7929809502234437
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5167806581587763,
+      "worst_group_gain": 0.5167806581587763,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-12-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 12,
+    "k": 12,
+    "rmse": [
+      1.065265358595585,
+      0.34700745210275225,
+      0.34700745210275225,
+      0.34700745210275225,
+      0.34700745210275225,
+      0.34700745210275225
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0217340807466626,
+      "worst_group_gain": 1.0217340807466626,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-12-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 13,
+    "k": 0,
+    "rmse": [
+      1.0625157289770457,
+      2.034277690421239,
+      1.0625157289770457,
+      1.0625157289770457,
+      1.0625157289770457,
+      1.0625157289770457
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-13-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 13,
+    "k": 3,
+    "rmse": [
+      1.0601065190256838,
+      1.770920449613572,
+      1.0587197433492055,
+      0.9360058116531933,
+      0.9360058116531933,
+      0.9360058116531933
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.3098606916687142,
+      "worst_group_gain": 0.30986069166871416,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-13-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 13,
+    "k": 6,
+    "rmse": [
+      1.0594331413525762,
+      1.456983754186204,
+      1.032894689836206,
+      0.7878799748236318,
+      0.7878799748236318,
+      0.7878799748236318
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5480626467621976,
+      "worst_group_gain": 0.5480626467621976,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-13-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 13,
+    "k": 12,
+    "rmse": [
+      1.0605506266756526,
+      0.351652493738454,
+      0.351652493738454,
+      0.351652493738454,
+      0.351652493738454,
+      0.351652493738454
+    ],
+    "overlap": 0.9999999999999991,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.1037290337800998,
+      "worst_group_gain": 1.1037290337801,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-13-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 14,
+    "k": 0,
+    "rmse": [
+      1.0569924595110052,
+      2.0204286667513505,
+      1.0569924595110052,
+      1.0569924595110052,
+      1.0569924595110052,
+      1.0569924595110052
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-14-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 14,
+    "k": 3,
+    "rmse": [
+      1.0515441557071232,
+      1.736938658428242,
+      1.0450733437294035,
+      0.918218918015532,
+      0.918218918015532,
+      0.918218918015532
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24567682017145515,
+      "worst_group_gain": 0.24567682017145517,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-14-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 14,
+    "k": 6,
+    "rmse": [
+      1.0498585329957562,
+      1.4485905097505059,
+      1.0222455071569123,
+      0.7837864437306054,
+      0.7837864437306054,
+      0.7837864437306054
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5224383453668751,
+      "worst_group_gain": 0.5224383453668752,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-14-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 14,
+    "k": 12,
+    "rmse": [
+      1.05370354824749,
+      0.3506613593410273,
+      0.3506613593410273,
+      0.3506613593410273,
+      0.3506613593410273,
+      0.3506613593410273
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.010721658712065,
+      "worst_group_gain": 1.0107216587120653,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-14-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 15,
+    "k": 0,
+    "rmse": [
+      1.0504354074497189,
+      2.0105702963861307,
+      1.0504354074497189,
+      1.0504354074497189,
+      1.0504354074497189,
+      1.0504354074497189
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-15-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 15,
+    "k": 3,
+    "rmse": [
+      1.0528924817599443,
+      1.7386683224773067,
+      1.0484578580867578,
+      0.9230745386100053,
+      0.9230745386100053,
+      0.9230745386100053
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24422929512448593,
+      "worst_group_gain": 0.244229295124486,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-15-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 15,
+    "k": 6,
+    "rmse": [
+      1.0523725743868013,
+      1.4334073598602934,
+      1.0225650995029596,
+      0.7798587249560156,
+      0.7798785776205576,
+      0.7798785776205576
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5155757469491702,
+      "worst_group_gain": 0.5155757469491703,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-15-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 15,
+    "k": 12,
+    "rmse": [
+      1.0479511466034914,
+      0.3470352457943149,
+      0.34719514294145704,
+      0.3470352457943149,
+      0.34719514294145704,
+      0.34719514294145704
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9573399111734524,
+      "worst_group_gain": 0.957339911173452,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-15-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 16,
+    "k": 0,
+    "rmse": [
+      1.0719084725663879,
+      2.051032793122254,
+      1.0719084725663879,
+      1.0719084725663879,
+      1.0719084725663879,
+      1.0719084725663879
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-16-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 16,
+    "k": 3,
+    "rmse": [
+      1.0682809841804901,
+      1.7812245047306823,
+      1.0567226230397064,
+      0.9423036861489914,
+      0.9423036861489914,
+      0.9423036861489914
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24367587426888102,
+      "worst_group_gain": 0.24367587426888113,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-16-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 16,
+    "k": 6,
+    "rmse": [
+      1.066212731094033,
+      1.4624008085174331,
+      1.0369742063371195,
+      0.7914306877523238,
+      0.7916172715999732,
+      0.7916172715999732
+    ],
+    "overlap": 0.9999999999999991,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.49537283157898576,
+      "worst_group_gain": 0.49537283157898593,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-16-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 16,
+    "k": 12,
+    "rmse": [
+      1.0677659855637305,
+      0.3447716160705016,
+      0.3447681950147308,
+      0.3447716160705016,
+      0.3447681950147308,
+      0.3447681950147308
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0400885483511613,
+      "worst_group_gain": 1.0400885483511608,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-16-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 17,
+    "k": 0,
+    "rmse": [
+      1.0581022440556314,
+      2.026919483753611,
+      1.0581022440556314,
+      1.0581022440556314,
+      1.0581022440556314,
+      1.0581022440556314
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-17-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 17,
+    "k": 3,
+    "rmse": [
+      1.057390973523373,
+      1.752941727799798,
+      1.057390973523373,
+      0.9268373745238475,
+      0.9268373745238476,
+      0.9268373745238476
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.23723249974459149,
+      "worst_group_gain": 0.23723249974459165,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-17-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 17,
+    "k": 6,
+    "rmse": [
+      1.0592813224995812,
+      1.4486229081726305,
+      1.0410336406983849,
+      0.7847978390611386,
+      0.7848387689996676,
+      0.7848387689996676
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.45435136052560565,
+      "worst_group_gain": 0.45435136052560554,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-17-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 17,
+    "k": 12,
+    "rmse": [
+      1.0601613820056899,
+      0.34722016906716463,
+      0.34722016906716463,
+      0.34722016906716463,
+      0.34722016906716463,
+      0.34722016906716463
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.968201979655277,
+      "worst_group_gain": 0.9682019796552772,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-17-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 18,
+    "k": 0,
+    "rmse": [
+      1.0557322759649344,
+      2.023050514221615,
+      1.0557322759649344,
+      1.0557322759649344,
+      1.0557322759649344,
+      1.0557322759649344
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-18-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 18,
+    "k": 3,
+    "rmse": [
+      1.0504350029038432,
+      1.760919122157648,
+      1.046081153469741,
+      0.9282704750058751,
+      0.9282697157323402,
+      0.9282697157323402
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25535600452931584,
+      "worst_group_gain": 0.2553560045293159,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-18-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 18,
+    "k": 6,
+    "rmse": [
+      1.0572139100864664,
+      1.4641408732096262,
+      1.0158675793348113,
+      0.7943492798938117,
+      0.7943492798938117,
+      0.7943492798938117
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5405688794205412,
+      "worst_group_gain": 0.5405688794205413,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-18-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 18,
+    "k": 12,
+    "rmse": [
+      1.0594676910423027,
+      0.3493755947322905,
+      0.349671662748605,
+      0.3493755947322905,
+      0.34967166274860506,
+      0.349671662748605
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 1.0250856242195472,
+      "worst_group_gain": 1.0250856242195472,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-18-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 19,
+    "k": 0,
+    "rmse": [
+      1.0677871862799295,
+      2.050064458426125,
+      1.0677871862799295,
+      1.0677871862799295,
+      1.0677871862799295,
+      1.0677871862799295
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-19-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 19,
+    "k": 3,
+    "rmse": [
+      1.0698147460986713,
+      1.7972003249170974,
+      1.0698147460986713,
+      0.9497011597899029,
+      0.9497011597899029,
+      0.9497011597899029
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2749012214721667,
+      "worst_group_gain": 0.2749012214721667,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-19-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 19,
+    "k": 6,
+    "rmse": [
+      1.0653825586258727,
+      1.482186462311544,
+      1.0489330953834792,
+      0.8002211294877339,
+      0.8002211294877339,
+      0.8002211294877339
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.4859434610089118,
+      "worst_group_gain": 0.4859434610089119,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-19-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 19,
+    "k": 12,
+    "rmse": [
+      1.0676784923866394,
+      0.3487093450798822,
+      0.34915317253179845,
+      0.3487093450798822,
+      0.3491531725317984,
+      0.3491531725317984
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0146882740692624,
+      "worst_group_gain": 1.0146882740692622,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-19-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 20,
+    "k": 0,
+    "rmse": [
+      1.0729310692503473,
+      2.0561846988153207,
+      1.0729310692503473,
+      1.0729310692503473,
+      1.0729310692503473,
+      1.0729310692503473
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-20-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 20,
+    "k": 3,
+    "rmse": [
+      1.0718939320907963,
+      1.7964965963916308,
+      1.0718939320907963,
+      0.948195557209429,
+      0.948195557209429,
+      0.948195557209429
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2522204422574231,
+      "worst_group_gain": 0.25222044225742324,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-20-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 20,
+    "k": 6,
+    "rmse": [
+      1.068949715456919,
+      1.482037866187989,
+      1.0684760220538296,
+      0.8000107587784052,
+      0.8000107587784052,
+      0.8000107587784052
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.46637900206807387,
+      "worst_group_gain": 0.46637900206807387,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-20-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 20,
+    "k": 12,
+    "rmse": [
+      1.0696531205918394,
+      0.3515617216255009,
+      0.3515617216255009,
+      0.3515617216255009,
+      0.3515617216255009,
+      0.3515617216255009
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0342286578255906,
+      "worst_group_gain": 1.034228657825591,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-20-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 21,
+    "k": 0,
+    "rmse": [
+      1.0584467098745551,
+      2.02994438791111,
+      1.0584467098745551,
+      1.0584467098745551,
+      1.0584467098745551,
+      1.0584467098745551
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-21-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 21,
+    "k": 3,
+    "rmse": [
+      1.0603777504732392,
+      1.7749440386884667,
+      1.0603777504732392,
+      0.9370229058853239,
+      0.9370229058853239,
+      0.9370229058853239
+    ],
+    "overlap": 0.9999999999999988,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.23084442680809136,
+      "worst_group_gain": 0.23084442680809145,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-21-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 21,
+    "k": 6,
+    "rmse": [
+      1.0634048836471803,
+      1.4693751456571396,
+      1.0287468345329864,
+      0.7953925171442457,
+      0.7956501992129553,
+      0.7956501992129553
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5102669829957911,
+      "worst_group_gain": 0.5102669829957911,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-21-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 21,
+    "k": 12,
+    "rmse": [
+      1.061816558777643,
+      0.34545695627643375,
+      0.34545695627643375,
+      0.34545695627643375,
+      0.34545695627643375,
+      0.34545695627643375
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9755251055946662,
+      "worst_group_gain": 0.9755251055946661,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-21-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 22,
+    "k": 0,
+    "rmse": [
+      1.0692004869428724,
+      2.0475226062564063,
+      1.0692004869428724,
+      1.0692004869428724,
+      1.0692004869428724,
+      1.0692004869428724
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-22-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 22,
+    "k": 3,
+    "rmse": [
+      1.0669205254466576,
+      1.7765106344614745,
+      1.0624794064982603,
+      0.9393105131924189,
+      0.9393707468398148,
+      0.9393707468398148
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.2676447014419453,
+      "worst_group_gain": 0.26764470144194524,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-22-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 22,
+    "k": 6,
+    "rmse": [
+      1.066446418670322,
+      1.4539369623827978,
+      1.049713953095386,
+      0.7876025797826567,
+      0.7876048648967162,
+      0.7876048648967162
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.534205306740807,
+      "worst_group_gain": 0.5342053067408072,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-22-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 22,
+    "k": 12,
+    "rmse": [
+      1.0607456237639374,
+      0.3503103392982624,
+      0.3508666966372478,
+      0.3503103392982624,
+      0.35086669663724773,
+      0.35086669663724773
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0725910317316638,
+      "worst_group_gain": 1.072591031731664,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-22-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 23,
+    "k": 0,
+    "rmse": [
+      1.0603141150617905,
+      2.033389842895914,
+      1.0603141150617905,
+      1.0603141150617905,
+      1.0603141150617905,
+      1.0603141150617905
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-23-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 23,
+    "k": 3,
+    "rmse": [
+      1.0619444595320282,
+      1.7663279034406962,
+      1.0619444595320282,
+      0.9344948412854168,
+      0.9344948412854169,
+      0.9344948412854169
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25145960746196705,
+      "worst_group_gain": 0.251459607461967,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-23-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 23,
+    "k": 6,
+    "rmse": [
+      1.0573483352003141,
+      1.4469930109688345,
+      1.0431387897973678,
+      0.7831948392587034,
+      0.7836870349854442,
+      0.7836870349854442
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.47150478264714235,
+      "worst_group_gain": 0.4715047826471421,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-23-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 23,
+    "k": 12,
+    "rmse": [
+      1.0616703751946075,
+      0.35155209498644535,
+      0.35166370278624587,
+      0.35155209498644535,
+      0.35166370278624587,
+      0.35166370278624587
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9300652981423516,
+      "worst_group_gain": 0.9300652981423515,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-23-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 24,
+    "k": 0,
+    "rmse": [
+      1.0559940197938558,
+      2.026704878847301,
+      1.0559940197938558,
+      1.0559940197938558,
+      1.0559940197938558,
+      1.0559940197938558
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-24-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 24,
+    "k": 3,
+    "rmse": [
+      1.0596676142225636,
+      1.7657918104291674,
+      1.0545116257994487,
+      0.9330347877187769,
+      0.933034787718777,
+      0.933034787718777
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.24650703544468594,
+      "worst_group_gain": 0.24650703544468597,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-24-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 24,
+    "k": 6,
+    "rmse": [
+      1.0564298592956343,
+      1.4525206891179003,
+      1.0224604930432335,
+      0.7850667039505317,
+      0.7850667039505317,
+      0.7850667039505317
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5308344749821814,
+      "worst_group_gain": 0.5308344749821818,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-24-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 24,
+    "k": 12,
+    "rmse": [
+      1.0586807341088744,
+      0.3528921717138063,
+      0.3530251202800504,
+      0.3528921717138063,
+      0.3530251202800504,
+      0.3530251202800504
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.067373642389705,
+      "worst_group_gain": 1.0673736423897051,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-24-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 25,
+    "k": 0,
+    "rmse": [
+      1.0536012360218139,
+      2.0199057308834476,
+      1.0536012360218139,
+      1.0536012360218139,
+      1.0536012360218139,
+      1.0536012360218139
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-25-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 25,
+    "k": 3,
+    "rmse": [
+      1.0547741082501225,
+      1.768478037188944,
+      1.0547741082501225,
+      0.9333639949646536,
+      0.9333639949646536,
+      0.9333639949646536
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25155039301477,
+      "worst_group_gain": 0.25155039301477,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-25-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 25,
+    "k": 6,
+    "rmse": [
+      1.0576788636953218,
+      1.4616854563422645,
+      1.0400075754484923,
+      0.7906639531670506,
+      0.7906639531670506,
+      0.7906639531670506
+    ],
+    "overlap": 1.0000000000000007,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.44585974963590513,
+      "worst_group_gain": 0.4458597496359053,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-25-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 25,
+    "k": 12,
+    "rmse": [
+      1.058763144864295,
+      0.3508668339136159,
+      0.3510043098327794,
+      0.3508668339136159,
+      0.3510043098327794,
+      0.3510043098327794
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 1.0199253269634485,
+      "worst_group_gain": 1.0199253269634487,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-25-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 26,
+    "k": 0,
+    "rmse": [
+      1.0583370557243632,
+      2.029770182684667,
+      1.0583370557243632,
+      1.0583370557243632,
+      1.0583370557243632,
+      1.0583370557243632
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-26-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 26,
+    "k": 3,
+    "rmse": [
+      1.0611624220660696,
+      1.7642870573087068,
+      1.0594575595396891,
+      0.9321732745476262,
+      0.9322983311508637,
+      0.9322983311508637
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.25676540900035405,
+      "worst_group_gain": 0.256765409000354,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-26-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 26,
+    "k": 6,
+    "rmse": [
+      1.0645457741024076,
+      1.4565957083309156,
+      1.0389052476455827,
+      0.7919601195217756,
+      0.7922349870924442,
+      0.7922349870924442
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5084406998870198,
+      "worst_group_gain": 0.5084406998870196,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-26-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 26,
+    "k": 12,
+    "rmse": [
+      1.058613764548778,
+      0.34992678965727775,
+      0.350538050278754,
+      0.34992678965727775,
+      0.350538050278754,
+      0.350538050278754
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 1.0162883192848737,
+      "worst_group_gain": 1.0162883192848733,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-26-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 27,
+    "k": 0,
+    "rmse": [
+      1.043698033308851,
+      1.9953398697880227,
+      1.043698033308851,
+      1.043698033308851,
+      1.043698033308851,
+      1.043698033308851
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-27-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 27,
+    "k": 3,
+    "rmse": [
+      1.0403224175498917,
+      1.728149436002574,
+      1.0403224175498917,
+      0.9145586598388694,
+      0.9145586598388695,
+      0.9145586598388695
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.26429415130682965,
+      "worst_group_gain": 0.26429415130682965,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-27-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 27,
+    "k": 6,
+    "rmse": [
+      1.040412864162668,
+      1.4281910677322487,
+      0.9888043846418519,
+      0.7736516360668864,
+      0.7736516360668864,
+      0.7736516360668864
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.5481327719471633,
+      "worst_group_gain": 0.5481327719471634,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-27-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 27,
+    "k": 12,
+    "rmse": [
+      1.043192688410401,
+      0.35003427356315897,
+      0.3503555794868993,
+      0.35003427356315897,
+      0.3503555794868993,
+      0.3503555794868993
+    ],
+    "overlap": 1.0000000000000004,
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 1.0012680157430471,
+      "worst_group_gain": 1.0012680157430474,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-27-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 28,
+    "k": 0,
+    "rmse": [
+      1.054107222499348,
+      2.0211527898663624,
+      1.054107222499348,
+      1.054107222499348,
+      1.054107222499348,
+      1.054107222499348
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-28-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 28,
+    "k": 3,
+    "rmse": [
+      1.0572669781452988,
+      1.7545111864696559,
+      1.0572669781452988,
+      0.9289501521577435,
+      0.9290204164050918,
+      0.9290204164050918
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.23509402331808943,
+      "worst_group_gain": 0.23509402331808946,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-28-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 28,
+    "k": 6,
+    "rmse": [
+      1.0516648736027827,
+      1.4475145328734091,
+      1.0366505167964224,
+      0.7824539570352409,
+      0.7826585314966521,
+      0.7826585314966521
+    ],
+    "overlap": 0.9999999999999994,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.49002846360515184,
+      "worst_group_gain": 0.49002846360515184,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-28-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 28,
+    "k": 12,
+    "rmse": [
+      1.0564787188526958,
+      0.3503800444386706,
+      0.35040968857636384,
+      0.3503800444386706,
+      0.35040968857636384,
+      0.35040968857636384
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.9718063819520044,
+      "worst_group_gain": 0.9718063819520044,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-28-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 29,
+    "k": 0,
+    "rmse": [
+      1.0624303113016353,
+      2.038046489979399,
+      1.0624303113016353,
+      1.0624303113016353,
+      1.0624303113016353,
+      1.0624303113016353
+    ],
+    "overlap": null,
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-29-0",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 29,
+    "k": 3,
+    "rmse": [
+      1.0618269600580283,
+      1.7754735561406525,
+      1.0553489307908739,
+      0.9378967539166931,
+      0.9378967539166931,
+      0.9378967539166931
+    ],
+    "overlap": 0.9999999999999996,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.22648472980996298,
+      "worst_group_gain": 0.22648472980996284,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-29-3",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 29,
+    "k": 6,
+    "rmse": [
+      1.0583415954526374,
+      1.4618187323137808,
+      1.0124446064406962,
+      0.789093898114326,
+      0.7891110961225068,
+      0.7891110961225068
+    ],
+    "overlap": 0.9999999999999999,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.49368446402482147,
+      "worst_group_gain": 0.4936844640248216,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-29-6",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  },
+  {
+    "seed": 29,
+    "k": 12,
+    "rmse": [
+      1.0636430348946406,
+      0.34962495501967916,
+      0.34990567254012467,
+      0.34962495501967916,
+      0.34990567254012467,
+      0.34990567254012467
+    ],
+    "overlap": 1.0000000000000002,
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 1.0133380940965686,
+      "worst_group_gain": 1.0133380940965693,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 128,
+      "candidates": 6,
+      "scope": "control-29-12",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    }
+  }
+]

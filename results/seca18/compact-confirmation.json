@@ -1,0 +1,3818 @@
+[
+  {
+    "name": "fair",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        false,
+        false
+      ]
+    ],
+    "prep_seconds": 0.2736227799999824,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 573,
+        "cold": {
+          "nrmse": 0.9992662596581333,
+          "seconds": 0.0011544040000330824,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.9992662596581333,
+          "seconds": 0.03133923699999741
+        },
+        "dev9": {
+          "nrmse": 1.0046079201477331,
+          "seconds": 0.030548939999960112,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 1.018092804045757,
+          "seconds": 0.02477004899998292
+        },
+        "compact": {
+          "nrmse": 0.9992662596581333,
+          "seconds": 0.0025372119999929055,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 573,
+        "trees": {
+          "nrmse": 1.0066031888231701,
+          "seconds": 0.02501841200000854
+        },
+        "ridge": {
+          "nrmse": 1.0062270155861055,
+          "seconds": 0.033210728000028666
+        },
+        "cold": {
+          "nrmse": 1.0062270155861055,
+          "seconds": 0.001181625000015174,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.0025882165381925,
+          "seconds": 0.035903334000011,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 1.0062270155861055,
+          "seconds": 0.0030099420000055943,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 573,
+        "compact": {
+          "nrmse": 1.0009570638734555,
+          "seconds": 0.0032807979999915915,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 1.0619687757736982,
+          "seconds": 0.03062011600002279
+        },
+        "cold": {
+          "nrmse": 1.0009570638734555,
+          "seconds": 0.0013878149999868583,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 1.0009570638734555,
+          "seconds": 0.03807865999999649
+        },
+        "dev9": {
+          "nrmse": 1.006632239007552,
+          "seconds": 0.03922737700003154,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 573,
+        "trees": {
+          "nrmse": 1.0456328520264224,
+          "seconds": 0.029071960999999646
+        },
+        "ridge": {
+          "nrmse": 1.0082373084065779,
+          "seconds": 0.03928390099997614
+        },
+        "compact": {
+          "nrmse": 1.00695092462422,
+          "seconds": 0.004476424000017687,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 1.1113581406622466,
+          "seconds": 0.04528013899999905,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0082373084065779,
+          "seconds": 0.0011269230000152675,
+          "route": "raw"
+        }
+      }
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 82412,
+    "source": [
+      [
+        false,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.15611271899996382,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 573,
+        "trees": {
+          "nrmse": 1.1137129834392754,
+          "seconds": 0.030436059999999543
+        },
+        "ridge": {
+          "nrmse": 1.031552979367119,
+          "seconds": 0.03609894700002769
+        },
+        "cold": {
+          "nrmse": 1.031552979367119,
+          "seconds": 0.0013648700000317149,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.159295410226885,
+          "seconds": 0.03529487000002973,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 1.031552979367119,
+          "seconds": 0.002910061000022779,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 573,
+        "dev9": {
+          "nrmse": 1.0063737170696918,
+          "seconds": 0.034239474000003156,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0092431006575122,
+          "seconds": 0.0014012449999540877,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 1.0092431006575122,
+          "seconds": 0.03485962500002415
+        },
+        "trees": {
+          "nrmse": 1.0322799262048934,
+          "seconds": 0.027739319000033902
+        },
+        "compact": {
+          "nrmse": 1.0092431006575122,
+          "seconds": 0.0026360890000205472,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 573,
+        "cold": {
+          "nrmse": 1.0308604068004283,
+          "seconds": 0.001168975999974009,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.022875852157053,
+          "seconds": 0.0035872290000042995,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 1.0189781175868529,
+          "seconds": 0.04239562599997271,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 1.0214525603290825,
+          "seconds": 0.029145991999996568
+        },
+        "ridge": {
+          "nrmse": 1.0308604068004283,
+          "seconds": 0.03717009499996493
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 573,
+        "compact": {
+          "nrmse": 1.0063488343963274,
+          "seconds": 0.002610812000000351,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.9908028519755618,
+          "seconds": 0.02750653999999031
+        },
+        "ridge": {
+          "nrmse": 1.0063488343963274,
+          "seconds": 0.03573481000000811
+        },
+        "cold": {
+          "nrmse": 1.0063488343963274,
+          "seconds": 0.00164497099996197,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.9929945894542929,
+          "seconds": 0.03203331999998227,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 82413,
+    "source": [
+      [
+        false,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.16215406200001325,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 573,
+        "ridge": {
+          "nrmse": 1.0078355820947804,
+          "seconds": 0.03539437500000986
+        },
+        "trees": {
+          "nrmse": 0.9978005220786582,
+          "seconds": 0.02667130999998335
+        },
+        "cold": {
+          "nrmse": 0.996620579505518,
+          "seconds": 0.0012805529999582177,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.996620579505518,
+          "seconds": 0.0015765570000212392,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 0.9966205795055181,
+          "seconds": 0.017253241000048547,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 573,
+        "cold": {
+          "nrmse": 0.9894293742728186,
+          "seconds": 0.00116405700003952,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.9599761526009227,
+          "seconds": 0.017322806000038327,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.9814822347674222,
+          "seconds": 0.0017072929999812914,
+          "route": "prior",
+          "config": [
+            10.0,
+            10.0
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.9969878841667104,
+          "seconds": 0.028005152999980965
+        },
+        "ridge": {
+          "nrmse": 0.9894293742728186,
+          "seconds": 0.032416545000046426
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 573,
+        "compact": {
+          "nrmse": 1.01303406771113,
+          "seconds": 0.0017833080000286827,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 1.0170092706637022,
+          "seconds": 0.02990021800002296
+        },
+        "dev9": {
+          "nrmse": 1.011899313367437,
+          "seconds": 0.01660692199999403,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.01303406771113,
+          "seconds": 0.03853459900000189
+        },
+        "cold": {
+          "nrmse": 1.01303406771113,
+          "seconds": 0.0013224550000359159,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 573,
+        "cold": {
+          "nrmse": 1.012953031221308,
+          "seconds": 0.0011681639999778781,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.9959590440488183,
+          "seconds": 0.001567603000012241,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 0.9919334913590273,
+          "seconds": 0.015877555999963988,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.012953031221308,
+          "seconds": 0.030240598000034424
+        },
+        "trees": {
+          "nrmse": 1.00713788540264,
+          "seconds": 0.027272663000019293
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.22801779000002398,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 1869,
+        "trees": {
+          "nrmse": 1.0109873359688035,
+          "seconds": 0.027978432999987035
+        },
+        "dev9": {
+          "nrmse": 1.019492416347629,
+          "seconds": 0.024084096000024147,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.0328275324696627,
+          "seconds": 0.032353940999996667
+        },
+        "cold": {
+          "nrmse": 1.0328275324696627,
+          "seconds": 0.0011103960000014013,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.0209644984860196,
+          "seconds": 0.0034547269999620767,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 1869,
+        "ridge": {
+          "nrmse": 1.0136319191262684,
+          "seconds": 0.03626534300002504
+        },
+        "compact": {
+          "nrmse": 1.0100130298530605,
+          "seconds": 0.003871923000019706,
+          "route": "prior",
+          "config": [
+            10.0,
+            10.0
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 1.1063983993822544,
+          "seconds": 0.03755960600000208,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0136319191262684,
+          "seconds": 0.0015614940000432398,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 1.1636929074464593,
+          "seconds": 0.03522521200000028
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 1869,
+        "compact": {
+          "nrmse": 1.0193493468521406,
+          "seconds": 0.002569287000028453,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 1.0210258746598195,
+          "seconds": 0.029131092999989505
+        },
+        "ridge": {
+          "nrmse": 1.0193493468521406,
+          "seconds": 0.03270401699995773
+        },
+        "dev9": {
+          "nrmse": 1.0193493468521406,
+          "seconds": 0.03268589900000052,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0193493468521406,
+          "seconds": 0.0011456000000293898,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 1869,
+        "cold": {
+          "nrmse": 1.1529185838788893,
+          "seconds": 0.001194693999991614,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.2724852255590882,
+          "seconds": 0.004184641999984251,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 1.2041354926780286,
+          "seconds": 0.03297786799998903
+        },
+        "dev9": {
+          "nrmse": 1.5856194219371695,
+          "seconds": 0.03739260500003638,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.152918583878889,
+          "seconds": 0.04061293900002738
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.3993023179999682,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 1869,
+        "compact": {
+          "nrmse": 2.237320386307923,
+          "seconds": 0.004967518000000837,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 1.413083313874566,
+          "seconds": 0.03055947699999706
+        },
+        "cold": {
+          "nrmse": 2.0678530559683863,
+          "seconds": 0.001510747999986961,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.8877454752527816,
+          "seconds": 0.11993195600001627,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 2.246193383979879,
+          "seconds": 0.0423678139999879
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 1869,
+        "ridge": {
+          "nrmse": 0.9963518205265347,
+          "seconds": 0.03515958299999511
+        },
+        "trees": {
+          "nrmse": 1.007125527884898,
+          "seconds": 0.030143394999981865
+        },
+        "dev9": {
+          "nrmse": 1.0035527878433996,
+          "seconds": 0.09156709100000171,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 1.0035527878433996,
+          "seconds": 0.0030212190000042938,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 1.0035527878433996,
+          "seconds": 0.0010864810000157377,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 1869,
+        "dev9": {
+          "nrmse": 1.247609749314237,
+          "seconds": 0.11742679999997563,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0057741221103358,
+          "seconds": 0.0013721519999876364,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 1.015436919914671,
+          "seconds": 0.03092001100003472
+        },
+        "ridge": {
+          "nrmse": 1.0057741221103358,
+          "seconds": 0.040433393000000706
+        },
+        "compact": {
+          "nrmse": 1.0057741221103358,
+          "seconds": 0.005586402999995244,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 1869,
+        "trees": {
+          "nrmse": 1.0398477525175143,
+          "seconds": 0.02957700299998578
+        },
+        "ridge": {
+          "nrmse": 1.0158116102391865,
+          "seconds": 0.03423061399996641
+        },
+        "compact": {
+          "nrmse": 0.9948077814102781,
+          "seconds": 0.005203205999976035,
+          "route": "prior",
+          "config": [
+            10.0,
+            10.0
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 1.0003248510989655,
+          "seconds": 0.0011564779999844177,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.0158116102391865,
+          "seconds": 0.0999857479999946,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.23551205799998343,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 1869,
+        "compact": {
+          "nrmse": 1.0000360853491412,
+          "seconds": 0.002950872999974763,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 1.0000360853491412,
+          "seconds": 0.0011484649999715657,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.0060155764892782,
+          "seconds": 0.03560394699997005,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.0000360853491412,
+          "seconds": 0.03856219200002897
+        },
+        "trees": {
+          "nrmse": 1.0864384322421845,
+          "seconds": 0.03456126100002166
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 1869,
+        "compact": {
+          "nrmse": 1.0333777659410361,
+          "seconds": 0.002800647000015033,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 1.0333777659410361,
+          "seconds": 0.0011587209999674997,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 1.0333777659410361,
+          "seconds": 0.05578558700000258,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.0262737942081352,
+          "seconds": 0.04338422600000058
+        },
+        "trees": {
+          "nrmse": 1.0465758541733463,
+          "seconds": 0.030686240000022735
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 1869,
+        "dev9": {
+          "nrmse": 1.0186746159039914,
+          "seconds": 0.030107971000006728,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.0305527806020176,
+          "seconds": 0.035508184000036636
+        },
+        "trees": {
+          "nrmse": 1.0249464366546455,
+          "seconds": 0.03112108300001637
+        },
+        "cold": {
+          "nrmse": 1.0305527806020178,
+          "seconds": 0.0011336230000438263,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.0203325246377226,
+          "seconds": 0.0033549300000004223,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 1869,
+        "trees": {
+          "nrmse": 1.3183363968027264,
+          "seconds": 0.029058359000032397
+        },
+        "cold": {
+          "nrmse": 1.093002670382292,
+          "seconds": 0.0013511789999824941,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.093002670382292,
+          "seconds": 0.0026038109999717562,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 1.1330384951841408,
+          "seconds": 0.03484677000000147,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 1.093002670382292,
+          "seconds": 0.036254624999969565
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.24851698700001634,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "compact": {
+          "nrmse": 0.9162407325570814,
+          "seconds": 0.004163224000024002,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.9288653956839696,
+          "seconds": 0.032016592999980276
+        },
+        "cold": {
+          "nrmse": 0.9758405197567807,
+          "seconds": 0.0015744650000328875,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.9225839579571203,
+          "seconds": 0.053786592999983895,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.988661714300218,
+          "seconds": 0.042743593000011515
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "compact": {
+          "nrmse": 0.9508438398934866,
+          "seconds": 0.003045081999971444,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 1
+        },
+        "ridge": {
+          "nrmse": 0.950843839893487,
+          "seconds": 0.039421192000020255
+        },
+        "dev9": {
+          "nrmse": 0.9508438398934866,
+          "seconds": 0.05625037499999053,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.9508438398934866,
+          "seconds": 0.0025986310000121193,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 1.0007499720021313,
+          "seconds": 0.03100054200001523
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 1.0320865924066651,
+          "seconds": 0.07074384999998529,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0320865924066651,
+          "seconds": 0.00151934100000517,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 1.0320865924066651,
+          "seconds": 0.004085153000005448,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.8911108673059354,
+          "seconds": 0.03589048899999625
+        },
+        "ridge": {
+          "nrmse": 1.0320865924066651,
+          "seconds": 0.0365063829999599
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "cold": {
+          "nrmse": 0.983029952743829,
+          "seconds": 0.0012351040000453395,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.926761189359474,
+          "seconds": 0.075667382000006,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.8372515570802803,
+          "seconds": 0.029236870000033832
+        },
+        "ridge": {
+          "nrmse": 0.914479673356555,
+          "seconds": 0.03417924999996558
+        },
+        "compact": {
+          "nrmse": 0.888549475736394,
+          "seconds": 0.004140555999981643,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.14327558399997997,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.9921435753945802,
+          "seconds": 0.049990405000016835,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.9951354049713035,
+          "seconds": 0.03383151700001008
+        },
+        "compact": {
+          "nrmse": 0.7838358090400214,
+          "seconds": 0.0071536190000074384,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 1.0446018424392451,
+          "seconds": 0.0014508979999732219,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 1.0446018424392451,
+          "seconds": 0.053501166000046396
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.8931030050779714,
+          "seconds": 0.060822297000015624,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8230506639066182,
+          "seconds": 0.005675080000003163,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.8931030050779714,
+          "seconds": 0.0446241289999989
+        },
+        "cold": {
+          "nrmse": 0.8931030050779712,
+          "seconds": 0.0015738320000195927,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.8519252562136544,
+          "seconds": 0.03460970499997984
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "cold": {
+          "nrmse": 0.9922174866434016,
+          "seconds": 0.0016067519999864999,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.953543277090627,
+          "seconds": 0.036654615999964335
+        },
+        "compact": {
+          "nrmse": 0.8493948673092541,
+          "seconds": 0.006311675000006289,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 1.0186601468803012,
+          "seconds": 0.04567608799999334
+        },
+        "dev9": {
+          "nrmse": 1.4142755802337803,
+          "seconds": 0.0625042010000243,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "compact": {
+          "nrmse": 0.8132022715988217,
+          "seconds": 0.004855298999984825,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.892124355316239,
+          "seconds": 0.0014866619999907016,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8921243553162391,
+          "seconds": 0.05677689300000566,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.9323400550449266,
+          "seconds": 0.033125597999969614
+        },
+        "ridge": {
+          "nrmse": 0.892124355316239,
+          "seconds": 0.052447614000016074
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.1586058120000189,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "ridge": {
+          "nrmse": 0.9776109538621823,
+          "seconds": 0.03697032999997418
+        },
+        "dev9": {
+          "nrmse": 1.256137612640434,
+          "seconds": 0.04487997400002541,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.9965900459834872,
+          "seconds": 0.028165771999965727
+        },
+        "cold": {
+          "nrmse": 1.0172913443438216,
+          "seconds": 0.001448573999994096,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.7515392583355567,
+          "seconds": 0.003211330999988604,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.9698318201751119,
+          "seconds": 0.038060108000024684,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8945140717719591,
+          "seconds": 0.0026544549999698575,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.9468093702602729,
+          "seconds": 0.029375558000026558
+        },
+        "cold": {
+          "nrmse": 0.9698318201751119,
+          "seconds": 0.001330417000019679,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.9698318201751119,
+          "seconds": 0.04109674400001495
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.9485031923656211,
+          "seconds": 0.038348990000031336,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.9884885378355036,
+          "seconds": 0.034635190000017246
+        },
+        "trees": {
+          "nrmse": 0.9100331036210634,
+          "seconds": 0.027649647000032473
+        },
+        "cold": {
+          "nrmse": 0.9884885378355036,
+          "seconds": 0.0014152659999808748,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.7538595411886191,
+          "seconds": 0.0031061060000183716,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "dev9": {
+          "nrmse": 0.9542097898979753,
+          "seconds": 0.04012194299997418,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.9542097898979753,
+          "seconds": 0.03690392900000461
+        },
+        "compact": {
+          "nrmse": 0.6744236002628166,
+          "seconds": 0.002509419999967122,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.9542097898979753,
+          "seconds": 0.001118069000028754,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.940827168652815,
+          "seconds": 0.030376663000026838
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.1543596559999969,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "compact": {
+          "nrmse": 0.8887329683461944,
+          "seconds": 0.003940430000000106,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.8450586771603712,
+          "seconds": 0.03030714800001988
+        },
+        "cold": {
+          "nrmse": 0.886687432626119,
+          "seconds": 0.0020563799999990806,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8866874326261192,
+          "seconds": 0.058882516000039686,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.886687432626119,
+          "seconds": 0.039294089999998505
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "compact": {
+          "nrmse": 1.02144985218488,
+          "seconds": 0.0027393359999905442,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.8649774488705011,
+          "seconds": 0.03604916500000854
+        },
+        "dev9": {
+          "nrmse": 0.9573697484987325,
+          "seconds": 0.05095602799997323,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.02144985218488,
+          "seconds": 0.001241133999997146,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.7985424830003816,
+          "seconds": 0.029829821000021184
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.8973070320094877,
+          "seconds": 0.044910636999986764,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8973070320094877,
+          "seconds": 0.002764032000015959,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.8973070320094877,
+          "seconds": 0.003543374000003041,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.8120853992390492,
+          "seconds": 0.027034612000022662
+        },
+        "ridge": {
+          "nrmse": 0.8973070320094877,
+          "seconds": 0.03635057799999686
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "cold": {
+          "nrmse": 0.8444397386413304,
+          "seconds": 0.001129707000018243,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8444397386413304,
+          "seconds": 0.04419270900001493,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.810340024322982,
+          "seconds": 0.02647581399997989
+        },
+        "ridge": {
+          "nrmse": 0.8806201383869792,
+          "seconds": 0.03501972799995201
+        },
+        "compact": {
+          "nrmse": 0.8299727779696271,
+          "seconds": 0.0038364329999467373,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.13973182099999804,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.8181087278308062,
+          "seconds": 0.04453015500001811,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.7444714018700869,
+          "seconds": 0.03131773699999485
+        },
+        "compact": {
+          "nrmse": 0.8132281066524393,
+          "seconds": 0.00411103499999399,
+          "route": "prior",
+          "config": [
+            1.0,
+            10.0
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.818108727830806,
+          "seconds": 0.0014117109999460808,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.8181087278308062,
+          "seconds": 0.0356178359999717
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 0.8583184625835931,
+          "seconds": 0.04175260300002037,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8583184625835932,
+          "seconds": 0.002403550999986237,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.9545959945411806,
+          "seconds": 0.030906999999956497
+        },
+        "cold": {
+          "nrmse": 0.8583184625835932,
+          "seconds": 0.0012957060000076126,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.8308480162352176,
+          "seconds": 0.024816800999985844
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "cold": {
+          "nrmse": 1.074288265421442,
+          "seconds": 0.0011116000000015447,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.9759527192207751,
+          "seconds": 0.025069481000002725
+        },
+        "compact": {
+          "nrmse": 1.074288265421442,
+          "seconds": 0.002789481000036176,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 1.0742882654214416,
+          "seconds": 0.032596858000033535
+        },
+        "dev9": {
+          "nrmse": 1.0742882654214423,
+          "seconds": 0.04168166599998813,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "compact": {
+          "nrmse": 0.975248155681905,
+          "seconds": 0.002860886999997092,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.975248155681905,
+          "seconds": 0.0013431470000000445,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.9409526054653132,
+          "seconds": 0.04093173899997282,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.9491056424599661,
+          "seconds": 0.027513501999976597
+        },
+        "ridge": {
+          "nrmse": 0.975248155681905,
+          "seconds": 0.0345012089999841
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.13389567299998362,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 145,
+        "ridge": {
+          "nrmse": 0.8223824986826438,
+          "seconds": 0.031222173000003295
+        },
+        "dev9": {
+          "nrmse": 0.9227742637051405,
+          "seconds": 0.035689463999972304,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.7776940784980081,
+          "seconds": 0.028915164000011373
+        },
+        "cold": {
+          "nrmse": 0.7622678338380275,
+          "seconds": 0.0013646710000330131,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.8412563143730872,
+          "seconds": 0.0028618089999667973,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 1.1523661458942434,
+          "seconds": 0.035720265999998446,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8028562140487631,
+          "seconds": 0.0024705980000021555,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.8586540515495394,
+          "seconds": 0.026365687000009075
+        },
+        "cold": {
+          "nrmse": 0.8398451716378098,
+          "seconds": 0.0016961750000064058,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.8398451716378098,
+          "seconds": 0.038763333000019884
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 145,
+        "dev9": {
+          "nrmse": 1.1453993615428475,
+          "seconds": 0.03684574599998314,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.9531924779446705,
+          "seconds": 0.036512675999972544
+        },
+        "trees": {
+          "nrmse": 0.9343753419113678,
+          "seconds": 0.02871992100000398
+        },
+        "cold": {
+          "nrmse": 0.9531924779446703,
+          "seconds": 0.0013220029999843064,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.9284015979691956,
+          "seconds": 0.0023321799999962423,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 144,
+        "dev9": {
+          "nrmse": 0.856857339980701,
+          "seconds": 0.038963883999997506,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.856857339980701,
+          "seconds": 0.039424336000024596
+        },
+        "compact": {
+          "nrmse": 0.856857339980701,
+          "seconds": 0.0021297259999641938,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.856857339980701,
+          "seconds": 0.0010765559999867946,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.8918055338312588,
+          "seconds": 0.02850418799999943
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.01984095100004879,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.7551564183036806,
+          "seconds": 0.04053627400003279
+        },
+        "trees": {
+          "nrmse": 0.7500628807938935,
+          "seconds": 0.029703586999971776
+        },
+        "compact": {
+          "nrmse": 0.667110885017216,
+          "seconds": 0.002139611000018249,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.8929681643041076,
+          "seconds": 0.025748801999952775,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.6786162482250057,
+          "seconds": 0.001093540999988818,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "compact": {
+          "nrmse": 0.7328152994134023,
+          "seconds": 0.002027722999969228,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.8488996138547933,
+          "seconds": 0.0010402510000062648,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8488996138547931,
+          "seconds": 0.020586974999957874,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.7504878924389026,
+          "seconds": 0.026521462000005158
+        },
+        "ridge": {
+          "nrmse": 0.848899613854793,
+          "seconds": 0.035682690000044204
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.5891453853600278,
+          "seconds": 0.0011501259999704416,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.5891453853600276,
+          "seconds": 0.03481119299999591
+        },
+        "dev9": {
+          "nrmse": 1.1236211764486266,
+          "seconds": 0.025049136999996335,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.6477934597210689,
+          "seconds": 0.027085867999971924
+        },
+        "compact": {
+          "nrmse": 0.559459062081927,
+          "seconds": 0.0019621550000010757,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.7100379348111973,
+          "seconds": 0.034620034999989
+        },
+        "trees": {
+          "nrmse": 0.6857993096734633,
+          "seconds": 0.027210805999970944
+        },
+        "cold": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.0013560459999553132,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.0015668610000147964,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.023462531000006948,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.017685169999992922,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.6464894736485057,
+          "seconds": 0.0011200100000223756,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.6565877937900096,
+          "seconds": 0.023645114999965244,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.737494392536088,
+          "seconds": 0.02618565799997441
+        },
+        "ridge": {
+          "nrmse": 0.6565877937900092,
+          "seconds": 0.03704592600001888
+        },
+        "compact": {
+          "nrmse": 0.5932038868512718,
+          "seconds": 0.00214781300002187,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.8798872437890352,
+          "seconds": 0.0012362749999965672,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.9792608242949322,
+          "seconds": 0.02875478299995393
+        },
+        "compact": {
+          "nrmse": 0.8887802339751856,
+          "seconds": 0.001980802999980824,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.8798872437890355,
+          "seconds": 0.022629280999979073,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.879887243789035,
+          "seconds": 0.04407313100000465
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "dev9": {
+          "nrmse": 0.8679980792938338,
+          "seconds": 0.022496472000000267,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.6785725324851104,
+          "seconds": 0.0016472430000362692,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.8679980792938335,
+          "seconds": 0.0011481930000059037,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.9579689307916954,
+          "seconds": 0.03701335700003483
+        },
+        "trees": {
+          "nrmse": 0.6842993409377838,
+          "seconds": 0.028889756000012312
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "dev9": {
+          "nrmse": 0.6910993708023765,
+          "seconds": 0.021705794000013157,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.6910993708023764,
+          "seconds": 0.0014588989999992918,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.733349416089106,
+          "seconds": 0.029088883999975224
+        },
+        "compact": {
+          "nrmse": 0.6348623398384748,
+          "seconds": 0.0021296560000223508,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.6910993708023767,
+          "seconds": 0.03921204200003103
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.02208751799997799,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "trees": {
+          "nrmse": 0.7650976694862411,
+          "seconds": 0.0318774899999994
+        },
+        "dev9": {
+          "nrmse": 0.7740463618071276,
+          "seconds": 0.03142247600004566,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8033154776359913,
+          "seconds": 0.0014234559999977137,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.803315477635992,
+          "seconds": 0.0395185159999869
+        },
+        "compact": {
+          "nrmse": 0.7523261070792117,
+          "seconds": 0.0022115280000321036,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.01
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.6034679403366793,
+          "seconds": 0.039437399000007645
+        },
+        "trees": {
+          "nrmse": 0.7165377038313069,
+          "seconds": 0.029471698999998353
+        },
+        "dev9": {
+          "nrmse": 0.6034679403366795,
+          "seconds": 0.03094975900000918,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.603467940336679,
+          "seconds": 0.0021444909999672745,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.603467940336679,
+          "seconds": 0.0010335620000319068,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.8338182105942664,
+          "seconds": 0.042925919000026624
+        },
+        "dev9": {
+          "nrmse": 0.7943284234539448,
+          "seconds": 0.024635194000040883,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.7943284234539448,
+          "seconds": 0.0012529119999840077,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.6578212000877743,
+          "seconds": 0.002472302999990461,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.691625456290668,
+          "seconds": 0.02850046100002146
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "trees": {
+          "nrmse": 0.8425879370355928,
+          "seconds": 0.025663449000035143
+        },
+        "ridge": {
+          "nrmse": 0.8441655277812089,
+          "seconds": 0.04086864900000364
+        },
+        "cold": {
+          "nrmse": 0.6278740481164963,
+          "seconds": 0.0011814750000098684,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.6607177564868749,
+          "seconds": 0.0023418979999974,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.6278740481164956,
+          "seconds": 0.02607990400002791,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.017391672999963248,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.7551564183036806,
+          "seconds": 0.034995906000006016
+        },
+        "trees": {
+          "nrmse": 0.7500628807938935,
+          "seconds": 0.02712936099999297
+        },
+        "compact": {
+          "nrmse": 0.6770855735528153,
+          "seconds": 0.002118250999956217,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.001
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.8929681643041076,
+          "seconds": 0.023385837000034826,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.6786162482250057,
+          "seconds": 0.0009821549999742274,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "compact": {
+          "nrmse": 0.8488996138547933,
+          "seconds": 0.0020189830000276743,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.8488996138547933,
+          "seconds": 0.000976606999984142,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8488996138547931,
+          "seconds": 0.019930267000006552,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.7504878924389026,
+          "seconds": 0.02753785400000197
+        },
+        "ridge": {
+          "nrmse": 0.848899613854793,
+          "seconds": 0.036523191000014776
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.5891453853600278,
+          "seconds": 0.0010633670000288475,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.5891453853600276,
+          "seconds": 0.03470497000000705
+        },
+        "dev9": {
+          "nrmse": 1.1236211764486266,
+          "seconds": 0.02327740499998754,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.6477934597210689,
+          "seconds": 0.027004853999983425
+        },
+        "compact": {
+          "nrmse": 0.5891453853600278,
+          "seconds": 0.0020905810000044767,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.7100379348111973,
+          "seconds": 0.03987664900000709
+        },
+        "trees": {
+          "nrmse": 0.6857993096734633,
+          "seconds": 0.027289560999975038
+        },
+        "cold": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.0012625570000182051,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.0019182220000288908,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.7665478604955661,
+          "seconds": 0.0238932400000067,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.022596817000021474,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.6464894736485057,
+          "seconds": 0.0012843189999784954,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.6464894736485056,
+          "seconds": 0.024705052000001615,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.737494392536088,
+          "seconds": 0.028753831999949853
+        },
+        "ridge": {
+          "nrmse": 0.6565877937900092,
+          "seconds": 0.036661629000036555
+        },
+        "compact": {
+          "nrmse": 0.6464894736485057,
+          "seconds": 0.002018700999997236,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "cold": {
+          "nrmse": 0.8798872437890352,
+          "seconds": 0.001728135000007569,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.9792608242949322,
+          "seconds": 0.030452384000000166
+        },
+        "compact": {
+          "nrmse": 0.8798872437890352,
+          "seconds": 0.002168126000015036,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.8798872437890355,
+          "seconds": 0.024145611999983885,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.879887243789035,
+          "seconds": 0.04178430199999639
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "dev9": {
+          "nrmse": 0.8679980792938338,
+          "seconds": 0.02706563700002107,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8679980792938335,
+          "seconds": 0.001933183000005556,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.8679980792938335,
+          "seconds": 0.00182903699999315,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.9579689307916954,
+          "seconds": 0.041499543999975685
+        },
+        "trees": {
+          "nrmse": 0.6842993409377838,
+          "seconds": 0.03121587099997214
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "dev9": {
+          "nrmse": 0.6910993708023765,
+          "seconds": 0.02726570800001582,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.6910993708023764,
+          "seconds": 0.0020924829999557915,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.733349416089106,
+          "seconds": 0.03002508200000875
+        },
+        "compact": {
+          "nrmse": 0.6910993708023764,
+          "seconds": 0.0022275359999639477,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.6910993708023767,
+          "seconds": 0.04964217299999518
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.018844685999965805,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 30,
+        "trees": {
+          "nrmse": 0.7650976694862411,
+          "seconds": 0.029235957000025792
+        },
+        "dev9": {
+          "nrmse": 0.8033154776359919,
+          "seconds": 0.021318876999998793,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8033154776359913,
+          "seconds": 0.0010710390000099324,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.803315477635992,
+          "seconds": 0.034296655999980885
+        },
+        "compact": {
+          "nrmse": 0.8033154776359913,
+          "seconds": 0.0016887659999724747,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.6034679403366793,
+          "seconds": 0.038840580999988106
+        },
+        "trees": {
+          "nrmse": 0.7165377038313069,
+          "seconds": 0.03029217300002074
+        },
+        "dev9": {
+          "nrmse": 0.6034679403366795,
+          "seconds": 0.025257631999977548,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.603467940336679,
+          "seconds": 0.002014154999983475,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.603467940336679,
+          "seconds": 0.0013528320000091298,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 30,
+        "ridge": {
+          "nrmse": 0.8338182105942664,
+          "seconds": 0.036428017999980966
+        },
+        "dev9": {
+          "nrmse": 0.7943284234539448,
+          "seconds": 0.021278565999978127,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.7943284234539448,
+          "seconds": 0.0012704580000217902,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.7943284234539448,
+          "seconds": 0.001963949000014509,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "trees": {
+          "nrmse": 0.691625456290668,
+          "seconds": 0.02981014899995671
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 30,
+        "trees": {
+          "nrmse": 0.8425879370355928,
+          "seconds": 0.028285929999981363
+        },
+        "ridge": {
+          "nrmse": 0.8441655277812089,
+          "seconds": 0.03942045200000166
+        },
+        "cold": {
+          "nrmse": 0.6278740481164963,
+          "seconds": 0.0011880740000265178,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.6278740481164963,
+          "seconds": 0.0019126020000044264,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "dev9": {
+          "nrmse": 0.6278740481164956,
+          "seconds": 0.022832439000012528,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 82411,
+    "source": [
+      [
+        false,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.012737870000023577,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 28,
+        "n_test": 21,
+        "dev9": {
+          "nrmse": 0.5541735541286561,
+          "seconds": 0.0015888660000200616,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.7030651515719349,
+          "seconds": 0.002166874000010921,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ],
+          "laws": 1
+        },
+        "ridge": {
+          "nrmse": 0.7224739665485903,
+          "seconds": 0.043295400999966205
+        },
+        "trees": {
+          "nrmse": 0.7948692942416735,
+          "seconds": 0.032068500999969274
+        },
+        "cold": {
+          "nrmse": 0.7224739665485903,
+          "seconds": 0.0014009239999950296,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 27,
+        "n_test": 21,
+        "trees": {
+          "nrmse": 0.7962617150305865,
+          "seconds": 0.03010830700003453
+        },
+        "ridge": {
+          "nrmse": 0.8876649729885596,
+          "seconds": 0.036640467999973225
+        },
+        "cold": {
+          "nrmse": 0.7612351083654809,
+          "seconds": 0.0013964670000063961,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.945183417396036,
+          "seconds": 0.0020002939999699265,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 1.200615406357982,
+          "seconds": 0.0016559860000029403,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 27,
+        "n_test": 21,
+        "trees": {
+          "nrmse": 0.7088639695240709,
+          "seconds": 0.025534507999964262
+        },
+        "compact": {
+          "nrmse": 0.6789455095217346,
+          "seconds": 0.002262647999998535,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 1
+        },
+        "ridge": {
+          "nrmse": 0.6789455095217346,
+          "seconds": 0.037131494999982806
+        },
+        "cold": {
+          "nrmse": 0.6789455095217346,
+          "seconds": 0.0012831369999730668,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.8049939537924912,
+          "seconds": 0.0014413249999734035,
+          "route": "fallback"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 27,
+        "n_test": 21,
+        "compact": {
+          "nrmse": 0.7901210815120285,
+          "seconds": 0.002098752000051718,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 1
+        },
+        "dev9": {
+          "nrmse": 0.8286605579283344,
+          "seconds": 0.0012410940000222581,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.7901210815120285,
+          "seconds": 0.0012496670000246013,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.7901210815120285,
+          "seconds": 0.035652943000002324
+        },
+        "trees": {
+          "nrmse": 0.7706406543143685,
+          "seconds": 0.027274669000007634
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.019272060999981022,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 28,
+        "n_test": 21,
+        "dev9": {
+          "nrmse": 1.0617332009680642,
+          "seconds": 0.00229506699997728,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8394809666268861,
+          "seconds": 0.0012990810000133024,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.8533654329842545,
+          "seconds": 0.0023210749999975633,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.9490125315739377,
+          "seconds": 0.03479394099997535
+        },
+        "trees": {
+          "nrmse": 0.9153404354743981,
+          "seconds": 0.030424659000004795
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 27,
+        "n_test": 21,
+        "compact": {
+          "nrmse": 0.5565722246343159,
+          "seconds": 0.001757358999952885,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.5565722246343159,
+          "seconds": 0.03551582400001507
+        },
+        "trees": {
+          "nrmse": 0.5526550320353975,
+          "seconds": 0.026308238000012807
+        },
+        "dev9": {
+          "nrmse": 0.6684250039363294,
+          "seconds": 0.0018611149999969712,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.5565722246343159,
+          "seconds": 0.0014903980000440242,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 27,
+        "n_test": 21,
+        "dev9": {
+          "nrmse": 1.0493875032052506,
+          "seconds": 0.0013652800000159004,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 1.0165014093151572,
+          "seconds": 0.0015907589999528682,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 1.0075923426130182,
+          "seconds": 0.027393818000007286
+        },
+        "ridge": {
+          "nrmse": 1.0165014093151572,
+          "seconds": 0.034947666999983085
+        },
+        "compact": {
+          "nrmse": 0.978549974284395,
+          "seconds": 0.002156618000014987,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 27,
+        "n_test": 21,
+        "trees": {
+          "nrmse": 0.842959745498939,
+          "seconds": 0.029000732000042717
+        },
+        "ridge": {
+          "nrmse": 0.7017067560992617,
+          "seconds": 0.03761421500001916
+        },
+        "cold": {
+          "nrmse": 0.7982627667799631,
+          "seconds": 0.0012269220000007408,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.827420983601957,
+          "seconds": 0.0016530920000263905,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.7877524966177096,
+          "seconds": 0.0023776099999963662,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ],
+          "laws": 2
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.022562882999977774,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 28,
+        "n_test": 21,
+        "trees": {
+          "nrmse": 0.969380020003256,
+          "seconds": 0.02917478299997356
+        },
+        "compact": {
+          "nrmse": 0.9077015976248456,
+          "seconds": 0.002120364999996127,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 2
+        },
+        "ridge": {
+          "nrmse": 0.8708658407739295,
+          "seconds": 0.041478718999997
+        },
+        "dev9": {
+          "nrmse": 0.880092132533224,
+          "seconds": 0.0018174289999706161,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.9077015976248456,
+          "seconds": 0.0009795010000175353,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 27,
+        "n_test": 21,
+        "dev9": {
+          "nrmse": 0.6237394694840607,
+          "seconds": 0.0018662919999883343,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.667919951457298,
+          "seconds": 0.0012052499999981592,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.667919951457298,
+          "seconds": 0.036897769999995944
+        },
+        "trees": {
+          "nrmse": 0.7116343050455914,
+          "seconds": 0.027607858999999735
+        },
+        "compact": {
+          "nrmse": 0.6258415970186589,
+          "seconds": 0.002136088000042946,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ],
+          "laws": 2
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 27,
+        "n_test": 21,
+        "ridge": {
+          "nrmse": 0.806819267819173,
+          "seconds": 0.03631617600001391
+        },
+        "dev9": {
+          "nrmse": 0.7744006004411401,
+          "seconds": 0.0014420759999893562,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.8175660756050889,
+          "seconds": 0.027752006000014262
+        },
+        "compact": {
+          "nrmse": 0.7048051031596625,
+          "seconds": 0.0022673249999911604,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.806819267819173,
+          "seconds": 0.0011850899999785725,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 27,
+        "n_test": 21,
+        "dev9": {
+          "nrmse": 0.8770627459763839,
+          "seconds": 0.001411139000026651,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.813334200119846,
+          "seconds": 0.03741776099997196
+        },
+        "trees": {
+          "nrmse": 0.8022325857216523,
+          "seconds": 0.028018856000016967
+        },
+        "compact": {
+          "nrmse": 0.8780010073041213,
+          "seconds": 0.0022316409999803,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ],
+          "laws": 2
+        },
+        "cold": {
+          "nrmse": 0.813334200119846,
+          "seconds": 0.0010497370000166484,
+          "route": "raw"
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 82411,
+    "source": [
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ]
+    ],
+    "prep_seconds": 0.012136546000022008,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 82411,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 65,
+        "cold": {
+          "nrmse": 0.8251586821302679,
+          "seconds": 0.0016714399999955276,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.853970675350581,
+          "seconds": 0.02879088499997806
+        },
+        "compact": {
+          "nrmse": 0.8251586821302679,
+          "seconds": 0.0014225059999830592,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 0
+        },
+        "dev9": {
+          "nrmse": 0.922638825678585,
+          "seconds": 0.014341867999974056,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.825158682130268,
+          "seconds": 0.03754723499997681
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82411,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 65,
+        "dev9": {
+          "nrmse": 0.9356710602042523,
+          "seconds": 0.011222031999977844,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.9356710602042523,
+          "seconds": 0.0010373779999781618,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.8769082078839344,
+          "seconds": 0.027201348999994934
+        },
+        "compact": {
+          "nrmse": 0.9356710602042523,
+          "seconds": 0.0013154650000046786,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 0
+        },
+        "ridge": {
+          "nrmse": 0.9356710602042523,
+          "seconds": 0.03821198299999651
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82411,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 65,
+        "cold": {
+          "nrmse": 0.7973981768930438,
+          "seconds": 0.0011659109999868633,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.7973981768930438,
+          "seconds": 0.01168721099998038,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.7167098008741847,
+          "seconds": 0.03630811499999709
+        },
+        "trees": {
+          "nrmse": 0.7442797352144522,
+          "seconds": 0.026803721000021596
+        },
+        "compact": {
+          "nrmse": 0.7973981768930438,
+          "seconds": 0.0010954749999996238,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82411,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 65,
+        "cold": {
+          "nrmse": 0.9146443999797301,
+          "seconds": 0.0011201219999747991,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.9183642301983662,
+          "seconds": 0.029042423000021245
+        },
+        "compact": {
+          "nrmse": 0.9146443999797301,
+          "seconds": 0.0016510699999798817,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 0
+        },
+        "dev9": {
+          "nrmse": 0.9146443999797302,
+          "seconds": 0.0110262179999836,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.8815652017687625,
+          "seconds": 0.03519728600002736
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 82412,
+    "source": [
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ]
+    ],
+    "prep_seconds": 0.010436683000023095,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 82412,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 65,
+        "cold": {
+          "nrmse": 0.9313131753525783,
+          "seconds": 0.0011761260000184848,
+          "route": "raw"
+        },
+        "dev9": {
+          "nrmse": 0.9729847030895287,
+          "seconds": 0.01068721900003311,
+          "route": "fallback"
+        },
+        "ridge": {
+          "nrmse": 0.9313131753525783,
+          "seconds": 0.035035513000025276
+        },
+        "compact": {
+          "nrmse": 0.9313131753525783,
+          "seconds": 0.0011026260000335242,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 0
+        },
+        "trees": {
+          "nrmse": 0.9251232752704913,
+          "seconds": 0.02706213000004709
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82412,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 65,
+        "dev9": {
+          "nrmse": 0.8339981481015085,
+          "seconds": 0.011467671999980666,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8339981481015085,
+          "seconds": 0.001165449999973589,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 0
+        },
+        "ridge": {
+          "nrmse": 0.8339981481015086,
+          "seconds": 0.036367643999994925
+        },
+        "cold": {
+          "nrmse": 0.8339981481015085,
+          "seconds": 0.001320533000011892,
+          "route": "raw"
+        },
+        "trees": {
+          "nrmse": 0.8005657675190714,
+          "seconds": 0.028083503999994264
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82412,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 65,
+        "ridge": {
+          "nrmse": 0.8225234128234952,
+          "seconds": 0.034563844999979665
+        },
+        "dev9": {
+          "nrmse": 0.8451753990780695,
+          "seconds": 0.010597365000023728,
+          "route": "fallback"
+        },
+        "trees": {
+          "nrmse": 0.8574595994954705,
+          "seconds": 0.0274387150000166
+        },
+        "cold": {
+          "nrmse": 0.8451753990780695,
+          "seconds": 0.0008687150000241672,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.8451753990780695,
+          "seconds": 0.001021213000001353,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82412,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 65,
+        "compact": {
+          "nrmse": 0.87249676362747,
+          "seconds": 0.000989405000041188,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 0
+        },
+        "cold": {
+          "nrmse": 0.87249676362747,
+          "seconds": 0.001143416999980218,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.8724967636274702,
+          "seconds": 0.03381014299998242
+        },
+        "trees": {
+          "nrmse": 0.7820733587882814,
+          "seconds": 0.027766158000019914
+        },
+        "dev9": {
+          "nrmse": 0.818136482863621,
+          "seconds": 0.011621582000032049,
+          "route": "fallback"
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        false,
+        false
+      ]
+    ],
+    "prep_seconds": 0.013500863999979629,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 82413,
+        "task": 0,
+        "n_train": 32,
+        "n_test": 65,
+        "dev9": {
+          "nrmse": 0.8741002806338048,
+          "seconds": 0.021725826999954734,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8741002806338048,
+          "seconds": 0.0011581990000308906,
+          "route": "raw"
+        },
+        "compact": {
+          "nrmse": 0.8741002806338048,
+          "seconds": 0.0016464419999806523,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.8872732929461473,
+          "seconds": 0.02571794100003899
+        },
+        "ridge": {
+          "nrmse": 0.8741002806338048,
+          "seconds": 0.03580011000002514
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82413,
+        "task": 1,
+        "n_train": 32,
+        "n_test": 65,
+        "trees": {
+          "nrmse": 0.8019539773353338,
+          "seconds": 0.02490758400000459
+        },
+        "ridge": {
+          "nrmse": 0.8270308329000294,
+          "seconds": 0.03491605400000708
+        },
+        "dev9": {
+          "nrmse": 0.8372043554560544,
+          "seconds": 0.020349350000003597,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.8092742495586118,
+          "seconds": 0.0022350259999939226,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 1
+        },
+        "cold": {
+          "nrmse": 0.8092742495586118,
+          "seconds": 0.0011855310000328245,
+          "route": "raw"
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82413,
+        "task": 2,
+        "n_train": 32,
+        "n_test": 65,
+        "cold": {
+          "nrmse": 0.9346277231580261,
+          "seconds": 0.0010851399999864952,
+          "route": "raw"
+        },
+        "ridge": {
+          "nrmse": 0.9346277231580261,
+          "seconds": 0.03276340999997274
+        },
+        "dev9": {
+          "nrmse": 0.9346277231580261,
+          "seconds": 0.01919961300001205,
+          "route": "fallback"
+        },
+        "compact": {
+          "nrmse": 0.9346277231580261,
+          "seconds": 0.002071181000019351,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ],
+          "laws": 1
+        },
+        "trees": {
+          "nrmse": 0.8433048938516826,
+          "seconds": 0.02470170499998403
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 82413,
+        "task": 3,
+        "n_train": 32,
+        "n_test": 65,
+        "compact": {
+          "nrmse": 0.8607856745273329,
+          "seconds": 0.0019253220000337024,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ],
+          "laws": 1
+        },
+        "ridge": {
+          "nrmse": 0.8776231990957051,
+          "seconds": 0.03471900699997832
+        },
+        "trees": {
+          "nrmse": 0.8262841038661752,
+          "seconds": 0.026218933999984984
+        },
+        "dev9": {
+          "nrmse": 0.8607856745273329,
+          "seconds": 0.01714998300002435,
+          "route": "fallback"
+        },
+        "cold": {
+          "nrmse": 0.8607856745273329,
+          "seconds": 0.001094444000045769,
+          "route": "raw"
+        }
+      }
+    ]
+  },
+  {
+    "name": "engel",
+    "seed": 82411,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.0028471250000166037,
+    "rows": []
+  },
+  {
+    "name": "engel",
+    "seed": 82412,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.0030688589999954274,
+    "rows": []
+  },
+  {
+    "name": "engel",
+    "seed": 82413,
+    "source": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "prep_seconds": 0.003867667999998048,
+    "rows": []
+  }
+]

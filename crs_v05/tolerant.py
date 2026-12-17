@@ -57,12 +57,14 @@ def refine(s):
     # Keep only the strongest hypotheses per block, with a short power lattice.
     from itertools import islice
 
+    from .stable import feature_matrix
+
     stream = iter(atoms(s.d))
     while True:
         nodes = list(islice(stream, 512))
         if not nodes:
             break
-        L = np.log(abs(np.stack([value(q, X) for q in nodes]))) * weight
+        L = np.log(abs(feature_matrix(nodes, X))) * weight
         idx = np.flatnonzero(np.isfinite(L).all(1))
         coeff = L[idx] @ inv.T
         R = L[idx] - (coeff @ B.T) * weight

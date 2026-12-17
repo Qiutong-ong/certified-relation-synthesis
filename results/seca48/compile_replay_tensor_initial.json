@@ -1,0 +1,122 @@
+[
+  {
+    "name": 0,
+    "mode": "meta",
+    "test": 130,
+    "max_abs": 1.3322676295501878e-15,
+    "seconds": [
+      0.002865852000013547,
+      0.004545634999999493
+    ],
+    "quad_tensor": true,
+    "radial": false
+  },
+  {
+    "name": 0,
+    "mode": "directional",
+    "test": 130,
+    "max_abs": 2.3314683517128287e-15,
+    "seconds": [
+      0.0029531940000424584,
+      0.005178008000029877
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 1,
+    "mode": "meta",
+    "test": 134,
+    "max_abs": 2.6645352591003757e-15,
+    "seconds": [
+      0.002952572000026521,
+      0.00544287799993981
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 1,
+    "mode": "directional",
+    "test": 134,
+    "max_abs": 7.750744490664374e-15,
+    "seconds": [
+      0.002854474999935519,
+      0.005652804999954242
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 3,
+    "mode": "meta",
+    "test": 135,
+    "max_abs": 9.547918011776346e-15,
+    "seconds": [
+      0.002895917000046211,
+      0.005421125000111715
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 3,
+    "mode": "directional",
+    "test": 135,
+    "max_abs": 1.3933298959045715e-14,
+    "seconds": [
+      0.0030716919999349557,
+      0.005564020000065284
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 5,
+    "mode": "meta",
+    "test": 134,
+    "max_abs": 2.886579864025407e-15,
+    "seconds": [
+      0.0031472959999518935,
+      0.00536060499996438
+    ],
+    "quad_tensor": true,
+    "radial": false
+  },
+  {
+    "name": 5,
+    "mode": "directional",
+    "test": 134,
+    "max_abs": 4.9960036108132044e-15,
+    "seconds": [
+      0.00503278999997292,
+      0.009590151999987029
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 9,
+    "mode": "meta",
+    "test": 132,
+    "max_abs": 1.3877787807814457e-14,
+    "seconds": [
+      0.0028716399999666464,
+      0.005453442999964864
+    ],
+    "quad_tensor": true,
+    "radial": true
+  },
+  {
+    "name": 9,
+    "mode": "directional",
+    "test": 132,
+    "max_abs": 1.2101430968414206e-14,
+    "seconds": [
+      0.002922617999956856,
+      0.005540473999985807
+    ],
+    "quad_tensor": true,
+    "radial": true
+  }
+]

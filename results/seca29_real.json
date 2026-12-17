@@ -1,0 +1,5896 @@
+[
+  {
+    "name": "photo0_16_cross",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.09958804400002919,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.2225637185219943,
+          "route": "placed",
+          "weight": 0.45723397942669597,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.012027717999899323
+        },
+        "conditioned0": {
+          "nrmse": 0.22276980301745122,
+          "route": "conditioned",
+          "weight": 0.45585691749236884,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.015997049999896262
+        },
+        "placed1": {
+          "nrmse": 0.2225637185219943,
+          "route": "placed",
+          "weight": 0.45723397942669597,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.012944226999934472
+        },
+        "metric1": {
+          "nrmse": 0.22686833300805004,
+          "route": "metric",
+          "weight": 0.3637148540614867,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.00918121999984578
+        },
+        "conditioned1": {
+          "nrmse": 0.22276980301745122,
+          "route": "conditioned",
+          "weight": 0.45585691749236884,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.016477373000270745
+        },
+        "position1": {
+          "nrmse": 0.2330549626453189,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01040386699969531
+        },
+        "metric0": {
+          "nrmse": 0.22686833300805004,
+          "route": "metric",
+          "weight": 0.3637148540614867,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.008382209000046714
+        },
+        "position0": {
+          "nrmse": 0.2330549626453189,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.010744075999809866
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.2096846616788269,
+          "route": "metric",
+          "weight": 0.6078277047362247,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.015758561999973608
+        },
+        "placed1": {
+          "nrmse": 0.2085153783078719,
+          "route": "placed",
+          "weight": 0.7994627278087721,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.015005355000084819
+        },
+        "position0": {
+          "nrmse": 0.2031192350755603,
+          "route": "global",
+          "weight": 0.8557152670934365,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.013496907999979157
+        },
+        "placed0": {
+          "nrmse": 0.2085153783078719,
+          "route": "placed",
+          "weight": 0.7994627278087721,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01960737199988216
+        },
+        "metric0": {
+          "nrmse": 0.2096846616788269,
+          "route": "metric",
+          "weight": 0.6078277047362247,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.013455478000196308
+        },
+        "conditioned1": {
+          "nrmse": 0.20862117821842815,
+          "route": "conditioned",
+          "weight": 0.8012108002192435,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.017498539999905915
+        },
+        "position1": {
+          "nrmse": 0.2031192350755603,
+          "route": "global",
+          "weight": 0.8557152670934365,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.014366441999754898
+        },
+        "conditioned0": {
+          "nrmse": 0.20862117821842815,
+          "route": "conditioned",
+          "weight": 0.8012108002192435,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.017585163000148896
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.024949044000095455
+        },
+        "conditioned1": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.03012789700005669
+        },
+        "position1": {
+          "nrmse": 0.20303128010324345,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.027416257999902882
+        },
+        "conditioned0": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.033085854000091786
+        },
+        "metric1": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.024237433000052988
+        },
+        "placed1": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.025981908999710868
+        },
+        "position0": {
+          "nrmse": 0.20303128010324345,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.026694396000038978
+        },
+        "placed0": {
+          "nrmse": 0.20011264392536518,
+          "route": "metric",
+          "weight": 0.816983568142907,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02954691200011439
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned1": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.015814153000064834
+        },
+        "position1": {
+          "nrmse": 0.20178101836531315,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011177617000157625
+        },
+        "conditioned0": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012150058999850444
+        },
+        "metric0": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.00959099600004265
+        },
+        "position0": {
+          "nrmse": 0.20178101836531315,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012776659999872209
+        },
+        "placed0": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012574937999943359
+        },
+        "placed1": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011623185000189551
+        },
+        "metric1": {
+          "nrmse": 0.20826490899563266,
+          "route": "metric",
+          "weight": 0.6710805367334087,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.009252572000150394
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.2610264425608516,
+          "route": "global",
+          "weight": 0.7250065535306929,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.014660450000064884
+        },
+        "conditioned1": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.018434509000144317
+        },
+        "conditioned0": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.016991644999961864
+        },
+        "position1": {
+          "nrmse": 0.2610264425608516,
+          "route": "global",
+          "weight": 0.7250065535306929,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.014529121999657946
+        },
+        "placed0": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.014232739999897603
+        },
+        "placed1": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012828648000322573
+        },
+        "metric1": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011066778999975213
+        },
+        "metric0": {
+          "nrmse": 0.255464926945136,
+          "route": "metric",
+          "weight": 0.5835055717992067,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012858698999934859
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.029168796999783808
+        },
+        "metric1": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.023922067000057723
+        },
+        "conditioned1": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.030988476000402443
+        },
+        "position1": {
+          "nrmse": 0.20181764603530633,
+          "route": "local",
+          "weight": 0.7487182596278785,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.02698961700025393
+        },
+        "placed1": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.026214411000182736
+        },
+        "conditioned0": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.028149812999799906
+        },
+        "position0": {
+          "nrmse": 0.20181764603530633,
+          "route": "local",
+          "weight": 0.7487182596278785,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.025377813999966747
+        },
+        "metric0": {
+          "nrmse": 0.2055293527195754,
+          "route": "metric",
+          "weight": 0.6489503739800716,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.020288579999942158
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_same",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.09450940300030197,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.010252601000047434
+        },
+        "conditioned0": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012707537000096636
+        },
+        "placed1": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.010529340999710257
+        },
+        "metric1": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.008129920000101265
+        },
+        "conditioned1": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012070466999830387
+        },
+        "position1": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.009109510000143928
+        },
+        "metric0": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.009452695000163658
+        },
+        "position0": {
+          "nrmse": 0.24114371987271205,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.008835824000016146
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.021287432000008266
+        },
+        "placed1": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.0203628980002577
+        },
+        "position0": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.018886753000060708
+        },
+        "placed0": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.017839341000126296
+        },
+        "metric0": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01750137499993798
+        },
+        "conditioned1": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02625941300038903
+        },
+        "position1": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.017368616000112524
+        },
+        "conditioned0": {
+          "nrmse": 0.1892598068048185,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.026954635000038252
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.020487252000293665
+        },
+        "conditioned1": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.03131686400001854
+        },
+        "position1": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.026470219000202633
+        },
+        "conditioned0": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.030591968999942765
+        },
+        "metric1": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.020288375999825803
+        },
+        "placed1": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.025107059000220033
+        },
+        "position0": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.021969055999761622
+        },
+        "placed0": {
+          "nrmse": 0.18471112038969398,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.029834265000317828
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned1": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015875464999680844
+        },
+        "position1": {
+          "nrmse": 0.23209971460120937,
+          "route": "global",
+          "weight": 0.16667406639900847,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.014852199000415567
+        },
+        "conditioned0": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.013903879999816127
+        },
+        "metric0": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.009644140000091284
+        },
+        "position0": {
+          "nrmse": 0.23209971460120937,
+          "route": "global",
+          "weight": 0.16667406639900847,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.011219515999982832
+        },
+        "placed0": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012188744000013685
+        },
+        "placed1": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01096728999982588
+        },
+        "metric1": {
+          "nrmse": 0.24536612476682362,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.0077864269997007796
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.25233535312757616,
+          "route": "global",
+          "weight": 0.8526059075105193,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.019177628000306868
+        },
+        "conditioned1": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.018429840999942826
+        },
+        "conditioned0": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015452493999873695
+        },
+        "position1": {
+          "nrmse": 0.25233535312757616,
+          "route": "global",
+          "weight": 0.8526059075105193,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.014701608999985183
+        },
+        "placed0": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.014902396000252338
+        },
+        "placed1": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.016115854999952717
+        },
+        "metric1": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.011784994000208826
+        },
+        "metric0": {
+          "nrmse": 0.25032926606503547,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015170698000019911
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02626063299976522
+        },
+        "metric1": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.025435665999793855
+        },
+        "conditioned1": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02917815899991183
+        },
+        "position1": {
+          "nrmse": 0.20307642760955255,
+          "route": "local",
+          "weight": 0.6597936335698923,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.030477202999918518
+        },
+        "placed1": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02967198999976972
+        },
+        "conditioned0": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.03525795600035053
+        },
+        "position0": {
+          "nrmse": 0.20307642760955255,
+          "route": "local",
+          "weight": 0.6597936335698923,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.026597777000006317
+        },
+        "metric0": {
+          "nrmse": 0.19652818704721287,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.020542624999961845
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.078326941999876,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.011860502999752498
+        },
+        "position1": {
+          "nrmse": 0.22600475246734877,
+          "route": "global",
+          "weight": 0.7621263280437044,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.011746323999886954
+        },
+        "conditioned1": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.017940008000095986
+        },
+        "conditioned0": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.016104749999612977
+        },
+        "placed0": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.016025881000132358
+        },
+        "position0": {
+          "nrmse": 0.22600475246734877,
+          "route": "global",
+          "weight": 0.7621263280437044,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01260839600035979
+        },
+        "placed1": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.012432656999862957
+        },
+        "metric0": {
+          "nrmse": 0.22288767799227016,
+          "route": "metric",
+          "weight": 0.4439543021793973,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.012752308000017365
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014364424999712355
+        },
+        "placed0": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.022160193000217987
+        },
+        "position1": {
+          "nrmse": 0.23434553417873177,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.019880718999957026
+        },
+        "conditioned0": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.028007335999973293
+        },
+        "conditioned1": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.024971999000172218
+        },
+        "position0": {
+          "nrmse": 0.23434553417873177,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01758116599967252
+        },
+        "placed1": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.0187030560000494
+        },
+        "metric1": {
+          "nrmse": 0.22644388822907263,
+          "route": "metric",
+          "weight": 0.7357405516322945,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015573064999898634
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.2103399696356949,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03175594000003912
+        },
+        "metric1": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02852596899992932
+        },
+        "metric0": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.030965303999892058
+        },
+        "placed1": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.035165325999969355
+        },
+        "conditioned1": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.040137747999779094
+        },
+        "placed0": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03476347700006954
+        },
+        "conditioned0": {
+          "nrmse": 0.21008828221112574,
+          "route": "metric",
+          "weight": 0.9689641155344697,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03864115299984405
+        },
+        "position1": {
+          "nrmse": 0.2103399696356949,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.031472392000068794
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01321371399990312
+        },
+        "metric1": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.010414815999865823
+        },
+        "position1": {
+          "nrmse": 0.2488920380889629,
+          "route": "local",
+          "weight": 0.48526105811908926,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01407842900016476
+        },
+        "placed1": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.013806388999910268
+        },
+        "position0": {
+          "nrmse": 0.2488920380889629,
+          "route": "local",
+          "weight": 0.48526105811908926,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.012998672999856353
+        },
+        "conditioned1": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.014670506000129535
+        },
+        "conditioned0": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015730544999769336
+        },
+        "placed0": {
+          "nrmse": 0.25353280755168195,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012568017999910808
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01921504499978255
+        },
+        "metric0": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.014950974000385031
+        },
+        "position1": {
+          "nrmse": 0.2651842361126267,
+          "route": "global",
+          "weight": 0.20695516011306092,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.017935065999608923
+        },
+        "placed1": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01754779700013387
+        },
+        "conditioned1": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.018752014000256167
+        },
+        "metric1": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015023814000414859
+        },
+        "position0": {
+          "nrmse": 0.2651842361126267,
+          "route": "global",
+          "weight": 0.20695516011306092,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01899240300008387
+        },
+        "placed0": {
+          "nrmse": 0.27577711751459877,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.016343037000297045
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.02512755299994751
+        },
+        "position1": {
+          "nrmse": 0.1812525009604921,
+          "route": "local",
+          "weight": 0.7368756824720655,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.03257895200022176
+        },
+        "conditioned0": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.04148624200024642
+        },
+        "position0": {
+          "nrmse": 0.1812525009604921,
+          "route": "local",
+          "weight": 0.7368756824720655,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.026777457999742182
+        },
+        "placed1": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.03553997800008801
+        },
+        "conditioned1": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.03692034599998806
+        },
+        "metric1": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.026944687999730377
+        },
+        "placed0": {
+          "nrmse": 0.17993518087137736,
+          "route": "metric",
+          "weight": 0.6006289988056495,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.03467678600009094
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_same",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.07352600300009726,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012205945000005158
+        },
+        "position1": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01132447999998476
+        },
+        "conditioned1": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01626476299998103
+        },
+        "conditioned0": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015548328000022593
+        },
+        "placed0": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012912597999729769
+        },
+        "position0": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012590143000124954
+        },
+        "placed1": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012765858999955526
+        },
+        "metric0": {
+          "nrmse": 0.2117430419818609,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.013196026999594324
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.1823371853864859,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.021268013000280916
+        },
+        "placed0": {
+          "nrmse": 0.1823371853864859,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.022601494999889837
+        },
+        "position1": {
+          "nrmse": 0.20152753874900725,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.027259146999767836
+        },
+        "conditioned0": {
+          "nrmse": 0.19500891659280248,
+          "route": "conditioned",
+          "weight": 0.5699795505335339,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.030798725999829912
+        },
+        "conditioned1": {
+          "nrmse": 0.19500891659280248,
+          "route": "conditioned",
+          "weight": 0.5699795505335339,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.027760198000123637
+        },
+        "position0": {
+          "nrmse": 0.20152753874900725,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.02380761699987488
+        },
+        "placed1": {
+          "nrmse": 0.1823371853864859,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01996873100006269
+        },
+        "metric1": {
+          "nrmse": 0.1823371853864859,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01620839800034446
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.18156246629541956,
+          "route": "global",
+          "weight": 0.5762032437509339,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.03141994599991449
+        },
+        "metric1": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02487396099968464
+        },
+        "metric0": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.023647459000130766
+        },
+        "placed1": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.030577350999919872
+        },
+        "conditioned1": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.03304293500013955
+        },
+        "placed0": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.029744409000159067
+        },
+        "conditioned0": {
+          "nrmse": 0.1623485854511043,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.0325542159998804
+        },
+        "position1": {
+          "nrmse": 0.18156246629541956,
+          "route": "global",
+          "weight": 0.5762032437509339,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.03039028099965435
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01371046300027956
+        },
+        "metric1": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.008573589000206994
+        },
+        "position1": {
+          "nrmse": 0.202612362348514,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.012663986000006844
+        },
+        "placed1": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014010114000029716
+        },
+        "position0": {
+          "nrmse": 0.202612362348514,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013840463000178715
+        },
+        "conditioned1": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.016325866999977734
+        },
+        "conditioned0": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.018756107999706728
+        },
+        "placed0": {
+          "nrmse": 0.221237659607172,
+          "route": "metric",
+          "weight": 0.33092656241306545,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014021062999745482
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01989684699992722
+        },
+        "metric0": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01251928500005306
+        },
+        "position1": {
+          "nrmse": 0.21986435792753453,
+          "route": "local",
+          "weight": 0.28604640796996866,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.016049131999807287
+        },
+        "placed1": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.014543661000061547
+        },
+        "conditioned1": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01823363099993003
+        },
+        "metric1": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012556391000089206
+        },
+        "position0": {
+          "nrmse": 0.21986435792753453,
+          "route": "local",
+          "weight": 0.28604640796996866,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01600879299985536
+        },
+        "placed0": {
+          "nrmse": 0.2228168171303688,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.0168487380001352
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.025858468000024004
+        },
+        "position1": {
+          "nrmse": 0.16816438586381846,
+          "route": "global",
+          "weight": 0.28086084986535775,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.031698058000074525
+        },
+        "conditioned0": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.030935200999920198
+        },
+        "position0": {
+          "nrmse": 0.16816438586381846,
+          "route": "global",
+          "weight": 0.28086084986535775,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.0307767409999542
+        },
+        "placed1": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02663000699976692
+        },
+        "conditioned1": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.032690301000002364
+        },
+        "metric1": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02289454299989302
+        },
+        "placed0": {
+          "nrmse": 0.15973804001987968,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.03060710999989169
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.0941125109998211,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011970498000209773
+        },
+        "conditioned0": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01862259700010327
+        },
+        "placed1": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.012468235000142158
+        },
+        "metric1": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.009479186000135087
+        },
+        "conditioned1": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013327568000022438
+        },
+        "position1": {
+          "nrmse": 0.6113805684149598,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01058390700018208
+        },
+        "metric0": {
+          "nrmse": 0.6366460452763013,
+          "route": "metric",
+          "weight": 0.543460276824246,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011851032000322448
+        },
+        "position0": {
+          "nrmse": 0.6113805684149598,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.011541172999841365
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011760116000004928
+        },
+        "placed1": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.019037255999592162
+        },
+        "position0": {
+          "nrmse": 0.5185298864771096,
+          "route": "local",
+          "weight": 0.9396424281663125,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01632035900001938
+        },
+        "placed0": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01717005299997254
+        },
+        "metric0": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014131993999853876
+        },
+        "conditioned1": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.016299870999773702
+        },
+        "position1": {
+          "nrmse": 0.5185298864771096,
+          "route": "local",
+          "weight": 0.9396424281663125,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01544405899994672
+        },
+        "conditioned0": {
+          "nrmse": 0.5419465175461873,
+          "route": "metric",
+          "weight": 0.710394880294713,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01985141700015447
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.019507428999986587
+        },
+        "conditioned1": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02944719900006021
+        },
+        "position1": {
+          "nrmse": 0.5403315334078628,
+          "route": "global",
+          "weight": 0.8483284098135163,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.024946702999841364
+        },
+        "conditioned0": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.03277255100010734
+        },
+        "metric1": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02215170899989971
+        },
+        "placed1": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.028729383000154485
+        },
+        "position0": {
+          "nrmse": 0.5403315334078628,
+          "route": "global",
+          "weight": 0.8483284098135163,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.023729364000246278
+        },
+        "placed0": {
+          "nrmse": 0.5456835005451904,
+          "route": "metric",
+          "weight": 0.7730745483327499,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02930052900001101
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned1": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.015126285999940592
+        },
+        "position1": {
+          "nrmse": 0.4656583559560643,
+          "route": "global",
+          "weight": 0.4675851187604453,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011020086999906198
+        },
+        "conditioned0": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012705990999620553
+        },
+        "metric0": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.009397804999935033
+        },
+        "position0": {
+          "nrmse": 0.4656583559560643,
+          "route": "global",
+          "weight": 0.4675851187604453,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011311739999655401
+        },
+        "placed0": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.013356403000216233
+        },
+        "placed1": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012211434000164445
+        },
+        "metric1": {
+          "nrmse": 0.46888664833943555,
+          "route": "metric",
+          "weight": 0.3779316069612988,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.00904564099982963
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.5733501361112292,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015157028999965405
+        },
+        "conditioned1": {
+          "nrmse": 0.578268900392982,
+          "route": "conditioned",
+          "weight": 0.908008993591639,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01905958899988036
+        },
+        "conditioned0": {
+          "nrmse": 0.578268900392982,
+          "route": "conditioned",
+          "weight": 0.908008993591639,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01746842300008211
+        },
+        "position1": {
+          "nrmse": 0.5733501361112292,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01386111300007542
+        },
+        "placed0": {
+          "nrmse": 0.5761458558968132,
+          "route": "placed",
+          "weight": 0.9057954989175891,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015070547000050283
+        },
+        "placed1": {
+          "nrmse": 0.5761458558968132,
+          "route": "placed",
+          "weight": 0.9057954989175891,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015663653000046907
+        },
+        "metric1": {
+          "nrmse": 0.5485058966367551,
+          "route": "metric",
+          "weight": 0.933588722515409,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013259751000077813
+        },
+        "metric0": {
+          "nrmse": 0.5485058966367551,
+          "route": "metric",
+          "weight": 0.933588722515409,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011880414999723143
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.031041930000355933
+        },
+        "metric1": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02593508500012831
+        },
+        "conditioned1": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.031154748000062682
+        },
+        "position1": {
+          "nrmse": 0.4696042973769294,
+          "route": "local",
+          "weight": 0.6453999022696225,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02533729200013113
+        },
+        "placed1": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.023527928000021348
+        },
+        "conditioned0": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.031482622000112315
+        },
+        "position0": {
+          "nrmse": 0.4696042973769294,
+          "route": "local",
+          "weight": 0.6453999022696225,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.025357403999805683
+        },
+        "metric0": {
+          "nrmse": 0.47978317368922596,
+          "route": "metric",
+          "weight": 0.5886018758042169,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.024623234000046068
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_same",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.08240745600005539,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01239514999997482
+        },
+        "conditioned0": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.014328346000183956
+        },
+        "placed1": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.011744251999971311
+        },
+        "metric1": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.009096680999846285
+        },
+        "conditioned1": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.016673416999765323
+        },
+        "position1": {
+          "nrmse": 0.3262881662269193,
+          "route": "global",
+          "weight": 0.4360616082213987,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.010654220000105852
+        },
+        "metric0": {
+          "nrmse": 0.3315637464372415,
+          "route": "metric",
+          "weight": 0.30569124732379216,
+          "config": [
+            1.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.009722672000407329
+        },
+        "position0": {
+          "nrmse": 0.3262881662269193,
+          "route": "global",
+          "weight": 0.4360616082213987,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013093067000227165
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.010628728000028786
+        },
+        "placed1": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012490788000377506
+        },
+        "position0": {
+          "nrmse": 0.33901462907694796,
+          "route": "local",
+          "weight": 0.5656222695294694,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.013132551999660791
+        },
+        "placed0": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.012974739000128466
+        },
+        "metric0": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01172561500015945
+        },
+        "conditioned1": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.01917533400001048
+        },
+        "position1": {
+          "nrmse": 0.33901462907694796,
+          "route": "local",
+          "weight": 0.5656222695294694,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.01505772300015451
+        },
+        "conditioned0": {
+          "nrmse": 0.35806789177748244,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.015467255999737972
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.3238283712006872,
+          "route": "metric",
+          "weight": 0.6253903814940666,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02268953800012241
+        },
+        "conditioned1": {
+          "nrmse": 0.3182547305326037,
+          "route": "conditioned",
+          "weight": 0.7097114324374098,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03201780900008089
+        },
+        "position1": {
+          "nrmse": 0.32149730013703076,
+          "route": "global",
+          "weight": 0.7831667790535548,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.024624229999972158
+        },
+        "conditioned0": {
+          "nrmse": 0.3182547305326037,
+          "route": "conditioned",
+          "weight": 0.7097114324374098,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.031383236999772635
+        },
+        "metric1": {
+          "nrmse": 0.3238283712006872,
+          "route": "metric",
+          "weight": 0.6253903814940666,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.023365932000160683
+        },
+        "placed1": {
+          "nrmse": 0.31810419031421927,
+          "route": "placed",
+          "weight": 0.7061574198622241,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02666507999992973
+        },
+        "position0": {
+          "nrmse": 0.32149730013703076,
+          "route": "global",
+          "weight": 0.7831667790535548,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.024053272000401194
+        },
+        "placed0": {
+          "nrmse": 0.31810419031421927,
+          "route": "placed",
+          "weight": 0.7061574198622241,
+          "config": [
+            1.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02650850600002741
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned1": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.013345828999717924
+        },
+        "position1": {
+          "nrmse": 0.4123239259343729,
+          "route": "local",
+          "weight": 0.9207303260955108,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.013072118999843951
+        },
+        "conditioned0": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.01431681900021431
+        },
+        "metric0": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.009476605000145355
+        },
+        "position0": {
+          "nrmse": 0.4123239259343729,
+          "route": "local",
+          "weight": 0.9207303260955108,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.012427423999724851
+        },
+        "placed0": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.0106966220000686
+        },
+        "placed1": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.011264659000062238
+        },
+        "metric1": {
+          "nrmse": 0.41528011877973425,
+          "route": "metric",
+          "weight": 0.45920918012411077,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.009277879999899596
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.295061281009081,
+          "route": "local",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.015109141999801068
+        },
+        "conditioned1": {
+          "nrmse": 0.2999019367956565,
+          "route": "conditioned",
+          "weight": 0.5322533002702281,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01762265799970919
+        },
+        "conditioned0": {
+          "nrmse": 0.2999019367956565,
+          "route": "conditioned",
+          "weight": 0.5322533002702281,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.020112151999910566
+        },
+        "position1": {
+          "nrmse": 0.295061281009081,
+          "route": "local",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01608137599987458
+        },
+        "placed0": {
+          "nrmse": 0.29953490051841164,
+          "route": "placed",
+          "weight": 0.5293081944182347,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01406954100002622
+        },
+        "placed1": {
+          "nrmse": 0.29953490051841164,
+          "route": "placed",
+          "weight": 0.5293081944182347,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01574158899984468
+        },
+        "metric1": {
+          "nrmse": 0.29734651789402217,
+          "route": "metric",
+          "weight": 0.4900583364970738,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012846285000250646
+        },
+        "metric0": {
+          "nrmse": 0.29734651789402217,
+          "route": "metric",
+          "weight": 0.4900583364970738,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011428502999933698
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed0": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.026493958000173734
+        },
+        "metric1": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.018182519000220054
+        },
+        "conditioned1": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02637862200026575
+        },
+        "position1": {
+          "nrmse": 0.3594962120803512,
+          "route": "local",
+          "weight": 0.24146371663487964,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.022865903999900183
+        },
+        "placed1": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02587203499979296
+        },
+        "conditioned0": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.028285521999805496
+        },
+        "position0": {
+          "nrmse": 0.3594962120803512,
+          "route": "local",
+          "weight": 0.24146371663487964,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.022445408000294265
+        },
+        "metric0": {
+          "nrmse": 0.37863132894040546,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.019375467999907414
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_cross",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.06622169599995686,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.010598438000215538
+        },
+        "position1": {
+          "nrmse": 0.5395014755052315,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011451318000126776
+        },
+        "conditioned1": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01692336999985855
+        },
+        "conditioned0": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01574376899998242
+        },
+        "placed0": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012676193000061176
+        },
+        "position0": {
+          "nrmse": 0.5395014755052315,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.014513275000354042
+        },
+        "placed1": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.0128488710001875
+        },
+        "metric0": {
+          "nrmse": 0.6081767971650797,
+          "route": "metric",
+          "weight": 0.6878738896386758,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011237185000027239
+        }
+      },
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014178416000049765
+        },
+        "placed0": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.017702601000110008
+        },
+        "position1": {
+          "nrmse": 0.7263279597930363,
+          "route": "global",
+          "weight": 0.48504034021355247,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.017110621000028914
+        },
+        "conditioned0": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.022635458999957336
+        },
+        "conditioned1": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.020622783000362688
+        },
+        "position0": {
+          "nrmse": 0.7263279597930363,
+          "route": "global",
+          "weight": 0.48504034021355247,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015276954000000842
+        },
+        "placed1": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01911773100027858
+        },
+        "metric1": {
+          "nrmse": 0.7499116506668124,
+          "route": "metric",
+          "weight": 0.4308975692192361,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01643773899968437
+        }
+      },
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.7931179945072638,
+          "route": "local",
+          "weight": 0.6646793513496555,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.03177030200004083
+        },
+        "metric1": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.026825541000107478
+        },
+        "metric0": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.0255600069999673
+        },
+        "placed1": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.027239918999839574
+        },
+        "conditioned1": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.03475248899985672
+        },
+        "placed0": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.033455618000061804
+        },
+        "conditioned0": {
+          "nrmse": 0.808098886604505,
+          "route": "metric",
+          "weight": 0.615887425031953,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.0354957680001462
+        },
+        "position1": {
+          "nrmse": 0.7931179945072638,
+          "route": "local",
+          "weight": 0.6646793513496555,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.02926884800035623
+        }
+      },
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.010270145000049524
+        },
+        "metric1": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.010334187999887945
+        },
+        "position1": {
+          "nrmse": 0.8962187024975463,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.1
+          ],
+          "seconds": 0.012189509000108956
+        },
+        "placed1": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.012592529999892577
+        },
+        "position0": {
+          "nrmse": 0.8962187024975463,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.1
+          ],
+          "seconds": 0.01426491399979568
+        },
+        "conditioned1": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.014095448999796645
+        },
+        "conditioned0": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.014100137999776052
+        },
+        "placed0": {
+          "nrmse": 0.9085515053538636,
+          "route": "metric",
+          "weight": 0.5968043961786733,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.014611346000037884
+        }
+      },
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02021592299979602
+        },
+        "metric0": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.016942503999871406
+        },
+        "position1": {
+          "nrmse": 0.5832792596606833,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.015989902000001166
+        },
+        "placed1": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.01918449300001157
+        },
+        "conditioned1": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.019103761999758717
+        },
+        "metric1": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.013165386000309809
+        },
+        "position0": {
+          "nrmse": 0.5832792596606833,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.016860837999956857
+        },
+        "placed0": {
+          "nrmse": 0.5754624324269783,
+          "route": "metric",
+          "weight": 0.6378008423965248,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.01661961199988582
+        }
+      },
+      {
+        "name": "photo1_24_cross",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.021668845000021975
+        },
+        "position1": {
+          "nrmse": 0.5854853370159067,
+          "route": "global",
+          "weight": 0.7709741558407939,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.02664304900008574
+        },
+        "conditioned0": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03510158200015212
+        },
+        "position0": {
+          "nrmse": 0.5854853370159067,
+          "route": "global",
+          "weight": 0.7709741558407939,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.025572095999905287
+        },
+        "placed1": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.028916043999743124
+        },
+        "conditioned1": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.03434678999974494
+        },
+        "metric1": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.020814892000089458
+        },
+        "placed0": {
+          "nrmse": 0.6107561761788769,
+          "route": "metric",
+          "weight": 0.6787096894329889,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.029841261000001396
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_same",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.059543476999806444,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.010686486999929912
+        },
+        "position1": {
+          "nrmse": 0.4038604804156947,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.010592037000151322
+        },
+        "conditioned1": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.016830660999858083
+        },
+        "conditioned0": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.014943420999770751
+        },
+        "placed0": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.013797843000247667
+        },
+        "position0": {
+          "nrmse": 0.4038604804156947,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.014177945000028558
+        },
+        "placed1": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012242377000347915
+        },
+        "metric0": {
+          "nrmse": 0.4173574991959567,
+          "route": "metric",
+          "weight": 0.4916624977408449,
+          "config": [
+            1.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011674244999994698
+        }
+      },
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01555068899961043
+        },
+        "placed0": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01636220999989746
+        },
+        "position1": {
+          "nrmse": 0.4442910534823881,
+          "route": "global",
+          "weight": 0.7387861154192311,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01708295599974008
+        },
+        "conditioned0": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.018050247999781277
+        },
+        "conditioned1": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.018520772000101715
+        },
+        "position0": {
+          "nrmse": 0.4442910534823881,
+          "route": "global",
+          "weight": 0.7387861154192311,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.01600711799983401
+        },
+        "placed1": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.015521587999955955
+        },
+        "metric1": {
+          "nrmse": 0.44136533606442063,
+          "route": "metric",
+          "weight": 0.4053203497101864,
+          "config": [
+            1.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.013551337000080821
+        }
+      },
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "position0": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.020503342000210978
+        },
+        "metric1": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02393506399994294
+        },
+        "metric0": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.021898326000155066
+        },
+        "placed1": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02741365699966991
+        },
+        "conditioned1": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.03090402099996936
+        },
+        "placed0": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.02660074599998552
+        },
+        "conditioned0": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.027417761999913637
+        },
+        "position1": {
+          "nrmse": 0.4816076038495531,
+          "route": "anchor",
+          "weight": 0.0,
+          "config": [],
+          "seconds": 0.020567663999827346
+        }
+      },
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.01270049899994774
+        },
+        "metric1": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.007921252999949502
+        },
+        "position1": {
+          "nrmse": 0.5368273669983811,
+          "route": "local",
+          "weight": 0.5930018938607673,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.011340870999902108
+        },
+        "placed1": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.010496232000150485
+        },
+        "position0": {
+          "nrmse": 0.5368273669983811,
+          "route": "local",
+          "weight": 0.5930018938607673,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.012658705999911035
+        },
+        "conditioned1": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.012746839000101318
+        },
+        "conditioned0": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.012847994999901857
+        },
+        "placed0": {
+          "nrmse": 0.511390311286547,
+          "route": "metric",
+          "weight": 0.34872145200233845,
+          "config": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "seconds": 0.011338633999912417
+        }
+      },
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.01799230400001761
+        },
+        "metric0": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.014678473999993003
+        },
+        "position1": {
+          "nrmse": 0.3735368715288708,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.01793277200022203
+        },
+        "placed1": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.014084486000228935
+        },
+        "conditioned1": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.017636471000059828
+        },
+        "metric1": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.014708171000165748
+        },
+        "position0": {
+          "nrmse": 0.3735368715288708,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.014153866000015114
+        },
+        "placed0": {
+          "nrmse": 0.37943736878315,
+          "route": "metric",
+          "weight": 0.8352680909285151,
+          "config": [
+            0.0,
+            0.5,
+            0.01
+          ],
+          "seconds": 0.014362126999913016
+        }
+      },
+      {
+        "name": "photo1_24_same",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02261957699965933
+        },
+        "position1": {
+          "nrmse": 0.31670362255818885,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.02800706199968772
+        },
+        "conditioned0": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.034719280999979674
+        },
+        "position0": {
+          "nrmse": 0.31670362255818885,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.029482438000286493
+        },
+        "placed1": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.027847420999933092
+        },
+        "conditioned1": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.03128906400024789
+        },
+        "metric1": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.024843397000040568
+        },
+        "placed0": {
+          "nrmse": 0.31670362255818885,
+          "route": "metric",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.001
+          ],
+          "seconds": 0.029302703999746882
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_48_pixels",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.07173044900036984,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011446256999988691
+        },
+        "position1": {
+          "nrmse": 0.593190022776221,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.008888290999948367
+        },
+        "metric0": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.00804712599983759
+        },
+        "placed1": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.008652443000300991
+        },
+        "position0": {
+          "nrmse": 0.593190022776221,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011468244999832677
+        },
+        "placed0": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.00911651200021879
+        },
+        "conditioned1": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012940417000208981
+        },
+        "metric1": {
+          "nrmse": 0.6181746285254619,
+          "route": "metric",
+          "weight": 0.25956369215065844,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.0068054829998800415
+        }
+      },
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.009378655000091385
+        },
+        "position0": {
+          "nrmse": 0.5449816868400025,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.010432419000153459
+        },
+        "metric1": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.011077937999743881
+        },
+        "position1": {
+          "nrmse": 0.5449816868400025,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.015127252000183944
+        },
+        "placed1": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.012513189999936003
+        },
+        "placed0": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.0125341760003721
+        },
+        "conditioned0": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.01515647699989131
+        },
+        "conditioned1": {
+          "nrmse": 0.5433378921773904,
+          "route": "metric",
+          "weight": 0.3473312097482467,
+          "config": [
+            0.0,
+            2.0,
+            0.001
+          ],
+          "seconds": 0.015109898999980942
+        }
+      },
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.018807472999924357
+        },
+        "conditioned0": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.026104984000085096
+        },
+        "position0": {
+          "nrmse": 0.47957658719652085,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01810885299983056
+        },
+        "position1": {
+          "nrmse": 0.47957658719652085,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.017281049000303028
+        },
+        "placed0": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.022714848999839887
+        },
+        "conditioned1": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.021005312999932357
+        },
+        "metric1": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01569798099990294
+        },
+        "metric0": {
+          "nrmse": 0.479763141101573,
+          "route": "metric",
+          "weight": 0.8846357265262883,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01849610599992957
+        }
+      },
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.009802966000279412
+        },
+        "placed0": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.010619185999985348
+        },
+        "conditioned0": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013231992000328319
+        },
+        "metric1": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.008026194000194664
+        },
+        "position0": {
+          "nrmse": 0.7608622584372585,
+          "route": "local",
+          "weight": 0.5954975688979355,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011143064999941998
+        },
+        "position1": {
+          "nrmse": 0.7608622584372585,
+          "route": "local",
+          "weight": 0.5954975688979355,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011055390999899828
+        },
+        "conditioned1": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01339260299982925
+        },
+        "metric0": {
+          "nrmse": 0.7211182651044012,
+          "route": "metric",
+          "weight": 0.14190938165194947,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.009933413999988261
+        }
+      },
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.009226915999988705
+        },
+        "conditioned1": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.01992831000006845
+        },
+        "position1": {
+          "nrmse": 0.8998695903782771,
+          "route": "global",
+          "weight": 0.359284066756796,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011399934000110079
+        },
+        "placed0": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012211721999847214
+        },
+        "metric0": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.010211001999778091
+        },
+        "conditioned0": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.014567102999990311
+        },
+        "position0": {
+          "nrmse": 0.8998695903782771,
+          "route": "global",
+          "weight": 0.359284066756796,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.01267665199975454
+        },
+        "placed1": {
+          "nrmse": 0.9125089222129954,
+          "route": "metric",
+          "weight": 0.2805234711886925,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.011337918000208447
+        }
+      },
+      {
+        "name": "digits_48_pixels",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "p": 48,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.02180672099984804
+        },
+        "position0": {
+          "nrmse": 0.4598928898624863,
+          "route": "local",
+          "weight": 0.7572099681583733,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.021206003000315832
+        },
+        "position1": {
+          "nrmse": 0.4598928898624863,
+          "route": "local",
+          "weight": 0.7572099681583733,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.018595026999719266
+        },
+        "metric1": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.016911792999962927
+        },
+        "placed0": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.022214158000224415
+        },
+        "conditioned1": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.02772289999984423
+        },
+        "conditioned0": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.02695425100000648
+        },
+        "metric0": {
+          "nrmse": 0.4681784311109633,
+          "route": "metric",
+          "weight": 0.3053570586060159,
+          "config": [
+            0.0,
+            2.0,
+            0.01
+          ],
+          "seconds": 0.017813392999869393
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_64_class",
+    "seed": 20261216,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.04237327800001367,
+    "audit_seconds": 0.0,
+    "rows": [
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "conditioned0": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.012829894000333297
+        },
+        "position1": {
+          "nrmse": 0.9085752378418726,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.011769095000090601
+        },
+        "metric0": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.007914462999906391
+        },
+        "placed1": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.009698745000150666
+        },
+        "position0": {
+          "nrmse": 0.9085752378418726,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.008512678999977652
+        },
+        "placed0": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.010289931999977853
+        },
+        "conditioned1": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.014437138999710442
+        },
+        "metric1": {
+          "nrmse": 0.8986020966116458,
+          "route": "metric",
+          "weight": 0.2062999806709212,
+          "config": [
+            1.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.009023877999879915
+        }
+      },
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric0": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.010205238000253303
+        },
+        "position0": {
+          "nrmse": 0.8819190141775912,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.01239031899967813
+        },
+        "metric1": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.009353936000024987
+        },
+        "position1": {
+          "nrmse": 0.8819190141775912,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.013029828000071575
+        },
+        "placed1": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.013260226000056718
+        },
+        "placed0": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.014881343999604724
+        },
+        "conditioned0": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.01575589799995214
+        },
+        "conditioned1": {
+          "nrmse": 0.8878942536778206,
+          "route": "metric",
+          "weight": 0.19753915967119168,
+          "config": [
+            1.0,
+            2.0,
+            0.1
+          ],
+          "seconds": 0.016281404999972438
+        }
+      },
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.020710071999928914
+        },
+        "conditioned0": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.027805300000181887
+        },
+        "position0": {
+          "nrmse": 0.6669047077102618,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.02113892199986367
+        },
+        "position1": {
+          "nrmse": 0.6669047077102618,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.018474249000064447
+        },
+        "placed0": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.02180536200012284
+        },
+        "conditioned1": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.028981498000121064
+        },
+        "metric1": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01776877099973717
+        },
+        "metric0": {
+          "nrmse": 0.6770979534815884,
+          "route": "metric",
+          "weight": 0.8273770578649269,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.016329116000179056
+        }
+      },
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.01021992500000124
+        },
+        "placed0": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.009668895000231714
+        },
+        "conditioned0": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.013972638999803166
+        },
+        "metric1": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.008486990999699628
+        },
+        "position0": {
+          "nrmse": 1.1255341369527172,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.010113026999988506
+        },
+        "position1": {
+          "nrmse": 1.1255341369527172,
+          "route": "global",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.00847405800004708
+        },
+        "conditioned1": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.0149707280002076
+        },
+        "metric0": {
+          "nrmse": 1.1212081468219315,
+          "route": "metric",
+          "weight": 0.3130451835067339,
+          "config": [
+            0.0,
+            2.0,
+            0.0001
+          ],
+          "seconds": 0.008612375000211614
+        }
+      },
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "metric1": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.009050539000327262
+        },
+        "conditioned1": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.014585554999939632
+        },
+        "position1": {
+          "nrmse": 0.9892245342810593,
+          "route": "local",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.010868261999803508
+        },
+        "placed0": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.012464734999866778
+        },
+        "metric0": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.011922373999823321
+        },
+        "conditioned0": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.015977246000147716
+        },
+        "position0": {
+          "nrmse": 0.9892245342810593,
+          "route": "local",
+          "weight": 1.0,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013544076000016503
+        },
+        "placed1": {
+          "nrmse": 0.9427063199982948,
+          "route": "metric",
+          "weight": 0.4257799049660423,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.013281320999794843
+        }
+      },
+      {
+        "name": "digits_64_class",
+        "seed": 20261216,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "p": 64,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "placed1": {
+          "nrmse": 0.7855908126114806,
+          "route": "placed",
+          "weight": 0.608390877088927,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.02215674700028103
+        },
+        "position0": {
+          "nrmse": 0.7402577911094776,
+          "route": "local",
+          "weight": 0.8805021854109961,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.019946035999964806
+        },
+        "position1": {
+          "nrmse": 0.7402577911094776,
+          "route": "local",
+          "weight": 0.8805021854109961,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.018482842999674176
+        },
+        "metric1": {
+          "nrmse": 0.7849076655688084,
+          "route": "metric",
+          "weight": 0.5788139907045504,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.018077119999816205
+        },
+        "placed0": {
+          "nrmse": 0.7855908126114806,
+          "route": "placed",
+          "weight": 0.608390877088927,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.025339306999740074
+        },
+        "conditioned1": {
+          "nrmse": 0.7867628094957204,
+          "route": "conditioned",
+          "weight": 0.5984776639513186,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.027812542999981815
+        },
+        "conditioned0": {
+          "nrmse": 0.7867628094957204,
+          "route": "conditioned",
+          "weight": 0.5984776639513186,
+          "config": [
+            1.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.028097438999793667
+        },
+        "metric0": {
+          "nrmse": 0.7849076655688084,
+          "route": "metric",
+          "weight": 0.5788139907045504,
+          "config": [
+            0.0,
+            0.5,
+            0.0001
+          ],
+          "seconds": 0.01883227000007537
+        }
+      }
+    ]
+  }
+]

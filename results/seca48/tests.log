@@ -1,0 +1,12 @@
+======================================================================
+ERROR: test_compiled_biharmonic (crs_v05.test_referencegeometry.TestReferenceGeometry.test_compiled_biharmonic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/aef7e7e2d1c2/work/CRS/crs_v05/test_referencegeometry.py", line 39, in test_compiled_biharmonic
+    from skimage.restoration import inpaint_biharmonic
+ModuleNotFoundError: No module named 'skimage'
+
+----------------------------------------------------------------------
+Ran 375 tests in 11.404s
+
+FAILED (errors=1)

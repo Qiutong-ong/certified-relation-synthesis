@@ -1,0 +1,3650 @@
+[
+  {
+    "name": "photo0_16_cross",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.06117679600004067,
+    "audit_seconds": 0.07017539899993608,
+    "rows": [
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.4432899320127035e-15,
+        "trees": {
+          "nrmse": 0.2630094456793518,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03743336599995928
+        },
+        "dev12": {
+          "nrmse": 0.24426907156021896,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.017031007000014142
+        },
+        "cold": {
+          "nrmse": 0.2442690715602188,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.00198919100000694
+        },
+        "split": {
+          "nrmse": 0.2442690715602188,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002817554999978711
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.2212453270876722e-15,
+        "split": {
+          "nrmse": 0.2292260866143038,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.003730505000021367
+        },
+        "cold": {
+          "nrmse": 0.2292260866143038,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0019535879999921235
+        },
+        "dev12": {
+          "nrmse": 0.2292260866143038,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.017931868000005124
+        },
+        "trees": {
+          "nrmse": 0.23096451726291886,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.05591812300008314
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.3322676295501878e-15,
+        "trees": {
+          "nrmse": 0.1982068604689966,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.09273510799994256
+        },
+        "cold": {
+          "nrmse": 0.2290639060640778,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.003790793999996822
+        },
+        "split": {
+          "nrmse": 0.2290639060640778,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.006360373000006803
+        },
+        "dev12": {
+          "nrmse": 0.22906390606407773,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.019450312000003578
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.3322676295501878e-15,
+        "dev12": {
+          "nrmse": 0.2455692137490907,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.017261707000102433
+        },
+        "split": {
+          "nrmse": 0.24556921374909066,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0034049729999878764
+        },
+        "cold": {
+          "nrmse": 0.24556921374909066,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002198960999976407
+        },
+        "trees": {
+          "nrmse": 0.2379587234959482,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03513115300006575
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 8.365530490550555e-14,
+        "dev12": {
+          "nrmse": 0.23200779724987233,
+          "route": "contracted",
+          "weight": 0.11542269737885616,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.017689650000079382
+        },
+        "split": {
+          "nrmse": 0.23200779724989007,
+          "route": "contracted",
+          "weight": 0.11542269737907969,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.00360061300000325
+        },
+        "trees": {
+          "nrmse": 0.21601373883224745,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.048833818999924006
+        },
+        "cold": {
+          "nrmse": 0.22574903387013595,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002336693999950512
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.8610113450279187e-14,
+        "split": {
+          "nrmse": 0.2397402172916401,
+          "route": "contracted",
+          "weight": 0.5500811111500423,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.005845912000040698
+        },
+        "trees": {
+          "nrmse": 0.21006395702704753,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07645415000001776
+        },
+        "cold": {
+          "nrmse": 0.23283049914036466,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.003610406999996485
+        },
+        "dev12": {
+          "nrmse": 0.23974021729163977,
+          "route": "contracted",
+          "weight": 0.5500811111500439,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.02070460599998114
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_cross",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0010185638465258049,
+      0.0
+    ],
+    "evidence": 0.0005092819232629024,
+    "prep_seconds": 0.04934505500000341,
+    "audit_seconds": 0.07818065200001456,
+    "rows": [
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.608224830031759e-15,
+        "cold": {
+          "nrmse": 0.2587386749921856,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0019156420000854268
+        },
+        "split": {
+          "nrmse": 0.2587386749921856,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.002800410000077136
+        },
+        "trees": {
+          "nrmse": 0.2804455285982718,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03411340899992865
+        },
+        "dev12": {
+          "nrmse": 0.25873867499218584,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.016533901000002516
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.3612002070526614e-14,
+        "trees": {
+          "nrmse": 0.30321573065923946,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04757541900005435
+        },
+        "dev12": {
+          "nrmse": 0.25145260308185413,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.01602042300009998
+        },
+        "split": {
+          "nrmse": 0.25145260308185574,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.003329992999965725
+        },
+        "cold": {
+          "nrmse": 0.25145260308185574,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.002480707000017901
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 4.118927421359331e-14,
+        "split": {
+          "nrmse": 0.2244158360682785,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.004304252999986602
+        },
+        "cold": {
+          "nrmse": 0.2244158360682785,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0034556679999013795
+        },
+        "trees": {
+          "nrmse": 0.24120729604922514,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07329730399999335
+        },
+        "dev12": {
+          "nrmse": 0.2244158360682759,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.01696589000005133
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.9984014443252818e-15,
+        "dev12": {
+          "nrmse": 0.2452556763762449,
+          "route": "contracted",
+          "weight": 0.33324859990516,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.015781890000084786
+        },
+        "trees": {
+          "nrmse": 0.2479857740609536,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.032623166000007586
+        },
+        "cold": {
+          "nrmse": 0.25885044510655736,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001974177999954918
+        },
+        "split": {
+          "nrmse": 0.2452556763762452,
+          "route": "contracted",
+          "weight": 0.333248599905161,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.00293918499994561
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.4432899320127035e-15,
+        "cold": {
+          "nrmse": 0.26817322513035663,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0021294079999734095
+        },
+        "dev12": {
+          "nrmse": 0.26633353824843453,
+          "route": "contracted",
+          "weight": 0.5836678156365166,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.016324781999969673
+        },
+        "trees": {
+          "nrmse": 0.24168593114963527,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04228936499998781
+        },
+        "split": {
+          "nrmse": 0.26633353824843475,
+          "route": "contracted",
+          "weight": 0.5836678156365143,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.003365035000001626
+        }
+      },
+      {
+        "name": "photo0_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.4424906541753444e-15,
+        "dev12": {
+          "nrmse": 0.21809806362382333,
+          "route": "contracted",
+          "weight": 0.45594519965437513,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.016487503000007564
+        },
+        "split": {
+          "nrmse": 0.21809806362382364,
+          "route": "contracted",
+          "weight": 0.45594519965437363,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004446243000074901
+        },
+        "trees": {
+          "nrmse": 0.23473819357263734,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07364181299999473
+        },
+        "cold": {
+          "nrmse": 0.23081971236202128,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.003929708999976356
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_same",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.0498265869999841,
+    "audit_seconds": 0.06058450099999391,
+    "rows": [
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.0575984532579241e-12,
+        "trees": {
+          "nrmse": 0.2801812089335633,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03013155399992229
+        },
+        "dev12": {
+          "nrmse": 0.2596047048914224,
+          "route": "contracted",
+          "weight": 0.6353819420855098,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.017398069000023497
+        },
+        "cold": {
+          "nrmse": 0.24740951416685109,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0018526389999351522
+        },
+        "split": {
+          "nrmse": 0.25960470489164195,
+          "route": "contracted",
+          "weight": 0.6353819420875922,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003819916999987072
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.9984014443252818e-15,
+        "split": {
+          "nrmse": 0.23849000031446285,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0033025220000126865
+        },
+        "cold": {
+          "nrmse": 0.23849000031446285,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001792378999994071
+        },
+        "dev12": {
+          "nrmse": 0.23849000031446282,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.016580399999952533
+        },
+        "trees": {
+          "nrmse": 0.21953714970440272,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.042823193999993237
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.940958670511918e-12,
+        "trees": {
+          "nrmse": 0.22180719341138405,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07378178999999818
+        },
+        "cold": {
+          "nrmse": 0.20080205494112147,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0032545420000360537
+        },
+        "split": {
+          "nrmse": 0.20080205494112147,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0049860710000757535
+        },
+        "dev12": {
+          "nrmse": 0.20080205494098916,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.01646087400001761
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.591815650987428e-13,
+        "dev12": {
+          "nrmse": 0.24925528505269212,
+          "route": "contracted",
+          "weight": 0.48091071308973427,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.018174337000004925
+        },
+        "split": {
+          "nrmse": 0.2492552850526975,
+          "route": "contracted",
+          "weight": 0.4809107130892141,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0036820530000341023
+        },
+        "cold": {
+          "nrmse": 0.2518486363690574,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.001695186000006288
+        },
+        "trees": {
+          "nrmse": 0.25188802563180945,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031930992999946284
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.2101430968414206e-14,
+        "dev12": {
+          "nrmse": 0.21887401020666797,
+          "route": "contracted",
+          "weight": 0.5451533674020833,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.017263200000002143
+        },
+        "split": {
+          "nrmse": 0.2188740102066679,
+          "route": "contracted",
+          "weight": 0.5451533674021044,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.004452371999946081
+        },
+        "trees": {
+          "nrmse": 0.25704574306394495,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04322499699992477
+        },
+        "cold": {
+          "nrmse": 0.21459377457744588,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0020838310000499405
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.096967127191874e-12,
+        "split": {
+          "nrmse": 0.21669215170793207,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.004873736000035933
+        },
+        "trees": {
+          "nrmse": 0.22198574995053708,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.06906284400008644
+        },
+        "cold": {
+          "nrmse": 0.21669215170793207,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0031094570000504973
+        },
+        "dev12": {
+          "nrmse": 0.21669215170790992,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.016832753000016965
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_same",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.04788147099998241,
+    "audit_seconds": 0.06105015799994362,
+    "rows": [
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.5498270989364755e-12,
+        "cold": {
+          "nrmse": 0.22444964461243647,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.001691311000058704
+        },
+        "split": {
+          "nrmse": 0.22444964461243647,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0030302499999379506
+        },
+        "trees": {
+          "nrmse": 0.2968484115574863,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.034199856999975964
+        },
+        "dev12": {
+          "nrmse": 0.22444964461267114,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.016818924000062907
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.8759217229890055e-12,
+        "trees": {
+          "nrmse": 0.30279340638298674,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04573411700005181
+        },
+        "dev12": {
+          "nrmse": 0.20521786526575536,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.01620920200002729
+        },
+        "split": {
+          "nrmse": 0.20521786526586874,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0035914180000418128
+        },
+        "cold": {
+          "nrmse": 0.20521786526586874,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0031611330000487214
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.4868995751603507e-14,
+        "split": {
+          "nrmse": 0.19359610690702278,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.004897198999969987
+        },
+        "cold": {
+          "nrmse": 0.19359610690702278,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.003069327000048361
+        },
+        "trees": {
+          "nrmse": 0.256570091251342,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07156790699991689
+        },
+        "dev12": {
+          "nrmse": 0.19359610690702195,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.01700642900004823
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.6764367671839864e-14,
+        "dev12": {
+          "nrmse": 0.20342368444966094,
+          "route": "contracted",
+          "weight": 0.5820342474044422,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.016556853999986743
+        },
+        "trees": {
+          "nrmse": 0.26197290644824567,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028932067000027928
+        },
+        "cold": {
+          "nrmse": 0.23716487326986962,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0018755230000806478
+        },
+        "split": {
+          "nrmse": 0.2034236844496592,
+          "route": "contracted",
+          "weight": 0.582034247404498,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0031362659999558673
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.728928194528635e-13,
+        "cold": {
+          "nrmse": 0.2040915039880986,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0019570829999793204
+        },
+        "dev12": {
+          "nrmse": 0.20409150398807455,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.016000592000068536
+        },
+        "trees": {
+          "nrmse": 0.2802440609188491,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04354919399997925
+        },
+        "split": {
+          "nrmse": 0.2040915039880986,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.003455989000030968
+        }
+      },
+      {
+        "name": "photo0_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.0531133177191805e-15,
+        "dev12": {
+          "nrmse": 0.21468200093607312,
+          "route": "contracted",
+          "weight": 0.5193025189042655,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.018053267000027517
+        },
+        "split": {
+          "nrmse": 0.2146820009360736,
+          "route": "contracted",
+          "weight": 0.519302518904261,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.00577563799993186
+        },
+        "trees": {
+          "nrmse": 0.27319235907782247,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07661044500002845
+        },
+        "cold": {
+          "nrmse": 0.23446853275560028,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0035641989999248835
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.047592652000048474,
+    "audit_seconds": 0.46886701199991876,
+    "rows": [
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 1.7763568394002505e-15,
+        "dev12": {
+          "nrmse": 0.29172520891564463,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.10713603700003205
+        },
+        "split": {
+          "nrmse": 0.29172520891564485,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0037240450000126657
+        },
+        "cold": {
+          "nrmse": 0.29172520891564485,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0023379960000511346
+        },
+        "trees": {
+          "nrmse": 0.28987754888567807,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04478229200003625
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 6.106226635438361e-15,
+        "split": {
+          "nrmse": 0.2816077002555609,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004662412000016047
+        },
+        "dev12": {
+          "nrmse": 0.28160770025556126,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.11933489500006544
+        },
+        "cold": {
+          "nrmse": 0.2816077002555609,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0037805880000405523
+        },
+        "trees": {
+          "nrmse": 0.2571251499788286,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.08040655600007085
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 5.662137425588298e-15,
+        "trees": {
+          "nrmse": 0.34189696076501175,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.15096924600004513
+        },
+        "split": {
+          "nrmse": 0.3398729017932026,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.00579626899991581
+        },
+        "cold": {
+          "nrmse": 0.3398729017932026,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004949035999970874
+        },
+        "dev12": {
+          "nrmse": 0.33987290179320506,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.12531962700006716
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 5.96189764223709e-14,
+        "dev12": {
+          "nrmse": 0.253764068889976,
+          "route": "contracted",
+          "weight": 0.29923944786689527,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.12084283000001506
+        },
+        "cold": {
+          "nrmse": 0.26625405095759264,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0029064959999232087
+        },
+        "trees": {
+          "nrmse": 0.22260654939619157,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0437428010000076
+        },
+        "split": {
+          "nrmse": 0.253764068889977,
+          "route": "contracted",
+          "weight": 0.2992394478668747,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003991469999959918
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 1.1857181902996672e-13,
+        "trees": {
+          "nrmse": 0.207378372478948,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07314986100004717
+        },
+        "split": {
+          "nrmse": 0.23752853053688205,
+          "route": "contracted",
+          "weight": 0.111335872681577,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.005160538000041015
+        },
+        "dev12": {
+          "nrmse": 0.23752853053688316,
+          "route": "contracted",
+          "weight": 0.11133587268163826,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.13680188900002577
+        },
+        "cold": {
+          "nrmse": 0.2185159988760886,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.003512192000016512
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 5.467848396278896e-15,
+        "split": {
+          "nrmse": 0.2203946279300515,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.005604775000051632
+        },
+        "cold": {
+          "nrmse": 0.2203946279300515,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004885911999963355
+        },
+        "dev12": {
+          "nrmse": 0.22039462793005127,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.12369526599991332
+        },
+        "trees": {
+          "nrmse": 0.22636974283126213,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.1402184110000917
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.037222171000053095,
+    "audit_seconds": 0.4651958460000287,
+    "rows": [
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 9.769962616701378e-15,
+        "trees": {
+          "nrmse": 0.28975394735115806,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0459825620000629
+        },
+        "cold": {
+          "nrmse": 0.2640977807622605,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0030587009999862858
+        },
+        "dev12": {
+          "nrmse": 0.26409778076226204,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.11785965999990822
+        },
+        "split": {
+          "nrmse": 0.2640977807622605,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.003994504000047527
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.375877272697835e-14,
+        "split": {
+          "nrmse": 0.22665109020766339,
+          "route": "contracted",
+          "weight": 0.703002084051348,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0049169979999987845
+        },
+        "cold": {
+          "nrmse": 0.20095996285214868,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0032495729999482137
+        },
+        "dev12": {
+          "nrmse": 0.22665109020767082,
+          "route": "contracted",
+          "weight": 0.7030020840514509,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.11950208799999018
+        },
+        "trees": {
+          "nrmse": 0.19408523775584713,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07276898700001766
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 6.300515664747763e-15,
+        "cold": {
+          "nrmse": 0.21493229935908975,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004611487000033776
+        },
+        "dev12": {
+          "nrmse": 0.21493229935909025,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.11045557500005998
+        },
+        "trees": {
+          "nrmse": 0.17920241641420287,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.12793342099996607
+        },
+        "split": {
+          "nrmse": 0.21493229935908975,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0055937380000159465
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.220446049250313e-15,
+        "dev12": {
+          "nrmse": 0.24434855109440606,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.11461609200000566
+        },
+        "trees": {
+          "nrmse": 0.2403008635470681,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.048836071999971864
+        },
+        "split": {
+          "nrmse": 0.24434855109440615,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0038297609999062843
+        },
+        "cold": {
+          "nrmse": 0.24434855109440615,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002393789000052493
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 7.494005416219807e-15,
+        "cold": {
+          "nrmse": 0.21750824824963336,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.003219667999928788
+        },
+        "trees": {
+          "nrmse": 0.21557618491676986,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07893543299996963
+        },
+        "dev12": {
+          "nrmse": 0.21750824824963327,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.11911571899997853
+        },
+        "split": {
+          "nrmse": 0.21750824824963336,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004146037000055003
+        }
+      },
+      {
+        "name": "photo0_24_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 6.994405055138486e-15,
+        "trees": {
+          "nrmse": 0.23332853428916192,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.14248442900009195
+        },
+        "cold": {
+          "nrmse": 0.23895511497964306,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.004519708999964678
+        },
+        "split": {
+          "nrmse": 0.23895511497964306,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.005824367000059283
+        },
+        "dev12": {
+          "nrmse": 0.23895511497964222,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.11923735300001681
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_same",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.3899096506265735
+    ],
+    "evidence": 0.19495482531328676,
+    "prep_seconds": 0.040026882999995905,
+    "audit_seconds": 0.5012574460000678,
+    "rows": [
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.1094237467877974e-15,
+        "dev12": {
+          "nrmse": 0.2921408797625257,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.11771402199997283
+        },
+        "split": {
+          "nrmse": 0.2921408797625255,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.004278113000054873
+        },
+        "cold": {
+          "nrmse": 0.2921408797625255,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002255253000043922
+        },
+        "trees": {
+          "nrmse": 0.3377093090378717,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04434586600007151
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 3.952393967665557e-14,
+        "split": {
+          "nrmse": 0.1842409296944251,
+          "route": "contracted",
+          "weight": 0.5971633641105518,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.005985214000020278
+        },
+        "dev12": {
+          "nrmse": 0.184240929694417,
+          "route": "contracted",
+          "weight": 0.5971633641106174,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.12353270100004465
+        },
+        "cold": {
+          "nrmse": 0.24773216767982045,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.00412310299998353
+        },
+        "trees": {
+          "nrmse": 0.2802265314810782,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07314077000000907
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 4.227729277772596e-13,
+        "trees": {
+          "nrmse": 0.3248770423678251,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.14654848399993625
+        },
+        "split": {
+          "nrmse": 0.2120457005296385,
+          "route": "contracted",
+          "weight": 0.49221771068592407,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.00833791200000178
+        },
+        "cold": {
+          "nrmse": 0.26134279362720436,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.005498726000041643
+        },
+        "dev12": {
+          "nrmse": 0.21204570052949875,
+          "route": "contracted",
+          "weight": 0.49221771068726033,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.14354821999995693
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.689182210247054e-12,
+        "dev12": {
+          "nrmse": 0.18567201993290533,
+          "route": "contracted",
+          "weight": 0.5863190036343641,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.13047009299998535
+        },
+        "cold": {
+          "nrmse": 0.20396735569846744,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.003376709999997729
+        },
+        "trees": {
+          "nrmse": 0.2760808879287879,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04987380500006111
+        },
+        "split": {
+          "nrmse": 0.18567201993293903,
+          "route": "contracted",
+          "weight": 0.5863190036388402,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.005067318000101295
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 3.9690473130349346e-14,
+        "trees": {
+          "nrmse": 0.22859286258821676,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07258791700007805
+        },
+        "split": {
+          "nrmse": 0.18587708867449734,
+          "route": "contracted",
+          "weight": 0.4462031082178359,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.004460743999970873
+        },
+        "dev12": {
+          "nrmse": 0.18587708867449734,
+          "route": "contracted",
+          "weight": 0.44620310821762527,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.11650214999997388
+        },
+        "cold": {
+          "nrmse": 0.2093225586942188,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.00290025600008903
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 1.4221956945448255e-13,
+        "split": {
+          "nrmse": 0.17443536859626257,
+          "route": "contracted",
+          "weight": 0.6007289984138859,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.006268767000051412
+        },
+        "cold": {
+          "nrmse": 0.175131345407684,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.004928565000000162
+        },
+        "dev12": {
+          "nrmse": 0.17443536859624562,
+          "route": "contracted",
+          "weight": 0.6007289984148301,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.12463599299996986
+        },
+        "trees": {
+          "nrmse": 0.21393560350685803,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.13176757500002623
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_same",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.01996964077753338
+    ],
+    "evidence": 0.00998482038876669,
+    "prep_seconds": 0.04213824700002533,
+    "audit_seconds": 0.43505699900003947,
+    "rows": [
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 1.6431300764452317e-14,
+        "trees": {
+          "nrmse": 0.29910442238860746,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.041912464000006366
+        },
+        "cold": {
+          "nrmse": 0.19819514885340034,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0025826580000511967
+        },
+        "dev12": {
+          "nrmse": 0.29026029135263254,
+          "route": "contracted",
+          "weight": 0.9351429718809314,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.1168834439999955
+        },
+        "split": {
+          "nrmse": 0.2902602913526285,
+          "route": "contracted",
+          "weight": 0.9351429718809346,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003941196000027958
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.9830304892897175e-14,
+        "split": {
+          "nrmse": 0.3110598069677317,
+          "route": "contracted",
+          "weight": 0.989697747998916,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.00452453700006572
+        },
+        "cold": {
+          "nrmse": 0.17364682819120292,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0031075129999180717
+        },
+        "dev12": {
+          "nrmse": 0.3110598069677151,
+          "route": "contracted",
+          "weight": 0.9896977479988064,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.12960915500002557
+        },
+        "trees": {
+          "nrmse": 0.27061603631925907,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07446184899993114
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.952083022478291e-13,
+        "cold": {
+          "nrmse": 0.17083868678698177,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.004884680000031949
+        },
+        "dev12": {
+          "nrmse": 0.16442673883404832,
+          "route": "contracted",
+          "weight": 0.4113481952503043,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.1298699150000857
+        },
+        "trees": {
+          "nrmse": 0.1932860406231136,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.14042377499993108
+        },
+        "split": {
+          "nrmse": 0.16442673883404352,
+          "route": "contracted",
+          "weight": 0.4113481952529984,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.006359538999959113
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 6.232681037943166e-12,
+        "dev12": {
+          "nrmse": 0.2577333488763532,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.11954627600005097
+        },
+        "trees": {
+          "nrmse": 0.3270567647074641,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.055082204999962414
+        },
+        "split": {
+          "nrmse": 0.2577333488768117,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.003800256999966223
+        },
+        "cold": {
+          "nrmse": 0.2577333488768117,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.003152569000008043
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 3.519406988061746e-14,
+        "cold": {
+          "nrmse": 0.20742290943544853,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.003112469999905443
+        },
+        "trees": {
+          "nrmse": 0.25574860949944356,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0858421199999384
+        },
+        "dev12": {
+          "nrmse": 0.19685370414077968,
+          "route": "contracted",
+          "weight": 0.302876896862453,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.1203906340000458
+        },
+        "split": {
+          "nrmse": 0.19685370414077463,
+          "route": "contracted",
+          "weight": 0.30287689686247765,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.010003204999975424
+        }
+      },
+      {
+        "name": "photo0_24_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "p": 560,
+        "split_folds": 4,
+        "maxdiff": 2.4369395390522186e-14,
+        "trees": {
+          "nrmse": 0.25244260101021626,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.14314427599992996
+        },
+        "cold": {
+          "nrmse": 0.21946226954724204,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.005951686999992489
+        },
+        "split": {
+          "nrmse": 0.20605350625633156,
+          "route": "contracted",
+          "weight": 0.5728419968183897,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.009138928000083979
+        },
+        "dev12": {
+          "nrmse": 0.20605350625633276,
+          "route": "contracted",
+          "weight": 0.5728419968182978,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.1189236660000006
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.04630114600001889,
+    "audit_seconds": 0.06388295300007485,
+    "rows": [
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 7.771561172376096e-16,
+        "trees": {
+          "nrmse": 0.7537221809758703,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03469203700001344
+        },
+        "dev12": {
+          "nrmse": 0.7558881479736826,
+          "route": "contracted",
+          "weight": 0.6206023676885882,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.015076553999961106
+        },
+        "cold": {
+          "nrmse": 0.7978459430860174,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002213931999904162
+        },
+        "split": {
+          "nrmse": 0.7558881479736824,
+          "route": "contracted",
+          "weight": 0.6206023676885879,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0029876659999672484
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 6.661338147750939e-16,
+        "split": {
+          "nrmse": 0.7378263868960765,
+          "route": "contracted",
+          "weight": 0.4889873767370802,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0034858820000636115
+        },
+        "cold": {
+          "nrmse": 0.7798328633438825,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0018664890000081868
+        },
+        "dev12": {
+          "nrmse": 0.7378263868960766,
+          "route": "contracted",
+          "weight": 0.4889873767370796,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014175663000060013
+        },
+        "trees": {
+          "nrmse": 0.6036068112941584,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04194732100006604
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 4.8960835385969403e-14,
+        "trees": {
+          "nrmse": 0.5364434103249675,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0640791820000004
+        },
+        "cold": {
+          "nrmse": 0.746447685677175,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002788742000007005
+        },
+        "split": {
+          "nrmse": 0.7341430790970845,
+          "route": "contracted",
+          "weight": 0.6643621343261773,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.004164315000025454
+        },
+        "dev12": {
+          "nrmse": 0.7341430790970948,
+          "route": "contracted",
+          "weight": 0.6643621343262023,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.014691225000092345
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.220446049250313e-15,
+        "dev12": {
+          "nrmse": 2.394640315186183,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.014154712000049585
+        },
+        "split": {
+          "nrmse": 2.3946403151861806,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0023882199999434306
+        },
+        "cold": {
+          "nrmse": 2.3946403151861806,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0017834860000220942
+        },
+        "trees": {
+          "nrmse": 0.6584552754384267,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03361063900001682
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 8.520961713998076e-14,
+        "dev12": {
+          "nrmse": 1.279783844067797,
+          "route": "contracted",
+          "weight": 0.24003329434899096,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.014436638000006496
+        },
+        "split": {
+          "nrmse": 1.2797838440678986,
+          "route": "contracted",
+          "weight": 0.2400332943490784,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0034373009999626447
+        },
+        "trees": {
+          "nrmse": 0.7137055360156485,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03805279400000927
+        },
+        "cold": {
+          "nrmse": 0.9981193049497776,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001979995999931816
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 7.216449660063518e-16,
+        "split": {
+          "nrmse": 0.7180949869099774,
+          "route": "contracted",
+          "weight": 0.6644805783353249,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.004643322999982047
+        },
+        "trees": {
+          "nrmse": 0.6127468855892746,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.06363872199995058
+        },
+        "cold": {
+          "nrmse": 0.7738387380629411,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.003275961999975152
+        },
+        "dev12": {
+          "nrmse": 0.7180949869099775,
+          "route": "contracted",
+          "weight": 0.6644805783353245,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.015186986999992769
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.2684438929700779,
+      0.34470462811513886
+    ],
+    "evidence": 0.3065742605426084,
+    "prep_seconds": 0.04739931799997521,
+    "audit_seconds": 0.05892022699993049,
+    "rows": [
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 7.93809462606987e-15,
+        "cold": {
+          "nrmse": 0.7951124035427366,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0017456809999885081
+        },
+        "split": {
+          "nrmse": 0.5756136180073932,
+          "route": "contracted",
+          "weight": 0.7442749621159033,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0034597540000049776
+        },
+        "trees": {
+          "nrmse": 0.6457567853654521,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030586127999981727
+        },
+        "dev12": {
+          "nrmse": 0.5756136180073944,
+          "route": "contracted",
+          "weight": 0.7442749621159128,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.014480513000080464
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.2601031329495527e-14,
+        "trees": {
+          "nrmse": 0.6581861159845082,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.040553691000013714
+        },
+        "dev12": {
+          "nrmse": 0.6229682774946591,
+          "route": "contracted",
+          "weight": 0.8574268718431538,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.015527972000086265
+        },
+        "split": {
+          "nrmse": 0.622968277494665,
+          "route": "contracted",
+          "weight": 0.8574268718431618,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.003927475000068625
+        },
+        "cold": {
+          "nrmse": 0.8915368672931416,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.002084992000050079
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 3.784299262843405e-15,
+        "split": {
+          "nrmse": 0.6103544599608871,
+          "route": "contracted",
+          "weight": 0.831962512095075,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0052821670000184895
+        },
+        "cold": {
+          "nrmse": 0.8129997177635931,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0032716050000090036
+        },
+        "trees": {
+          "nrmse": 0.5697532027385303,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0651043769998978
+        },
+        "dev12": {
+          "nrmse": 0.610354459960886,
+          "route": "contracted",
+          "weight": 0.831962512095071,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.015179256000010355
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 6.661338147750939e-16,
+        "dev12": {
+          "nrmse": 0.5955494141878027,
+          "route": "contracted",
+          "weight": 0.6668742680741443,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.013760749999960353
+        },
+        "trees": {
+          "nrmse": 0.6682409251244933,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.032220854000001964
+        },
+        "cold": {
+          "nrmse": 0.7927355529111041,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0020567189999383118
+        },
+        "split": {
+          "nrmse": 0.5955494141878028,
+          "route": "contracted",
+          "weight": 0.6668742680741453,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003079662000004646
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.8041124150158794e-15,
+        "cold": {
+          "nrmse": 0.8152762688331615,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0020430890000397994
+        },
+        "dev12": {
+          "nrmse": 0.6204873481953618,
+          "route": "contracted",
+          "weight": 0.6066231115546059,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.016354322999973192
+        },
+        "trees": {
+          "nrmse": 0.6468886232206043,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04525747200000296
+        },
+        "split": {
+          "nrmse": 0.6204873481953608,
+          "route": "contracted",
+          "weight": 0.6066231115546146,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.003644987000029687
+        }
+      },
+      {
+        "name": "photo1_16_cross",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 6.267208974009009e-14,
+        "dev12": {
+          "nrmse": 0.6670782474645635,
+          "route": "contracted",
+          "weight": 0.6827820812745677,
+          "config": [
+            0.1,
+            0.01
+          ],
+          "seconds": 0.017230236999921544
+        },
+        "split": {
+          "nrmse": 0.6670782474645829,
+          "route": "contracted",
+          "weight": 0.6827820812745589,
+          "config": [
+            0.1,
+            0.01
+          ],
+          "seconds": 0.0044965760000650334
+        },
+        "trees": {
+          "nrmse": 0.6820112571418365,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0661452870000403
+        },
+        "cold": {
+          "nrmse": 0.8419224980078879,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0034549069999911808
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_same",
+    "seed": 22201,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.45000962615963114
+    ],
+    "evidence": 0.22500481307981557,
+    "prep_seconds": 0.043966524999973444,
+    "audit_seconds": 0.05987635999997565,
+    "rows": [
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 9.992007221626409e-16,
+        "trees": {
+          "nrmse": 0.5384572705640847,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03348607400005221
+        },
+        "dev12": {
+          "nrmse": 0.41008483460463924,
+          "route": "contracted",
+          "weight": 0.5047870234637726,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.01477752200003124
+        },
+        "cold": {
+          "nrmse": 0.45120955745301355,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0017110289999209272
+        },
+        "split": {
+          "nrmse": 0.4100848346046393,
+          "route": "contracted",
+          "weight": 0.5047870234637737,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0026486249998924905
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.3314683517128287e-15,
+        "split": {
+          "nrmse": 0.382079442701868,
+          "route": "contracted",
+          "weight": 0.6366193783695793,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0033301319999736734
+        },
+        "cold": {
+          "nrmse": 0.3938055228193679,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0019896109999990585
+        },
+        "dev12": {
+          "nrmse": 0.3820794427018677,
+          "route": "contracted",
+          "weight": 0.6366193783695759,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.015560749999963264
+        },
+        "trees": {
+          "nrmse": 0.44096912624477547,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0423775360000036
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 4.135580766728708e-15,
+        "trees": {
+          "nrmse": 0.38513965943783673,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.07377111700009209
+        },
+        "cold": {
+          "nrmse": 0.41803491514068447,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.003443539999921086
+        },
+        "split": {
+          "nrmse": 0.39668103316295183,
+          "route": "contracted",
+          "weight": 0.6750380971232411,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.004101141999967695
+        },
+        "dev12": {
+          "nrmse": 0.3966810331629518,
+          "route": "contracted",
+          "weight": 0.6750380971232519,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.01466553600005227
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.7116308370646038e-12,
+        "dev12": {
+          "nrmse": 1.210851705565597,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.01797337499999685
+        },
+        "split": {
+          "nrmse": 1.2108517055657344,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0029989720000003217
+        },
+        "cold": {
+          "nrmse": 1.2108517055657344,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0018962020000117263
+        },
+        "trees": {
+          "nrmse": 0.7499440685089287,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.038596597999912774
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 5.592748486549226e-15,
+        "dev12": {
+          "nrmse": 0.4012109797368439,
+          "route": "contracted",
+          "weight": 0.9257055203254811,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014224754999986544
+        },
+        "split": {
+          "nrmse": 0.4012109797368408,
+          "route": "contracted",
+          "weight": 0.9257055203254795,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0036557229999516494
+        },
+        "trees": {
+          "nrmse": 0.5130026999759882,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04139628600000833
+        },
+        "cold": {
+          "nrmse": 0.4144852414000425,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002150348999975904
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22201,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.3877787807814457e-15,
+        "split": {
+          "nrmse": 0.37132954724312167,
+          "route": "contracted",
+          "weight": 0.6972190621247139,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004952559999992445
+        },
+        "trees": {
+          "nrmse": 0.37705282378678967,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.06264856799998597
+        },
+        "cold": {
+          "nrmse": 0.41546837755814875,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.003312226000048213
+        },
+        "dev12": {
+          "nrmse": 0.371329547243122,
+          "route": "contracted",
+          "weight": 0.6972190621247171,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.01507547300002443
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_same",
+    "seed": 22202,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.5,
+      0.17611860474282542
+    ],
+    "evidence": 0.3380593023714127,
+    "prep_seconds": 0.04406134500004555,
+    "audit_seconds": 0.06318384899998364,
+    "rows": [
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 2.1094237467877974e-15,
+        "cold": {
+          "nrmse": 0.4210443148760451,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001932226000008086
+        },
+        "split": {
+          "nrmse": 0.35074220910065773,
+          "route": "contracted",
+          "weight": 0.620765605099004,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003591198000094664
+        },
+        "trees": {
+          "nrmse": 0.4210688478584776,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030918819000021358
+        },
+        "dev12": {
+          "nrmse": 0.3507422091006583,
+          "route": "contracted",
+          "weight": 0.6207656050990012,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014690593999944213
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.27675647831893e-15,
+        "trees": {
+          "nrmse": 0.4541933460039066,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04211984500000199
+        },
+        "dev12": {
+          "nrmse": 0.3664941709745155,
+          "route": "contracted",
+          "weight": 0.7102753832243973,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014074783999944884
+        },
+        "split": {
+          "nrmse": 0.36649417097451537,
+          "route": "contracted",
+          "weight": 0.7102753832243957,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0033773720000453977
+        },
+        "cold": {
+          "nrmse": 0.4603741159538619,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0023192979999748786
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 8.881784197001252e-16,
+        "split": {
+          "nrmse": 0.38361490658758973,
+          "route": "contracted",
+          "weight": 0.6356592127855247,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.004443748000085179
+        },
+        "cold": {
+          "nrmse": 0.44425608043708176,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0035567070000297463
+        },
+        "trees": {
+          "nrmse": 0.4120831151099893,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0674867190000441
+        },
+        "dev12": {
+          "nrmse": 0.3836149065875897,
+          "route": "contracted",
+          "weight": 0.6356592127855252,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.01572784700010743
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 244,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.3322676295501878e-15,
+        "dev12": {
+          "nrmse": 0.3520495471028438,
+          "route": "contracted",
+          "weight": 0.3031865058711973,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.015127890000030675
+        },
+        "trees": {
+          "nrmse": 0.41126993815952634,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03340853999998217
+        },
+        "cold": {
+          "nrmse": 0.38064627963286235,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.002144009000062397
+        },
+        "split": {
+          "nrmse": 0.35204954710284325,
+          "route": "contracted",
+          "weight": 0.3031865058712009,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002941466999914155
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 228,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 7.771561172376096e-16,
+        "cold": {
+          "nrmse": 0.40019663421891677,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0021552560000372978
+        },
+        "dev12": {
+          "nrmse": 0.3621237248852326,
+          "route": "contracted",
+          "weight": 0.4014903140588288,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014616964999959237
+        },
+        "trees": {
+          "nrmse": 0.41228625075034636,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04419760600001155
+        },
+        "split": {
+          "nrmse": 0.36212372488523276,
+          "route": "contracted",
+          "weight": 0.40149031405882984,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0036467300000140312
+        }
+      },
+      {
+        "name": "photo1_16_same",
+        "seed": 22202,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 196,
+        "p": 240,
+        "split_folds": 4,
+        "maxdiff": 1.4432899320127035e-15,
+        "dev12": {
+          "nrmse": 0.36755594767308786,
+          "route": "contracted",
+          "weight": 0.34277080163616075,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.014897019000045475
+        },
+        "split": {
+          "nrmse": 0.36755594767308825,
+          "route": "contracted",
+          "weight": 0.3427708016361551,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004410278000023027
+        },
+        "trees": {
+          "nrmse": 0.3621458636646369,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.06538684999998168
+        },
+        "cold": {
+          "nrmse": 0.40383155776221363,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0034723629999007244
+        }
+      }
+    ]
+  }
+]

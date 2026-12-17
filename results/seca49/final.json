@@ -1,0 +1,744 @@
+[
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_0",
+    "n": 24,
+    "score": 0.7896297101176212
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_0",
+    "n": 48,
+    "score": 0.7628942240103421
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_3",
+    "n": 24,
+    "score": 0.8235561420882381
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_3",
+    "n": 48,
+    "score": 0.7797556728618272
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_6",
+    "n": 24,
+    "score": 0.8280974854188607
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_6",
+    "n": 48,
+    "score": 0.7014055823422258
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_8",
+    "n": 24,
+    "score": 0.8786442161552013
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_8",
+    "n": 48,
+    "score": 0.8388555026516018
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "score": 0.8622851180888692
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "score": 0.8553149482267703
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "score": 0.7201449132768436
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "score": 0.7105228889035267
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "score": 0.711763502916746
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "score": 0.6716206961278293
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "score": 0.6039042472805901
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "score": 0.6079693110232751
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "score": 0.6437154051008559
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "score": 0.5983242412225761
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "score": 0.7615928059552355
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "score": 0.7813793093371952
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_0",
+    "n": 24,
+    "score": 0.8880027819353584
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_0",
+    "n": 47,
+    "score": 0.7721017558525615
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_1",
+    "n": 24,
+    "score": 0.966442827849179
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_1",
+    "n": 48,
+    "score": 0.9346040053305227
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_2",
+    "n": 24,
+    "score": 1.0286437230374539
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_2",
+    "n": 36,
+    "score": 0.8411786329613966
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_1",
+    "n": 24,
+    "score": 0.6543614738803896
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_1",
+    "n": 48,
+    "score": 0.5926913891598932
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_2",
+    "n": 24,
+    "score": 0.76647535800553
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_2",
+    "n": 48,
+    "score": 0.7352057862872299
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_4",
+    "n": 24,
+    "score": 0.7734798830648568
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_4",
+    "n": 48,
+    "score": 0.7206913304248501
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_5",
+    "n": 24,
+    "score": 0.8535302625056921
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_5",
+    "n": 48,
+    "score": 0.7965746337644297
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_6",
+    "n": 24,
+    "score": 0.889516304736055
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_6",
+    "n": 48,
+    "score": 0.7874651831034699
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_7",
+    "n": 24,
+    "score": 0.8178967089394934
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_7",
+    "n": 48,
+    "score": 0.7118555920536299
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_8",
+    "n": 24,
+    "score": 0.8805801279941688
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_8",
+    "n": 48,
+    "score": 0.7793778683311019
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_9",
+    "n": 24,
+    "score": 0.920764290190653
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "digits_9",
+    "n": 48,
+    "score": 0.8887570752236301
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wine_1",
+    "n": 24,
+    "score": 0.9531981354456119
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wine_1",
+    "n": 48,
+    "score": 0.9042634007003963
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wine_2",
+    "n": 24,
+    "score": 0.9656096632224842
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wine_2",
+    "n": 36,
+    "score": 1.0183039169558044
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wdbc_1",
+    "n": 24,
+    "score": 0.4116103038225554
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "wdbc_1",
+    "n": 48,
+    "score": 0.36420335295406986
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_True",
+    "n": 24,
+    "score": 0.8384979161021939
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_True",
+    "n": 48,
+    "score": 0.8560113205827596
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_progress_1",
+    "n": 24,
+    "score": 0.8578920151797587
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_progress_1",
+    "n": 48,
+    "score": 0.8593351185323864
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_progress_2",
+    "n": 24,
+    "score": 0.840051661624605
+  },
+  {
+    "kind": "confirm",
+    "seed": 4891,
+    "name": "diabetes_progress_2",
+    "n": 48,
+    "score": 0.8429544819705735
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_1",
+    "n": 24,
+    "score": 0.7007419051462319
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_1",
+    "n": 48,
+    "score": 0.648783088129336
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_2",
+    "n": 24,
+    "score": 0.8448994754513074
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_2",
+    "n": 48,
+    "score": 0.8018525535388293
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_4",
+    "n": 24,
+    "score": 0.7264648932578719
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_4",
+    "n": 48,
+    "score": 0.6777429768602574
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_5",
+    "n": 24,
+    "score": 0.7945977468315306
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_5",
+    "n": 48,
+    "score": 0.7392970433547612
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_7",
+    "n": 24,
+    "score": 0.8024240306032209
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_7",
+    "n": 48,
+    "score": 0.6799097680296043
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_9",
+    "n": 24,
+    "score": 0.8537447880973518
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "digits_stripe_9",
+    "n": 48,
+    "score": 0.8216145342958402
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_0",
+    "n": 24,
+    "score": 0.9147170749322394
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_0",
+    "n": 47,
+    "score": 0.9540675243560031
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_1",
+    "n": 24,
+    "score": 1.3692772423782613
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_1",
+    "n": 48,
+    "score": 1.2808500656885269
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_2",
+    "n": 24,
+    "score": 1.2352249380011604
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wine_alcohol_2",
+    "n": 36,
+    "score": 1.2277932549444557
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_0",
+    "n": 24,
+    "score": 0.8431757899052059
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_0",
+    "n": 48,
+    "score": 0.7761230008647634
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_1",
+    "n": 24,
+    "score": 0.7820312947786614
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_1",
+    "n": 48,
+    "score": 0.7881282121174943
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_2",
+    "n": 24,
+    "score": 0.7241540220796976
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_2",
+    "n": 48,
+    "score": 0.7210777185727099
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_3",
+    "n": 24,
+    "score": 0.7690481101711473
+  },
+  {
+    "kind": "new",
+    "seed": 4891,
+    "name": "wdbc_texture_3",
+    "n": 48,
+    "score": 0.7508285063042602
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_0",
+    "n": 24,
+    "score": 0.8286571736488424
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_0",
+    "n": 48,
+    "score": 0.7828678976399612
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_3",
+    "n": 24,
+    "score": 0.8476347201013057
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_3",
+    "n": 48,
+    "score": 0.8202901247396104
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_6",
+    "n": 24,
+    "score": 0.7431806113367498
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_6",
+    "n": 48,
+    "score": 0.6420954686725661
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_8",
+    "n": 24,
+    "score": 0.9037826010945794
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_8",
+    "n": 48,
+    "score": 0.8350046292414769
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "score": 0.8364060840265982
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "score": 0.7691845905031168
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "score": 0.6616730454556605
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "score": 0.7831691723045396
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "score": 0.7217862205530486
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "score": 0.6823932849832155
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "score": 0.6400338925260289
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "score": 0.6414392446187799
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "score": 0.6512475462072231
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "score": 0.7031094291718004
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "score": 0.7535240353414764
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "score": 0.8140938225985458
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_0",
+    "n": 24,
+    "score": 0.9244954889311777
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_0",
+    "n": 47,
+    "score": 0.9572652272178274
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_1",
+    "n": 24,
+    "score": 0.9538601844153171
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_1",
+    "n": 48,
+    "score": 0.9973219960311838
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_2",
+    "n": 24,
+    "score": 1.0095770802737019
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_2",
+    "n": 36,
+    "score": 0.9219075992080059
+  }
+]

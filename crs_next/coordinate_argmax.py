@@ -27,7 +27,9 @@ def coordinate_order(model, history, *, objective="margin"):
             if model.n == 1:
                 return np.arange(model.d)
             pairs = np.argpartition(ranks, -2, axis=1)[:, -2:]
-            winner, rival = pairs[:, 1], pairs[:, 0]
+            a, b = pairs[:, 1], pairs[:, 0]
+            swap = ranks[np.arange(len(q)), a] < ranks[np.arange(len(q)), b]
+            winner, rival = np.where(swap, b, a), np.where(swap, a, b)
             gaps = (model.w[winner].astype("d") - model.w[rival]) * q
             importance += (
                 gaps / np.maximum(np.abs(gaps).sum(1, keepdims=True), 1e-300)

@@ -1,0 +1,3954 @@
+[
+  {
+    "name": "digits_0",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9550772236669763,
+      0.9550772236669763,
+      0.9550772236669763,
+      0.8983730904573697,
+      0.8983730904573697
+    ]
+  },
+  {
+    "name": "digits_0",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9085954527459804,
+      0.9085954527459804,
+      0.9085954527459804,
+      0.86489440864302,
+      0.86489440864302
+    ]
+  },
+  {
+    "name": "digits_0",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8439464422869557,
+      0.8439464422869557,
+      0.8439464422869557,
+      0.8226556820217934,
+      0.8226556820217934
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7336260239561672,
+      0.7336260239561672,
+      0.7336260239561672,
+      0.6258985753176138,
+      0.6258985753176138
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.570471714366213,
+      0.570471714366213,
+      0.570471714366213,
+      0.544893424523268,
+      0.544893424523268
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.5366718017511035,
+      0.5366718017511035,
+      0.5366718017511035,
+      0.5163082796844585,
+      0.5163082796844585
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8208098547755014,
+      0.8208098547755014,
+      0.8208098547755014,
+      0.786037698215033,
+      0.786037698215033
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6943163248211974,
+      0.6943163248211974,
+      0.6943163248211974,
+      0.6737727980938096,
+      0.6737727980938096
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6346762075176202,
+      0.6346762075176202,
+      0.6346762075176202,
+      0.61143443786696,
+      0.61143443786696
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9864952413077052,
+      0.9864952413077052,
+      0.9864952413077052,
+      0.936554536778314,
+      0.936554536778314
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9042624569538418,
+      0.9042624569538418,
+      0.9042624569538418,
+      0.88746133555145,
+      0.88746133555145
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.879247479095884,
+      0.879247479095884,
+      0.879247479095884,
+      0.837065885921242,
+      0.837065885921242
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8629542587524478,
+      0.8629542587524478,
+      0.8629542587524478,
+      0.8410379280638345,
+      0.8410379280638345
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7750820344306785,
+      0.7750820344306785,
+      0.7750820344306785,
+      0.7664001485242554,
+      0.7664001485242554
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7238541287156004,
+      0.7238541287156004,
+      0.7238541287156004,
+      0.7017388934459011,
+      0.7017388934459011
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8734980278090895,
+      0.8734980278090895,
+      0.8734980278090895,
+      0.8404492141962725,
+      0.8404492141962725
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8775157118481556,
+      0.8775157118481556,
+      0.8775157118481556,
+      0.8395902746977618,
+      0.8395902746977618
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8165556539809871,
+      0.8165556539809871,
+      0.8165556539809871,
+      0.7767737947298625,
+      0.7767737947298625
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9186735697136226,
+      0.9186735697136226,
+      0.9186735697136226,
+      0.920439620165821,
+      0.920439620165821
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8955491447448684,
+      0.8955491447448684,
+      0.8955491447448684,
+      0.8425749338886885,
+      0.8425749338886885
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7473615809767953,
+      0.7473615809767953,
+      0.7473615809767953,
+      0.7237222397405301,
+      0.7237222397405301
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8886316131109145,
+      0.8886316131109145,
+      0.8886316131109145,
+      0.8627090937370863,
+      0.8627090937370863
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7788603677056851,
+      0.7788603677056851,
+      0.7788603677056851,
+      0.7251870289878846,
+      0.7251870289878846
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6981539540143641,
+      0.6981539540143641,
+      0.6981539540143641,
+      0.6658642928104536,
+      0.6658642928104536
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.944793744611217,
+      0.944793744611217,
+      0.944793744611217,
+      0.8945333944332482,
+      0.8945333944332482
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8346649261245497,
+      0.8346649261245497,
+      0.8346649261245497,
+      0.8303096566533597,
+      0.8303096566533597
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7763115321406268,
+      0.7763115321406268,
+      0.7763115321406268,
+      0.7597052099011716,
+      0.7597052099011716
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9173712540776041,
+      0.9173712540776041,
+      0.9173712540776041,
+      0.902670147482233,
+      0.902670147482233
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9006963149724261,
+      0.9006963149724261,
+      0.9006963149724261,
+      0.8775578079684184,
+      0.8775578079684184
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3821,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3821/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8913239703360987,
+      0.8913239703360987,
+      0.8913239703360987,
+      0.8637138090792164,
+      0.8637138090792164
+    ]
+  },
+  {
+    "name": "star98_0",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_0/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_0/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9088079252416441,
+      0.9088079252416441,
+      0.9088079252416441,
+      0.8006087300725371,
+      0.8006087300725371
+    ]
+  },
+  {
+    "name": "star98_0",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_0/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_0/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8245690109200704,
+      0.8245690109200704,
+      0.8245690109200704,
+      0.9203680129440143,
+      0.9203680129440143
+    ]
+  },
+  {
+    "name": "star98_1",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_1/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_1/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.199588649151911,
+      1.199588649151911,
+      1.199588649151911,
+      1.0084414891048268,
+      1.0084414891048268
+    ]
+  },
+  {
+    "name": "star98_1",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_1/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_1/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.1262671180179387,
+      1.1262671180179387,
+      1.1262671180179387,
+      1.0730251132382735,
+      1.0730251132382735
+    ]
+  },
+  {
+    "name": "star98_2",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_2/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_2/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.4360050423478963,
+      1.4360050423478963,
+      1.4360050423478963,
+      1.1835797130129535,
+      1.1835797130129535
+    ]
+  },
+  {
+    "name": "star98_2",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_2/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_2/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.0322563591650378,
+      1.0322563591650378,
+      1.0322563591650378,
+      1.0086833930848658,
+      1.0086833930848658
+    ]
+  },
+  {
+    "name": "star98_3",
+    "seed": 3821,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_3/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_3/3821/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.961149435692948,
+      0.961149435692948,
+      0.961149435692948,
+      1.025122524576759,
+      1.025122524576759
+    ]
+  },
+  {
+    "name": "star98_3",
+    "seed": 3821,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_3/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_3/3821/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9524120209447704,
+      0.9524120209447704,
+      0.9524120209447704,
+      0.8174436807138394,
+      0.8174436807138394
+    ]
+  },
+  {
+    "name": "digits_0",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9303117329276974,
+      0.9303117329276974,
+      0.9303117329276974,
+      0.8932484952420582,
+      0.8932484952420582
+    ]
+  },
+  {
+    "name": "digits_0",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8745912457804706,
+      0.8745912457804706,
+      0.8745912457804706,
+      0.8787117333115142,
+      0.8787117333115142
+    ]
+  },
+  {
+    "name": "digits_0",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8168174488300443,
+      0.8168174488300443,
+      0.8168174488300443,
+      0.806135649486585,
+      0.806135649486585
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6684067383985994,
+      0.6684067383985994,
+      0.6684067383985994,
+      0.6656252390757751,
+      0.6656252390757751
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6281473949563242,
+      0.6281473949563242,
+      0.6281473949563242,
+      0.5931380696167009,
+      0.5931380696167009
+    ]
+  },
+  {
+    "name": "digits_1",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.5453260063093014,
+      0.5453260063093014,
+      0.5453260063093014,
+      0.5546297698364993,
+      0.5546297698364993
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7716403943222206,
+      0.7716403943222206,
+      0.7716403943222206,
+      0.7441288072238,
+      0.7441288072238
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7778752214150084,
+      0.7778752214150084,
+      0.7778752214150084,
+      0.6746358243474623,
+      0.6746358243474623
+    ]
+  },
+  {
+    "name": "digits_2",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6514701391502525,
+      0.6514701391502525,
+      0.6514701391502525,
+      0.6079299932175223,
+      0.6079299932175223
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9247130555910047,
+      0.9247130555910047,
+      0.9247130555910047,
+      0.9256882243997127,
+      0.9256882243997127
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8806088425605282,
+      0.8806088425605282,
+      0.8806088425605282,
+      0.835565345282939,
+      0.835565345282939
+    ]
+  },
+  {
+    "name": "digits_3",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8371141804861256,
+      0.8371141804861256,
+      0.8371141804861256,
+      0.817749707572317,
+      0.817749707572317
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8519656238890043,
+      0.8519656238890043,
+      0.8519656238890043,
+      0.8137616991017229,
+      0.8137616991017229
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7730407858961562,
+      0.7730407858961562,
+      0.7730407858961562,
+      0.7625360647178958,
+      0.7625360647178958
+    ]
+  },
+  {
+    "name": "digits_4",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6858811519493332,
+      0.6858811519493332,
+      0.6858811519493332,
+      0.6901848695619955,
+      0.6901848695619955
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8882562768748742,
+      0.8882562768748742,
+      0.8882562768748742,
+      0.8615063686227338,
+      0.8615063686227338
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8617597094853919,
+      0.8617597094853919,
+      0.8617597094853919,
+      0.8058959129899272,
+      0.8058959129899272
+    ]
+  },
+  {
+    "name": "digits_5",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7887173417601322,
+      0.7887173417601322,
+      0.7887173417601322,
+      0.7833602595279476,
+      0.7833602595279476
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9208299838522079,
+      0.9208299838522079,
+      0.9208299838522079,
+      0.8761409333487646,
+      0.8761409333487646
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8405213839593556,
+      0.8405213839593556,
+      0.8405213839593556,
+      0.8143757091928379,
+      0.8143757091928379
+    ]
+  },
+  {
+    "name": "digits_6",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7207158760365879,
+      0.7207158760365879,
+      0.7207158760365879,
+      0.7032374441550302,
+      0.7032374441550302
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8275389297895446,
+      0.8275389297895446,
+      0.8275389297895446,
+      0.7983565616570274,
+      0.7983565616570274
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7472917303249577,
+      0.7472917303249577,
+      0.7472917303249577,
+      0.7168572762918037,
+      0.7168572762918037
+    ]
+  },
+  {
+    "name": "digits_7",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.6358844719782039,
+      0.6358844719782039,
+      0.6358844719782039,
+      0.6072195890625995,
+      0.6072195890625995
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9269662536347756,
+      0.9269662536347756,
+      0.9269662536347756,
+      0.8964941449794636,
+      0.8964941449794636
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8596281482047897,
+      0.8596281482047897,
+      0.8596281482047897,
+      0.8369515631835339,
+      0.8369515631835339
+    ]
+  },
+  {
+    "name": "digits_8",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8010696102754817,
+      0.8010696102754817,
+      0.8010696102754817,
+      0.7652332188487082,
+      0.7652332188487082
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9886643832854749,
+      0.9886643832854749,
+      0.9886643832854749,
+      0.9264657911876648,
+      0.9264657911876648
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9222074079424449,
+      0.9222074079424449,
+      0.9222074079424449,
+      0.8859797753536733,
+      0.8859797753536733
+    ]
+  },
+  {
+    "name": "digits_9",
+    "seed": 3822,
+    "n": 96,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3822/96",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.8513611807621145,
+      0.8513611807621145,
+      0.8513611807621145,
+      0.8164335204437315,
+      0.8164335204437315
+    ]
+  },
+  {
+    "name": "star98_0",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_0/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_0/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9054061398181141,
+      0.9054061398181141,
+      0.9054061398181141,
+      0.7926322045814481,
+      0.7926322045814481
+    ]
+  },
+  {
+    "name": "star98_0",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_0/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_0/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.7093217007805214,
+      0.7093217007805214,
+      0.7093217007805214,
+      0.6116442507377216,
+      0.6116442507377216
+    ]
+  },
+  {
+    "name": "star98_1",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_1/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_1/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.0049165107289721,
+      1.0049165107289721,
+      1.0049165107289721,
+      0.9954751412623621,
+      0.9954751412623621
+    ]
+  },
+  {
+    "name": "star98_1",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_1/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_1/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.0344249104266612,
+      1.0344249104266612,
+      1.0344249104266612,
+      0.9843609133439725,
+      0.9843609133439725
+    ]
+  },
+  {
+    "name": "star98_2",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_2/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_2/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.0399394739777923,
+      1.0399394739777923,
+      1.0399394739777923,
+      1.0499059151128463,
+      1.0499059151128463
+    ]
+  },
+  {
+    "name": "star98_2",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_2/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_2/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.0126782387325854,
+      1.0126782387325854,
+      1.0126782387325854,
+      1.0007754119672763,
+      1.0007754119672763
+    ]
+  },
+  {
+    "name": "star98_3",
+    "seed": 3822,
+    "n": 24,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_3/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 6,
+      "candidates": 9,
+      "scope": "star98_3/3822/24",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      0.9384578359895769,
+      0.9384578359895769,
+      0.9384578359895769,
+      0.8921375824900213,
+      0.8921375824900213
+    ]
+  },
+  {
+    "name": "star98_3",
+    "seed": 3822,
+    "n": 48,
+    "hoeffding": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_3/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous one-sided Hoeffding union bound; nominal floating-point arithmetic"
+      ]
+    },
+    "betting": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": 0.0,
+      "alpha": 0.05,
+      "n": 12,
+      "candidates": 9,
+      "scope": "star98_3/3822/48",
+      "kind": "statistical",
+      "assumptions": [
+        "candidate family frozen before independent audit",
+        "iid representative calibration rows from deployment population",
+        "bounded outcomes and predictions; row-average squared loss",
+        "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+      ]
+    },
+    "fold_accept": 0,
+    "ensemble_enabled": false,
+    "mixture_lower": 0.0,
+    "ensemble_lower": 0.0,
+    "nrmse": [
+      1.038397537047587,
+      1.038397537047587,
+      1.038397537047587,
+      1.0263181466755797,
+      1.0263181466755797
+    ]
+  }
+]

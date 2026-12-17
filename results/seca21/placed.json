@@ -1,0 +1,7864 @@
+[
+  {
+    "name": "fair",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 0,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.023034975999991048,
+    "audit_seconds": 4.1060000057768775e-06,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1575,
+        "cold": {
+          "nrmse": 1.022067681836685,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0015444250000200554
+        },
+        "trees": {
+          "nrmse": 1.1623312420056011,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028450356999996984
+        },
+        "dev12": {
+          "nrmse": 1.022067681836685,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001139055000010103
+        },
+        "geometry": {
+          "nrmse": 1.022067681836685,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010092830000019148
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1559,
+        "cold": {
+          "nrmse": 0.9979701872122116,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010554309999974976
+        },
+        "geometry": {
+          "nrmse": 0.9979701872122116,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0012561380000022382
+        },
+        "dev12": {
+          "nrmse": 0.9979701872122116,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010978140000190706
+        },
+        "trees": {
+          "nrmse": 1.0388737024069814,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031752072000017506
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1527,
+        "trees": {
+          "nrmse": 1.0215571646122346,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.041092539000004535
+        },
+        "dev12": {
+          "nrmse": 1.0020899740111664,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.00113849499999219
+        },
+        "cold": {
+          "nrmse": 1.0020899740111664,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009431949999907374
+        },
+        "geometry": {
+          "nrmse": 1.0020899740111664,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010372950000032688
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1575,
+        "dev12": {
+          "nrmse": 1.8367792298830679,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010948090000226784
+        },
+        "cold": {
+          "nrmse": 1.8367792298830679,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001031315999995286
+        },
+        "geometry": {
+          "nrmse": 1.8367792298830679,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0011225309999929323
+        },
+        "trees": {
+          "nrmse": 2.3352366802365756,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03126787600001535
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1559,
+        "trees": {
+          "nrmse": 1.5468999250445616,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.033869554999995444
+        },
+        "cold": {
+          "nrmse": 1.526870134186233,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013224460000174076
+        },
+        "geometry": {
+          "nrmse": 1.526870134186233,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0009728790000167464
+        },
+        "dev12": {
+          "nrmse": 1.526870134186233,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013280549999876712
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1527,
+        "trees": {
+          "nrmse": 1.396334102725558,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03891392699998164
+        },
+        "cold": {
+          "nrmse": 1.2884193014408374,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008669620000034683
+        },
+        "dev12": {
+          "nrmse": 1.2884193014408374,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009734399999956622
+        },
+        "geometry": {
+          "nrmse": 1.2884193014408374,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010164239999994606
+        }
+      }
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 0,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.01675377400002276,
+    "audit_seconds": 1.8329999988964119e-06,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1575,
+        "cold": {
+          "nrmse": 1.0107508009864115,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0015688309999859484
+        },
+        "trees": {
+          "nrmse": 1.0180531311262815,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03934707299998763
+        },
+        "geometry": {
+          "nrmse": 1.0107508009864115,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0020559220000109235
+        },
+        "dev12": {
+          "nrmse": 1.0107508009864115,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0013536729999827912
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1559,
+        "dev12": {
+          "nrmse": 1.000818776017235,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011866260000203965
+        },
+        "geometry": {
+          "nrmse": 1.000818776017235,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010709739999867907
+        },
+        "trees": {
+          "nrmse": 1.0017910654940625,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029906701999976804
+        },
+        "cold": {
+          "nrmse": 1.000818776017235,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001224932999974726
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1527,
+        "cold": {
+          "nrmse": 0.9872018493390127,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013491760000192698
+        },
+        "trees": {
+          "nrmse": 0.982339875090595,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03756491100000403
+        },
+        "dev12": {
+          "nrmse": 0.9872018493390127,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0014757830000178274
+        },
+        "geometry": {
+          "nrmse": 0.9872018493390127,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010269090000178949
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1575,
+        "cold": {
+          "nrmse": 0.9918021571154715,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.000732935000002044
+        },
+        "trees": {
+          "nrmse": 0.9673398270339902,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02695608700000207
+        },
+        "geometry": {
+          "nrmse": 0.9918021571154715,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0012245110000037585
+        },
+        "dev12": {
+          "nrmse": 0.9918021571154715,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008690260000037142
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1559,
+        "geometry": {
+          "nrmse": 1.0055702636794206,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0014305459999945924
+        },
+        "dev12": {
+          "nrmse": 1.0055702636794206,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009756729999992331
+        },
+        "cold": {
+          "nrmse": 1.0055702636794206,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001024284999999736
+        },
+        "trees": {
+          "nrmse": 0.9946530721377245,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029050575000013623
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1527,
+        "geometry": {
+          "nrmse": 1.022029296329805,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0008865119999938997
+        },
+        "cold": {
+          "nrmse": 1.022029296329805,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010317660000112028
+        },
+        "dev12": {
+          "nrmse": 1.022029296329805,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011898599999824455
+        },
+        "trees": {
+          "nrmse": 1.0119222160736703,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029404198999998243
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 0,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.018351788999979135,
+    "audit_seconds": 1.972999996269209e-06,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5031,
+        "geometry": {
+          "nrmse": 0.996748333708035,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017631629999925735
+        },
+        "trees": {
+          "nrmse": 1.0103147343799155,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.037356321999993725
+        },
+        "cold": {
+          "nrmse": 0.996748333708035,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011089799999979277
+        },
+        "dev12": {
+          "nrmse": 0.996748333708035,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011893390000068393
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5015,
+        "geometry": {
+          "nrmse": 0.9970958251218083,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0013309889999959523
+        },
+        "trees": {
+          "nrmse": 1.0035484330886209,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03727024500000198
+        },
+        "dev12": {
+          "nrmse": 0.9970958251218083,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009837460000028386
+        },
+        "cold": {
+          "nrmse": 0.9970958251218083,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0012599940000086463
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4983,
+        "dev12": {
+          "nrmse": 1.009228289532237,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010153019999847857
+        },
+        "geometry": {
+          "nrmse": 1.009228289532237,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010421919999998863
+        },
+        "cold": {
+          "nrmse": 1.009228289532237,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009566349999943213
+        },
+        "trees": {
+          "nrmse": 1.0053857365102234,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04162617899999077
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5031,
+        "cold": {
+          "nrmse": 1.0498444696749984,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0013500569999962408
+        },
+        "dev12": {
+          "nrmse": 1.0498444696749984,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008756549999873187
+        },
+        "geometry": {
+          "nrmse": 1.0498444696749984,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010871679999979733
+        },
+        "trees": {
+          "nrmse": 1.0544256759521107,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03487617400000431
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5015,
+        "geometry": {
+          "nrmse": 1.0139274464275858,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001129050999992387
+        },
+        "dev12": {
+          "nrmse": 1.0139274464275858,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0011929849999887665
+        },
+        "trees": {
+          "nrmse": 1.0343386209126917,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03346835099998202
+        },
+        "cold": {
+          "nrmse": 1.0139274464275858,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013238889999911407
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4983,
+        "cold": {
+          "nrmse": 0.9956463273494607,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0014414329999965503
+        },
+        "geometry": {
+          "nrmse": 0.9956463273494607,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001806573000010303
+        },
+        "trees": {
+          "nrmse": 1.0668714161688233,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.041008625999978676
+        },
+        "dev12": {
+          "nrmse": 0.9956463273494607,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009626040000227931
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      -0.026802161097101915
+    ],
+    "evidence": -0.026802161097101915,
+    "prep_seconds": 0.018988680999996177,
+    "audit_seconds": 0.004091522999999597,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5031,
+        "geometry": {
+          "nrmse": 1.0015462952664715,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019361950000131856
+        },
+        "cold": {
+          "nrmse": 1.0144381212542444,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011817979999761974
+        },
+        "dev12": {
+          "nrmse": 0.9991974164638258,
+          "route": "contracted",
+          "weight": 0.24213765317332467,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0018627260000130264
+        },
+        "trees": {
+          "nrmse": 1.0039888699800057,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03031549700000369
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5015,
+        "trees": {
+          "nrmse": 1.008210246547933,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0317578009999977
+        },
+        "cold": {
+          "nrmse": 1.0044105698577406,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001255727999989631
+        },
+        "dev12": {
+          "nrmse": 1.0023597562829607,
+          "route": "contracted",
+          "weight": 0.23794271914524023,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0016500409999764543
+        },
+        "geometry": {
+          "nrmse": 1.0036854914959814,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025872880000008536
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4983,
+        "geometry": {
+          "nrmse": 0.9935793926211496,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002822945999980675
+        },
+        "trees": {
+          "nrmse": 1.047938720527015,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03467676799999708
+        },
+        "dev12": {
+          "nrmse": 0.9946290209640829,
+          "route": "contracted",
+          "weight": 0.33393889558544687,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.001454511999980923
+        },
+        "cold": {
+          "nrmse": 0.9893503519657999,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009051889999796003
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5031,
+        "dev12": {
+          "nrmse": 1.1539343432574551,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0017035299999861309
+        },
+        "trees": {
+          "nrmse": 1.0931649948561175,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02871242599999846
+        },
+        "geometry": {
+          "nrmse": 1.1539343432574551,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018539619999842216
+        },
+        "cold": {
+          "nrmse": 1.1539343432574551,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008576790000063284
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5015,
+        "trees": {
+          "nrmse": 1.0503392384755517,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.032361554000004844
+        },
+        "cold": {
+          "nrmse": 1.0074531972906293,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001376166000000012
+        },
+        "dev12": {
+          "nrmse": 0.9941951253016119,
+          "route": "contracted",
+          "weight": 0.20556455758556594,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0014725190000035582
+        },
+        "geometry": {
+          "nrmse": 0.9986947010527355,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0023281739999845286
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4983,
+        "trees": {
+          "nrmse": 1.0340919481871447,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.049884615999985726
+        },
+        "geometry": {
+          "nrmse": 0.9950611185811218,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0029506250000110867
+        },
+        "cold": {
+          "nrmse": 0.9950611185811218,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0016328750000127457
+        },
+        "dev12": {
+          "nrmse": 0.9950611185811218,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001735187000008409
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.2777415890669547,
+      0.12219980899703448
+    ],
+    "evidence": 0.19997069903199458,
+    "prep_seconds": 0.054206009000012045,
+    "audit_seconds": 0.01007324099998641,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "dev12": {
+          "nrmse": 0.9471449709868458,
+          "route": "contracted",
+          "weight": 0.21027945600491882,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0023702270000001135
+        },
+        "trees": {
+          "nrmse": 0.9878506304137789,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03006959399999687
+        },
+        "cold": {
+          "nrmse": 0.99618729685723,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010159219999934521
+        },
+        "geometry": {
+          "nrmse": 0.9516563898422279,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0028130620000013096
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "cold": {
+          "nrmse": 0.9732004911079011,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011582429999918986
+        },
+        "geometry": {
+          "nrmse": 0.8766828767366894,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003141336999988198
+        },
+        "trees": {
+          "nrmse": 0.9011373687193629,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02904522800000109
+        },
+        "dev12": {
+          "nrmse": 0.8740183989776769,
+          "route": "contracted",
+          "weight": 0.5061823802719408,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002594398000013598
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.8363151693442564,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0032266529999844806
+        },
+        "trees": {
+          "nrmse": 0.8666566601951808,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03492870200000198
+        },
+        "cold": {
+          "nrmse": 0.9037208075479535,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.00111606100000472
+        },
+        "dev12": {
+          "nrmse": 0.8363151693442564,
+          "route": "contracted",
+          "weight": 0.5435569364987834,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.002519727999981569
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 0.9327561848593242,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0035927849999950467
+        },
+        "trees": {
+          "nrmse": 1.1395725196279172,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029482553999997663
+        },
+        "cold": {
+          "nrmse": 1.0389071408302513,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001305051000002777
+        },
+        "dev12": {
+          "nrmse": 0.9225996843703606,
+          "route": "contracted",
+          "weight": 0.46737214812560574,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.002893020000016122
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.859393513393401,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0028172879999885936
+        },
+        "cold": {
+          "nrmse": 0.980926968922518,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008361969999839403
+        },
+        "trees": {
+          "nrmse": 0.9873497368918396,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027481945000005226
+        },
+        "dev12": {
+          "nrmse": 0.8567884760417268,
+          "route": "contracted",
+          "weight": 0.5608501992985464,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002477945999999065
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.8261855149339193,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003242267000018728
+        },
+        "dev12": {
+          "nrmse": 0.8248934808484234,
+          "route": "contracted",
+          "weight": 0.7688250119522729,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.00212774799999238
+        },
+        "cold": {
+          "nrmse": 1.0232191241643394,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001064394999986007
+        },
+        "trees": {
+          "nrmse": 0.9125727898135082,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03143020600001023
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.116525733495891,
+      0.1943978578749937
+    ],
+    "evidence": 0.15546179568544236,
+    "prep_seconds": 0.05508835399999157,
+    "audit_seconds": 0.008622725999998693,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 0.9883238683872032,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0049172340000041
+        },
+        "cold": {
+          "nrmse": 0.994205751280124,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0012160889999961455
+        },
+        "dev12": {
+          "nrmse": 0.9878928874436139,
+          "route": "contracted",
+          "weight": 0.24255959078570594,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004739221000022553
+        },
+        "trees": {
+          "nrmse": 1.011274942844826,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.043648821999994425
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.890147589241867,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.005738438999998152
+        },
+        "trees": {
+          "nrmse": 0.9149414890293298,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.045498487999992676
+        },
+        "dev12": {
+          "nrmse": 0.890147589241867,
+          "route": "contracted",
+          "weight": 0.44078928659400035,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004718190000005507
+        },
+        "cold": {
+          "nrmse": 0.9649927764263369,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001553658000005953
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "cold": {
+          "nrmse": 0.8974740280357607,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001911268000014843
+        },
+        "dev12": {
+          "nrmse": 0.8422453287030665,
+          "route": "contracted",
+          "weight": 0.7460617499673723,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004688446000017166
+        },
+        "geometry": {
+          "nrmse": 0.8422453287030665,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.005294141999996782
+        },
+        "trees": {
+          "nrmse": 0.8564126813691981,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04688896499999373
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 1.077697463177566,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.005644420000010086
+        },
+        "trees": {
+          "nrmse": 0.9997767218144366,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04592494799999258
+        },
+        "cold": {
+          "nrmse": 1.3984341619793397,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0018788289999918106
+        },
+        "dev12": {
+          "nrmse": 1.0678660378969287,
+          "route": "contracted",
+          "weight": 0.4100533254216431,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.00418688400000633
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.8152009082204046,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.005250998000008167
+        },
+        "trees": {
+          "nrmse": 0.9078869072654747,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03495651299999736
+        },
+        "dev12": {
+          "nrmse": 0.8203650136370902,
+          "route": "contracted",
+          "weight": 0.7078050279458347,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.004513507000012851
+        },
+        "cold": {
+          "nrmse": 0.9776920190476098,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0014532399999893642
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.8258738842535692,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.005568898999996463
+        },
+        "dev12": {
+          "nrmse": 0.8269699038097865,
+          "route": "contracted",
+          "weight": 0.7595041086915817,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0037258919999771933
+        },
+        "trees": {
+          "nrmse": 0.8928034524140961,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03745657100000699
+        },
+        "cold": {
+          "nrmse": 0.9633303700007754,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001648388000006662
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      0.009182213659003468
+    ],
+    "evidence": 0.009182213659003468,
+    "prep_seconds": 0.05193301600002087,
+    "audit_seconds": 0.003991425000009485,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "dev12": {
+          "nrmse": 0.9094698382194036,
+          "route": "contracted",
+          "weight": 0.4174422239699121,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0024113569999997253
+        },
+        "trees": {
+          "nrmse": 0.8996753501692466,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02938462999998137
+        },
+        "cold": {
+          "nrmse": 0.934129928075602,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001054420000002665
+        },
+        "geometry": {
+          "nrmse": 0.9175068066861944,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.004655686999996078
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "cold": {
+          "nrmse": 0.954136031896206,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010466390000090087
+        },
+        "geometry": {
+          "nrmse": 0.924649445622122,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0029425320000200372
+        },
+        "trees": {
+          "nrmse": 0.8001468095071668,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027039870999999494
+        },
+        "dev12": {
+          "nrmse": 0.9375766769168226,
+          "route": "contracted",
+          "weight": 0.2877039870000037,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0021885780000161503
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.7817938783394744,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0024662089999765158
+        },
+        "trees": {
+          "nrmse": 0.7403520881125704,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028937178000006725
+        },
+        "cold": {
+          "nrmse": 0.7883595595092014,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009758840000131386
+        },
+        "dev12": {
+          "nrmse": 0.7817938783394744,
+          "route": "contracted",
+          "weight": 0.27286671588785083,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0018476230000032956
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 0.868823779762104,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002798159000008127
+        },
+        "trees": {
+          "nrmse": 0.8769402256491498,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.034789365000023054
+        },
+        "cold": {
+          "nrmse": 0.868823779762104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013985189999914382
+        },
+        "dev12": {
+          "nrmse": 0.868823779762104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.002000258999999005
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.8594330368509688,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003303848000001608
+        },
+        "cold": {
+          "nrmse": 0.8674373438471822,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013411639999958425
+        },
+        "trees": {
+          "nrmse": 0.8253700857913223,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03287448199998266
+        },
+        "dev12": {
+          "nrmse": 0.8626797219996112,
+          "route": "contracted",
+          "weight": 0.2799633167619374,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.002454061000008778
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.7865416346675198,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002903895999992301
+        },
+        "dev12": {
+          "nrmse": 0.7865416346675198,
+          "route": "contracted",
+          "weight": 0.43533975338889463,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0023717480000016167
+        },
+        "cold": {
+          "nrmse": 0.8221369146581683,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012984809999920799
+        },
+        "trees": {
+          "nrmse": 0.8256596093277803,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03800356100001068
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.05687188199999582,
+    "audit_seconds": 0.008224697000002834,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 0.8950015169446663,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.008230335000007472
+        },
+        "cold": {
+          "nrmse": 0.8650229510955884,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.000969373999993195
+        },
+        "dev12": {
+          "nrmse": 0.9017530071369977,
+          "route": "contracted",
+          "weight": 0.44734925655108676,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.003447590999996919
+        },
+        "trees": {
+          "nrmse": 0.8391935321722098,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03007681400001161
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.8087778680618748,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0036506710000026033
+        },
+        "trees": {
+          "nrmse": 0.8104112317251339,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02875308599999471
+        },
+        "dev12": {
+          "nrmse": 0.80855114447735,
+          "route": "contracted",
+          "weight": 0.32773546982846136,
+          "config": [
+            0.1,
+            10.0
+          ],
+          "seconds": 0.0028882430000010118
+        },
+        "cold": {
+          "nrmse": 0.8220301747648943,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0011072279999950752
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "cold": {
+          "nrmse": 0.7956441226139087,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0014483630000086123
+        },
+        "dev12": {
+          "nrmse": 0.7956441226139087,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.002322985999995808
+        },
+        "geometry": {
+          "nrmse": 0.7956441226139087,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0028885129999878245
+        },
+        "trees": {
+          "nrmse": 0.7560332576615821,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03341191699999513
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 433,
+        "geometry": {
+          "nrmse": 0.9326404723311269,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0041715509999846745
+        },
+        "trees": {
+          "nrmse": 0.9929458211671301,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.037953676999990194
+        },
+        "cold": {
+          "nrmse": 0.9333620700724471,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013671820000240587
+        },
+        "dev12": {
+          "nrmse": 0.9355090017619558,
+          "route": "contracted",
+          "weight": 0.19607249052629197,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.00363946400000259
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 417,
+        "geometry": {
+          "nrmse": 0.9189086022608349,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0026730339999971875
+        },
+        "trees": {
+          "nrmse": 0.8670365722631743,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03657295899998303
+        },
+        "dev12": {
+          "nrmse": 0.9189086022608349,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0029413110000007237
+        },
+        "cold": {
+          "nrmse": 0.9189086022608349,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010637529999826256
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 385,
+        "geometry": {
+          "nrmse": 0.8335653601267213,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0027465539999980138
+        },
+        "dev12": {
+          "nrmse": 0.8335653601267213,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.002458505999982208
+        },
+        "trees": {
+          "nrmse": 0.8067143391394541,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.035845330000000786
+        },
+        "cold": {
+          "nrmse": 0.8335653601267213,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0015576649999786696
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      -0.012768483941212423
+    ],
+    "evidence": -0.006384241970606211,
+    "prep_seconds": 0.015265163999998776,
+    "audit_seconds": 0.0040279689999920265,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.6808819976313873,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02474546999999916
+        },
+        "cold": {
+          "nrmse": 0.6594418226349187,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.000962113000014142
+        },
+        "dev12": {
+          "nrmse": 0.6860851832797609,
+          "route": "contracted",
+          "weight": 0.8171059038506711,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0013530709999827195
+        },
+        "geometry": {
+          "nrmse": 0.6851800191062766,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.00186259500000574
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "trees": {
+          "nrmse": 0.6582504563266913,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02841662200000883
+        },
+        "cold": {
+          "nrmse": 0.6084998471719141,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011236629999871184
+        },
+        "dev12": {
+          "nrmse": 0.6054690325809787,
+          "route": "contracted",
+          "weight": 0.9131239529888899,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.001371599999998807
+        },
+        "geometry": {
+          "nrmse": 0.6039091127802307,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019355229999860057
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.654465884790754,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017200240000079248
+        },
+        "trees": {
+          "nrmse": 0.643621937179828,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03165830699998651
+        },
+        "dev12": {
+          "nrmse": 0.654465884790754,
+          "route": "contracted",
+          "weight": 0.7447515816864965,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0022484870000027968
+        },
+        "cold": {
+          "nrmse": 0.685147083011123,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.001095461000005571
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.8020483569105314,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02706208800000809
+        },
+        "dev12": {
+          "nrmse": 0.6726575080659933,
+          "route": "contracted",
+          "weight": 0.541312526080875,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0016576730000110729
+        },
+        "geometry": {
+          "nrmse": 0.6726575080659933,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019627329999991616
+        },
+        "cold": {
+          "nrmse": 0.8655473579816557,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009589690000098017
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "cold": {
+          "nrmse": 0.6573869822023508,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0015074000000083743
+        },
+        "geometry": {
+          "nrmse": 0.6109007619355736,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0027200339999922107
+        },
+        "dev12": {
+          "nrmse": 0.5978944910888487,
+          "route": "contracted",
+          "weight": 0.5888021736252251,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0022506100000043716
+        },
+        "trees": {
+          "nrmse": 0.7086608341637826,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02710228600000164
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.6039753624452829,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017834679999850778
+        },
+        "cold": {
+          "nrmse": 0.6196903399684831,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0008525610000162942
+        },
+        "dev12": {
+          "nrmse": 0.6039753624452829,
+          "route": "contracted",
+          "weight": 0.6198430006617928,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0019025649999946381
+        },
+        "trees": {
+          "nrmse": 0.6283731882362574,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027064340999999104
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.013353386000005685,
+    "audit_seconds": 0.003929483000007394,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "geometry": {
+          "nrmse": 0.733251559538515,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002024434999981395
+        },
+        "cold": {
+          "nrmse": 0.7668106204595567,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011148789999992914
+        },
+        "trees": {
+          "nrmse": 0.7992199431918142,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02456301000000849
+        },
+        "dev12": {
+          "nrmse": 0.7553941149905066,
+          "route": "contracted",
+          "weight": 0.6212516989311954,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0013046199999848795
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.6612517258648872,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019401000000129898
+        },
+        "dev12": {
+          "nrmse": 0.6612517258648872,
+          "route": "contracted",
+          "weight": 0.4820652871392453,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0012862229999939245
+        },
+        "trees": {
+          "nrmse": 0.7434741274875171,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025470944000005602
+        },
+        "cold": {
+          "nrmse": 0.6776826663635965,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011781930000154262
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "dev12": {
+          "nrmse": 0.5619316618466657,
+          "route": "contracted",
+          "weight": 0.668420575634919,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0015456670000162376
+        },
+        "geometry": {
+          "nrmse": 0.561342255276643,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018363869999973303
+        },
+        "trees": {
+          "nrmse": 0.6360415059010096,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02961986099998626
+        },
+        "cold": {
+          "nrmse": 0.5581814087679071,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0013295069999799125
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "cold": {
+          "nrmse": 0.7518187246544104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001988291000003528
+        },
+        "trees": {
+          "nrmse": 0.7680655518421269,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027457451999993054
+        },
+        "geometry": {
+          "nrmse": 0.6725258385516225,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002434270999998489
+        },
+        "dev12": {
+          "nrmse": 0.6702339186197694,
+          "route": "contracted",
+          "weight": 0.3768361400167132,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.001400982000006934
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.6301192721622355,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025847839999926236
+        },
+        "cold": {
+          "nrmse": 0.576172894761774,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0008920100000011644
+        },
+        "trees": {
+          "nrmse": 0.5916171377195868,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030074724000002107
+        },
+        "dev12": {
+          "nrmse": 0.6321926988413965,
+          "route": "contracted",
+          "weight": 0.9565608230887426,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0016756089999887536
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "trees": {
+          "nrmse": 0.5556632679671699,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031385179000011476
+        },
+        "dev12": {
+          "nrmse": 0.6041138808835147,
+          "route": "contracted",
+          "weight": 0.76159679851415,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0015434529999822644
+        },
+        "geometry": {
+          "nrmse": 0.6039036954490264,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002110421999987011
+        },
+        "cold": {
+          "nrmse": 0.5364915908596505,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009204419999946367
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.014140660999999,
+    "audit_seconds": 0.004927100000003293,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.6808819976313873,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030734150000000682
+        },
+        "cold": {
+          "nrmse": 0.6594418226349187,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013722099999995407
+        },
+        "dev12": {
+          "nrmse": 0.6466152174118399,
+          "route": "contracted",
+          "weight": 0.11806035330369859,
+          "config": [
+            10.0,
+            10.0
+          ],
+          "seconds": 0.0018847179999852415
+        },
+        "geometry": {
+          "nrmse": 0.6494136445778352,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002211162000008926
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "trees": {
+          "nrmse": 0.6582504563266913,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030466323000013062
+        },
+        "cold": {
+          "nrmse": 0.6084998471719141,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011328159999948184
+        },
+        "dev12": {
+          "nrmse": 0.6084998471719141,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0020145100000092953
+        },
+        "geometry": {
+          "nrmse": 0.6084998471719141,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018262010000000828
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.685147083011123,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0035666269999978795
+        },
+        "trees": {
+          "nrmse": 0.643621937179828,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030150795999986713
+        },
+        "dev12": {
+          "nrmse": 0.685147083011123,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.001347914000007222
+        },
+        "cold": {
+          "nrmse": 0.685147083011123,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009258099999840397
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.8020483569105314,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027495719000000918
+        },
+        "dev12": {
+          "nrmse": 0.7932408366935347,
+          "route": "contracted",
+          "weight": 0.16800872390369717,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.0017203350000158935
+        },
+        "geometry": {
+          "nrmse": 0.8212503288460117,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018192709999880208
+        },
+        "cold": {
+          "nrmse": 0.8655473579816557,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0007553169999994225
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "cold": {
+          "nrmse": 0.6573869822023508,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013080450000018118
+        },
+        "geometry": {
+          "nrmse": 0.6573869822023508,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018904369999859227
+        },
+        "dev12": {
+          "nrmse": 0.6573869822023508,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013263319999907708
+        },
+        "trees": {
+          "nrmse": 0.7086608341637826,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029181173000011995
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.6196903399684831,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021067870000024413
+        },
+        "cold": {
+          "nrmse": 0.6196903399684831,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011248140000077456
+        },
+        "dev12": {
+          "nrmse": 0.6196903399684831,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0017471250000085092
+        },
+        "trees": {
+          "nrmse": 0.6283731882362574,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029168653999988692
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.014561873999980435,
+    "audit_seconds": 0.005557001999989097,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "geometry": {
+          "nrmse": 0.7473339230420061,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0026778319999891664
+        },
+        "cold": {
+          "nrmse": 0.7668106204595567,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009619029999896611
+        },
+        "trees": {
+          "nrmse": 0.7992199431918142,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026644629000003306
+        },
+        "dev12": {
+          "nrmse": 0.7415825976143988,
+          "route": "contracted",
+          "weight": 0.17232743400194592,
+          "config": [
+            10.0,
+            10.0
+          ],
+          "seconds": 0.001767424999997047
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.680923392014433,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002019308000001274
+        },
+        "dev12": {
+          "nrmse": 0.6815069293147393,
+          "route": "contracted",
+          "weight": 0.22579637978062508,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.001261166000006142
+        },
+        "trees": {
+          "nrmse": 0.7434741274875171,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02748778699998411
+        },
+        "cold": {
+          "nrmse": 0.6776826663635965,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011662450000073932
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "dev12": {
+          "nrmse": 0.578274909221382,
+          "route": "contracted",
+          "weight": 0.12877474301343603,
+          "config": [
+            10.0,
+            10.0
+          ],
+          "seconds": 0.0019939999999962765
+        },
+        "geometry": {
+          "nrmse": 0.5791407696804989,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0030683100000032937
+        },
+        "trees": {
+          "nrmse": 0.6360415059010096,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.037576683999986926
+        },
+        "cold": {
+          "nrmse": 0.5581814087679071,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.001265673000006018
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "cold": {
+          "nrmse": 0.7518187246544104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0014099659999828873
+        },
+        "trees": {
+          "nrmse": 0.7680655518421269,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028642566000002034
+        },
+        "geometry": {
+          "nrmse": 0.7518187246544104,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019001210000055835
+        },
+        "dev12": {
+          "nrmse": 0.7518187246544104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001732854000010775
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.569654203655904,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025016109999853597
+        },
+        "cold": {
+          "nrmse": 0.576172894761774,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.000987391000023763
+        },
+        "trees": {
+          "nrmse": 0.5916171377195868,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03179371800001718
+        },
+        "dev12": {
+          "nrmse": 0.5695593676878756,
+          "route": "contracted",
+          "weight": 0.2753120621302118,
+          "config": [
+            1.0,
+            10.0
+          ],
+          "seconds": 0.0018820640000001276
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "trees": {
+          "nrmse": 0.5556632679671699,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0318207680000171
+        },
+        "dev12": {
+          "nrmse": 0.5364915908596505,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0015835130000141362
+        },
+        "geometry": {
+          "nrmse": 0.5364915908596505,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002172615000006317
+        },
+        "cold": {
+          "nrmse": 0.5364915908596505,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0012281470000061745
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      -0.011424111302424548
+    ],
+    "evidence": -0.011424111302424548,
+    "prep_seconds": 0.01769539000000009,
+    "audit_seconds": 0.0023624149999932342,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "cold": {
+          "nrmse": 0.9442898366439424,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009030459999905815
+        },
+        "geometry": {
+          "nrmse": 0.9238682495806146,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0020738980000203355
+        },
+        "dev12": {
+          "nrmse": 0.9442898366439424,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0012900079999837999
+        },
+        "trees": {
+          "nrmse": 0.8568909506206395,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027049417999990055
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.8149574394925606,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0016035019999947053
+        },
+        "dev12": {
+          "nrmse": 0.8149574394925606,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0016287489999911031
+        },
+        "cold": {
+          "nrmse": 0.8149574394925606,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009111980000113817
+        },
+        "trees": {
+          "nrmse": 0.7899581040569937,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028129737000000432
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "geometry": {
+          "nrmse": 0.6767377275510043,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0030328670000017155
+        },
+        "trees": {
+          "nrmse": 0.694590640964359,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02827323899998646
+        },
+        "cold": {
+          "nrmse": 0.7049972745888311,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008415339999885418
+        },
+        "dev12": {
+          "nrmse": 0.674577994572945,
+          "route": "contracted",
+          "weight": 0.3230310429725354,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0014490640000133226
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "dev12": {
+          "nrmse": 1.1676345266974466,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013354759999799626
+        },
+        "geometry": {
+          "nrmse": 1.1464087756508445,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002090873000014426
+        },
+        "trees": {
+          "nrmse": 0.9988270499688826,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026035587999984955
+        },
+        "cold": {
+          "nrmse": 1.1676345266974466,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011587939999913033
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "trees": {
+          "nrmse": 0.8310196413390978,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027434507999998914
+        },
+        "dev12": {
+          "nrmse": 0.8172622785809933,
+          "route": "contracted",
+          "weight": 0.23199709478370958,
+          "config": [
+            0.1,
+            10.0
+          ],
+          "seconds": 0.002092276000013271
+        },
+        "geometry": {
+          "nrmse": 0.8161647659101956,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0026658639999936895
+        },
+        "cold": {
+          "nrmse": 0.8179651825485428,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010879699999861714
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "trees": {
+          "nrmse": 0.7769520278850242,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030291754999979048
+        },
+        "geometry": {
+          "nrmse": 0.761927120778497,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002725502999993523
+        },
+        "cold": {
+          "nrmse": 0.7674627385763495,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.00111850400000435
+        },
+        "dev12": {
+          "nrmse": 0.7617657571505445,
+          "route": "contracted",
+          "weight": 0.345060748870593,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0014233959999785384
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.012229603999998062,
+    "audit_seconds": 0.00429111899998702,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "trees": {
+          "nrmse": 0.8421114690054594,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028575986999982206
+        },
+        "dev12": {
+          "nrmse": 0.9121032551171981,
+          "route": "contracted",
+          "weight": 0.16218389323626148,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0021835400000043137
+        },
+        "geometry": {
+          "nrmse": 0.9452523262274893,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002657462000001942
+        },
+        "cold": {
+          "nrmse": 0.9960823050510682,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011787030000220966
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.7413353882366138,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0023345339999991666
+        },
+        "trees": {
+          "nrmse": 0.7854521444730372,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.024854340000018738
+        },
+        "dev12": {
+          "nrmse": 0.74183923960563,
+          "route": "contracted",
+          "weight": 0.3901108045959783,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0017755469999940487
+        },
+        "cold": {
+          "nrmse": 0.7483649441898389,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008548940000139282
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "cold": {
+          "nrmse": 0.7870383437534058,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012046720000000732
+        },
+        "dev12": {
+          "nrmse": 0.7654805166300901,
+          "route": "contracted",
+          "weight": 0.3626335901716127,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0016021509999859518
+        },
+        "geometry": {
+          "nrmse": 0.7654805166300901,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001928413000001683
+        },
+        "trees": {
+          "nrmse": 0.7674400368790736,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02788151899997615
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 94,
+        "dev12": {
+          "nrmse": 0.8577768235531269,
+          "route": "contracted",
+          "weight": 0.6866371782523161,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0012598229999980504
+        },
+        "trees": {
+          "nrmse": 0.7645299128174452,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.024221374999996215
+        },
+        "cold": {
+          "nrmse": 0.7521837918901142,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009852279999904567
+        },
+        "geometry": {
+          "nrmse": 0.8577768235531269,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001697180999997272
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 78,
+        "cold": {
+          "nrmse": 0.8314662253784886,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0008665219999954843
+        },
+        "trees": {
+          "nrmse": 0.7872625914886695,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02479749700000866
+        },
+        "geometry": {
+          "nrmse": 0.885506802181636,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018436269999995147
+        },
+        "dev12": {
+          "nrmse": 0.885506802181636,
+          "route": "contracted",
+          "weight": 0.6515850724562758,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.00170774700001175
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 46,
+        "cold": {
+          "nrmse": 0.8135883609846292,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.000879571000012902
+        },
+        "dev12": {
+          "nrmse": 0.8272378827925608,
+          "route": "contracted",
+          "weight": 0.4202926046450847,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0014662090000001626
+        },
+        "trees": {
+          "nrmse": 0.7582492491690637,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02827936799999975
+        },
+        "geometry": {
+          "nrmse": 0.8269802434679324,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002136981000006699
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 0,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.012990948999998864,
+    "audit_seconds": 2.5129999983164453e-06,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 220,
+        "cold": {
+          "nrmse": 1.0385527114407962,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008212150000019847
+        },
+        "trees": {
+          "nrmse": 1.0182673655593288,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026794160999997985
+        },
+        "dev12": {
+          "nrmse": 1.0385527114407962,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010354830000096626
+        },
+        "geometry": {
+          "nrmse": 1.0385527114407962,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0008119610000107969
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 204,
+        "trees": {
+          "nrmse": 0.9496029729098815,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02885303699997621
+        },
+        "geometry": {
+          "nrmse": 1.0370372227792568,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0011850129999970704
+        },
+        "dev12": {
+          "nrmse": 1.0370372227792568,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008672330000081274
+        },
+        "cold": {
+          "nrmse": 1.0370372227792568,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008990800000105992
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 172,
+        "cold": {
+          "nrmse": 0.8714119476486318,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009438769999974284
+        },
+        "dev12": {
+          "nrmse": 0.8714119476486318,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012769490000152928
+        },
+        "trees": {
+          "nrmse": 0.8438755356102317,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029335476999989396
+        },
+        "geometry": {
+          "nrmse": 0.8714119476486318,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0011558390000061536
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 220,
+        "trees": {
+          "nrmse": 0.9147766386695437,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02562023100000488
+        },
+        "cold": {
+          "nrmse": 0.9728123245225268,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0007936439999980394
+        },
+        "dev12": {
+          "nrmse": 0.9728123245225268,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0009481129999926452
+        },
+        "geometry": {
+          "nrmse": 0.9728123245225268,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001132985999987568
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 204,
+        "cold": {
+          "nrmse": 0.8589430114089736,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0007859129999872039
+        },
+        "geometry": {
+          "nrmse": 0.8589430114089736,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0009415330000024369
+        },
+        "trees": {
+          "nrmse": 0.9122809633485158,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026384820999993508
+        },
+        "dev12": {
+          "nrmse": 0.8589430114089736,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010929459999999835
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 172,
+        "trees": {
+          "nrmse": 0.7453040224386803,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030235567999994828
+        },
+        "cold": {
+          "nrmse": 0.7391535141229009,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0008235580000075515
+        },
+        "dev12": {
+          "nrmse": 0.7391535141229009,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011263260000191622
+        },
+        "geometry": {
+          "nrmse": 0.7391535141229009,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0010708940000085931
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 0,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.009002046999995628,
+    "audit_seconds": 2.023000007511655e-06,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 220,
+        "cold": {
+          "nrmse": 0.8306918868228165,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009900439999910304
+        },
+        "dev12": {
+          "nrmse": 0.8306918868228165,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008374189999926784
+        },
+        "trees": {
+          "nrmse": 0.7675223285963989,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026515654999997196
+        },
+        "geometry": {
+          "nrmse": 0.8306918868228165,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0009273019999795906
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 204,
+        "geometry": {
+          "nrmse": 0.8023158464667488,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001213595999985273
+        },
+        "dev12": {
+          "nrmse": 0.8023158464667488,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0007996129999980894
+        },
+        "trees": {
+          "nrmse": 0.7745331407384537,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02599164000000087
+        },
+        "cold": {
+          "nrmse": 0.8023158464667488,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.00099861800001122
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 172,
+        "trees": {
+          "nrmse": 0.7916969552822514,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027484318999995594
+        },
+        "cold": {
+          "nrmse": 0.8422026383830823,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0012197039999932713
+        },
+        "geometry": {
+          "nrmse": 0.8422026383830823,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0009770959999855222
+        },
+        "dev12": {
+          "nrmse": 0.8422026383830823,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0009572359999765467
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 220,
+        "cold": {
+          "nrmse": 0.8221893956587372,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001333471999998892
+        },
+        "geometry": {
+          "nrmse": 0.8221893956587372,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0008438179999927797
+        },
+        "trees": {
+          "nrmse": 0.8045389621849723,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026491558999993003
+        },
+        "dev12": {
+          "nrmse": 0.8221893956587372,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0011071779999838327
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 204,
+        "geometry": {
+          "nrmse": 0.8120756218368919,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0009495639999954619
+        },
+        "trees": {
+          "nrmse": 0.8988595672228159,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02691729899999018
+        },
+        "cold": {
+          "nrmse": 0.8120756218368919,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009368460000018786
+        },
+        "dev12": {
+          "nrmse": 0.8120756218368919,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0007843900000068516
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 172,
+        "cold": {
+          "nrmse": 0.7894027174766629,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0008723699999961809
+        },
+        "geometry": {
+          "nrmse": 0.7894027174766629,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0008456710000075418
+        },
+        "dev12": {
+          "nrmse": 0.7894027174766629,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.000980160000011665
+        },
+        "trees": {
+          "nrmse": 0.8601706756323825,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031017233999989458
+        }
+      }
+    ]
+  },
+  {
+    "name": "engel",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      -0.5,
+      0.4794824260675424
+    ],
+    "evidence": -0.010258786966228811,
+    "prep_seconds": 0.0031380019999858177,
+    "audit_seconds": 0.006151349999981903,
+    "rows": [
+      {
+        "name": "engel",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 43,
+        "dev12": {
+          "nrmse": 0.42961364127830864,
+          "route": "contracted",
+          "weight": 0.8825812176449908,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0011976409999761017
+        },
+        "geometry": {
+          "nrmse": 0.43490471120931784,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002480910000002723
+        },
+        "trees": {
+          "nrmse": 0.8723033293005035,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028101200999998355
+        },
+        "cold": {
+          "nrmse": 0.3822208099177244,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010305750000156877
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 27,
+        "geometry": {
+          "nrmse": 0.4579462364254185,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001463635000021668
+        },
+        "trees": {
+          "nrmse": 0.6874899030514481,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03189457199999879
+        },
+        "cold": {
+          "nrmse": 0.4246099466541074,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0012183120000202052
+        },
+        "dev12": {
+          "nrmse": 0.4579462364254185,
+          "route": "contracted",
+          "weight": 0.5912339100619604,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0011360210000077586
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 42,
+        "geometry": {
+          "nrmse": 0.5751220049197104,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001521730999996862
+        },
+        "dev12": {
+          "nrmse": 0.5751220049197104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0012258630000019366
+        },
+        "trees": {
+          "nrmse": 0.7628728770822434,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029157212999990634
+        },
+        "cold": {
+          "nrmse": 0.5751220049197104,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0011847330000023248
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 26,
+        "cold": {
+          "nrmse": 0.5986826523285772,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007746349999990798
+        },
+        "dev12": {
+          "nrmse": 0.5986826523285772,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0010945289999995111
+        },
+        "trees": {
+          "nrmse": 0.6362849114408413,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027316490000004023
+        },
+        "geometry": {
+          "nrmse": 0.5986826523285772,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019812610000258246
+        }
+      }
+    ]
+  },
+  {
+    "name": "engel",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.0050028599999905055,
+    "audit_seconds": 0.005738229000002093,
+    "rows": [
+      {
+        "name": "engel",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 43,
+        "cold": {
+          "nrmse": 0.37366307880341254,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.001029823999999735
+        },
+        "geometry": {
+          "nrmse": 0.3643043667426336,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021483579999994618
+        },
+        "trees": {
+          "nrmse": 0.8551877967187824,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02755779700001426
+        },
+        "dev12": {
+          "nrmse": 0.3730195530001854,
+          "route": "contracted",
+          "weight": 0.11684762791177994,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0015840439999976752
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 27,
+        "trees": {
+          "nrmse": 0.729316477903448,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026994563999977572
+        },
+        "geometry": {
+          "nrmse": 0.3872147261591288,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018413539999926343
+        },
+        "dev12": {
+          "nrmse": 0.3872147261591288,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0014180179999812026
+        },
+        "cold": {
+          "nrmse": 0.3872147261591288,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007192540000175995
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 42,
+        "dev12": {
+          "nrmse": 0.5008076985722273,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0013950240000042413
+        },
+        "cold": {
+          "nrmse": 0.5008076985722273,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0008496170000000802
+        },
+        "trees": {
+          "nrmse": 0.7918175238160451,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02447464600001581
+        },
+        "geometry": {
+          "nrmse": 0.5008076985722273,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002515580999983058
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 26,
+        "trees": {
+          "nrmse": 0.8234948314979696,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02533155399999032
+        },
+        "dev12": {
+          "nrmse": 0.6088386942253049,
+          "route": "contracted",
+          "weight": 0.2551752314044128,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.002146845999988045
+        },
+        "geometry": {
+          "nrmse": 0.6383496759752331,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0023721489999957157
+        },
+        "cold": {
+          "nrmse": 0.7077632648788047,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0007525139999984276
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_diagnosis",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.015445569000007708,
+    "audit_seconds": 0.004617580000001453,
+    "rows": [
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.5225690703472048,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.024034575000001723
+        },
+        "cold": {
+          "nrmse": 0.6966145899043034,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0012424779999946622
+        },
+        "dev12": {
+          "nrmse": 0.7163918399273027,
+          "route": "contracted",
+          "weight": 0.32220599983025183,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.0014657389999968018
+        },
+        "geometry": {
+          "nrmse": 0.7094621527457031,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021602360000088083
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "trees": {
+          "nrmse": 0.5166722206690127,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.06518661300000872
+        },
+        "cold": {
+          "nrmse": 0.6822736552329026,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.001160596999994823
+        },
+        "dev12": {
+          "nrmse": 0.6822736552329026,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0012932530000000497
+        },
+        "geometry": {
+          "nrmse": 0.6822736552329026,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025836320000109936
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.6106150900634695,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0030713840000089476
+        },
+        "trees": {
+          "nrmse": 0.5179675981329341,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.037534254999997074
+        },
+        "dev12": {
+          "nrmse": 0.6098598253926023,
+          "route": "contracted",
+          "weight": 0.45044534148810267,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0018493559999797071
+        },
+        "cold": {
+          "nrmse": 0.6496502916752227,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0015996959999995397
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "trees": {
+          "nrmse": 0.6087814719784453,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03159504900000343
+        },
+        "dev12": {
+          "nrmse": 0.6414163596665163,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001625002999986691
+        },
+        "geometry": {
+          "nrmse": 0.6414163596665163,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025848939999946197
+        },
+        "cold": {
+          "nrmse": 0.6414163596665163,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001004015000006575
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "cold": {
+          "nrmse": 0.6689333552866962,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010828320000086933
+        },
+        "geometry": {
+          "nrmse": 0.6652024640415077,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0024450370000010935
+        },
+        "dev12": {
+          "nrmse": 0.6689333552866962,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0016685580000057598
+        },
+        "trees": {
+          "nrmse": 0.6846535304233193,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.032773572999985845
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "geometry": {
+          "nrmse": 0.6188063240232178,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002504493999992974
+        },
+        "cold": {
+          "nrmse": 0.6451484976047206,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0011168420000160495
+        },
+        "dev12": {
+          "nrmse": 0.6197329966862849,
+          "route": "contracted",
+          "weight": 0.3438213364264741,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0016021499999965272
+        },
+        "trees": {
+          "nrmse": 0.554347322120396,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029070624000013368
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_diagnosis",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.014132897999985516,
+    "audit_seconds": 0.0045667859999980465,
+    "rows": [
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "geometry": {
+          "nrmse": 0.6326159106468783,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021543469999869558
+        },
+        "cold": {
+          "nrmse": 0.6073205671318298,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0014971749999972417
+        },
+        "trees": {
+          "nrmse": 0.5364402997748708,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03369984400001158
+        },
+        "dev12": {
+          "nrmse": 0.6361733660731872,
+          "route": "contracted",
+          "weight": 0.4149504545016196,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0016791740000030586
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.6347835255722764,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0022319720000041343
+        },
+        "dev12": {
+          "nrmse": 0.6320715614690903,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011744370000030813
+        },
+        "trees": {
+          "nrmse": 0.5346888535054416,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027985318999981246
+        },
+        "cold": {
+          "nrmse": 0.6320715614690903,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011710219999940819
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "dev12": {
+          "nrmse": 0.583553099509298,
+          "route": "contracted",
+          "weight": 0.21247650932400564,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.0016844609999964177
+        },
+        "geometry": {
+          "nrmse": 0.5843920275543231,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021975720000000365
+        },
+        "trees": {
+          "nrmse": 0.44176058469603274,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.059460290999993504
+        },
+        "cold": {
+          "nrmse": 0.5917183111966999,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001196389999989833
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 126,
+        "cold": {
+          "nrmse": 0.8589528129859135,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0023643879999895034
+        },
+        "trees": {
+          "nrmse": 0.6710425844497333,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031197781999992458
+        },
+        "geometry": {
+          "nrmse": 0.8364781442629796,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0022655809999889698
+        },
+        "dev12": {
+          "nrmse": 0.8364781442629796,
+          "route": "contracted",
+          "weight": 0.2570577740525229,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0013929309999980433
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 110,
+        "geometry": {
+          "nrmse": 0.6586698446267264,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018121509999957652
+        },
+        "cold": {
+          "nrmse": 0.6586698446267264,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008115809999935664
+        },
+        "trees": {
+          "nrmse": 0.6136437110936028,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.023881287999984124
+        },
+        "dev12": {
+          "nrmse": 0.6586698446267264,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0017295690000196373
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 78,
+        "trees": {
+          "nrmse": 0.6189319230280146,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.036613383000002386
+        },
+        "dev12": {
+          "nrmse": 0.657990475375837,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0016095610000093075
+        },
+        "geometry": {
+          "nrmse": 0.657990475375837,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0016597659999888492
+        },
+        "cold": {
+          "nrmse": 0.657990475375837,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008618749999982356
+        }
+      }
+    ]
+  },
+  {
+    "name": "star98_math",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      -0.016026002708078066,
+      0.28673615096740374
+    ],
+    "evidence": 0.13535507412966283,
+    "prep_seconds": 0.012743642000003774,
+    "audit_seconds": 0.0066090569999914806,
+    "rows": [
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 60,
+        "trees": {
+          "nrmse": 0.7398826245810469,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02711821599999098
+        },
+        "cold": {
+          "nrmse": 0.915605405169367,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010315760000025875
+        },
+        "geometry": {
+          "nrmse": 0.5993483142506972,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025733370000011746
+        },
+        "dev12": {
+          "nrmse": 0.5902914059361738,
+          "route": "contracted",
+          "weight": 0.4539319934481396,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.001836126000000604
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 44,
+        "trees": {
+          "nrmse": 0.637750855502525,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.024911561999999776
+        },
+        "cold": {
+          "nrmse": 0.6376953138446619,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010658859999921333
+        },
+        "geometry": {
+          "nrmse": 0.5816373005339959,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003005646999980627
+        },
+        "dev12": {
+          "nrmse": 0.5930501834011681,
+          "route": "contracted",
+          "weight": 0.5166552820951581,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0014680410000096344
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 12,
+        "trees": {
+          "nrmse": 0.5406514752413497,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02771833500000298
+        },
+        "cold": {
+          "nrmse": 0.442952114645018,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0009490440000092804
+        },
+        "dev12": {
+          "nrmse": 0.41995909844481083,
+          "route": "contracted",
+          "weight": 0.1999582356641187,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0020742380000058347
+        },
+        "geometry": {
+          "nrmse": 0.42328190369864954,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.00251734400001169
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "cold": {
+          "nrmse": 0.7258168066609331,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.000958547999999837
+        },
+        "geometry": {
+          "nrmse": 0.5679627885075433,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002261726000000408
+        },
+        "dev12": {
+          "nrmse": 0.5668634505235844,
+          "route": "contracted",
+          "weight": 0.6103087508529018,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0015870580000125756
+        },
+        "trees": {
+          "nrmse": 0.8188491687109184,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025012591999995948
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "trees": {
+          "nrmse": 0.6386915768349829,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027722992999997587
+        },
+        "dev12": {
+          "nrmse": 0.7528399588606817,
+          "route": "contracted",
+          "weight": 0.6273203402327938,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0017515110000090317
+        },
+        "cold": {
+          "nrmse": 1.125039088870621,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010666080000021338
+        },
+        "geometry": {
+          "nrmse": 0.7528399588606817,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002257720000017116
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "cold": {
+          "nrmse": 0.5732848400074945,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012235499999917465
+        },
+        "dev12": {
+          "nrmse": 0.5697856389509064,
+          "route": "contracted",
+          "weight": 0.5303195314596368,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0017281560000128593
+        },
+        "geometry": {
+          "nrmse": 0.5697856389509064,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002409213999982285
+        },
+        "trees": {
+          "nrmse": 0.553204486754102,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027057367999987036
+        }
+      }
+    ]
+  },
+  {
+    "name": "star98_math",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      0.3353520744853695
+    ],
+    "evidence": 0.3353520744853695,
+    "prep_seconds": 0.012261480000006486,
+    "audit_seconds": 0.003022441000013032,
+    "rows": [
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 60,
+        "cold": {
+          "nrmse": 1.3175461676023974,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010071000000095864
+        },
+        "dev12": {
+          "nrmse": 0.9741304950979288,
+          "route": "contracted",
+          "weight": 0.39850453281499537,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0018216750000021875
+        },
+        "trees": {
+          "nrmse": 0.6718309811222066,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.033308485999981485
+        },
+        "geometry": {
+          "nrmse": 1.0078544693436344,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003457966000013357
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 44,
+        "geometry": {
+          "nrmse": 0.5597191078319314,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0031782010000256378
+        },
+        "cold": {
+          "nrmse": 0.5689171652886278,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010581650000176523
+        },
+        "trees": {
+          "nrmse": 0.5931915853653036,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03783147699999745
+        },
+        "dev12": {
+          "nrmse": 0.5623997979268338,
+          "route": "contracted",
+          "weight": 0.16659958911772907,
+          "config": [
+            10.0,
+            10.0
+          ],
+          "seconds": 0.0023331820000009884
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 12,
+        "dev12": {
+          "nrmse": 0.44715911887232235,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0019367149999993671
+        },
+        "cold": {
+          "nrmse": 0.44715911887232235,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0010879790000046796
+        },
+        "geometry": {
+          "nrmse": 0.44715911887232235,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002410054999984368
+        },
+        "trees": {
+          "nrmse": 0.6010776689338002,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.033020710000016607
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "trees": {
+          "nrmse": 0.5944991671858655,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.031159165999980587
+        },
+        "cold": {
+          "nrmse": 0.5825844279831031,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001438988000018071
+        },
+        "geometry": {
+          "nrmse": 0.5681789333332103,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002571934999991754
+        },
+        "dev12": {
+          "nrmse": 0.5686207671540443,
+          "route": "contracted",
+          "weight": 0.6208334771458874,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.002183911000003036
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "trees": {
+          "nrmse": 0.5821035975411518,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0329398099999878
+        },
+        "geometry": {
+          "nrmse": 0.5697006010379495,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0024825030000101833
+        },
+        "cold": {
+          "nrmse": 0.5892681987644453,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0012182620000089628
+        },
+        "dev12": {
+          "nrmse": 0.5770952338663475,
+          "route": "contracted",
+          "weight": 0.6043739752414873,
+          "config": [
+            1.0,
+            0.01
+          ],
+          "seconds": 0.0021655740000028345
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "dev12": {
+          "nrmse": 0.44788002989594805,
+          "route": "contracted",
+          "weight": 0.31390502116385316,
+          "config": [
+            0.1,
+            0.001
+          ],
+          "seconds": 0.0020447450000062872
+        },
+        "geometry": {
+          "nrmse": 0.4474626527035499,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0035707919999765636
+        },
+        "cold": {
+          "nrmse": 0.45365807264123964,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.001763047999986611
+        },
+        "trees": {
+          "nrmse": 0.6621140284699141,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.032892390999990084
+        }
+      }
+    ]
+  },
+  {
+    "name": "modechoice_group",
+    "seed": 19321,
+    "grouped": true,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      0.22808748558812683
+    ],
+    "evidence": 0.22808748558812683,
+    "prep_seconds": 0.02396191899998712,
+    "audit_seconds": 0.00491511199999195,
+    "rows": [
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 192,
+        "geometry": {
+          "nrmse": 0.8632306132576251,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0036080769999955464
+        },
+        "trees": {
+          "nrmse": 0.9755375427575936,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03529621699999552
+        },
+        "dev12": {
+          "nrmse": 0.8612907166541867,
+          "route": "contracted",
+          "weight": 0.6256267475065108,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0024598090000154116
+        },
+        "cold": {
+          "nrmse": 0.9871740073928653,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0011417900000196823
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 176,
+        "trees": {
+          "nrmse": 1.0023218869154464,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.034384146999997256
+        },
+        "cold": {
+          "nrmse": 0.9855171219983064,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002827642999989166
+        },
+        "geometry": {
+          "nrmse": 0.858684270744413,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0028316990000121223
+        },
+        "dev12": {
+          "nrmse": 0.858684270744413,
+          "route": "contracted",
+          "weight": 0.7012694114139475,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0018873319999954674
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 144,
+        "dev12": {
+          "nrmse": 0.8489528653654874,
+          "route": "contracted",
+          "weight": 0.6969121589872912,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.001919169000018428
+        },
+        "trees": {
+          "nrmse": 0.9162366279886711,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03419305400001349
+        },
+        "cold": {
+          "nrmse": 0.8670598125261177,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.001411357999984375
+        },
+        "geometry": {
+          "nrmse": 0.8485082928548349,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002374322000008533
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 192,
+        "cold": {
+          "nrmse": 1.1246622648766773,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0013373589999901014
+        },
+        "geometry": {
+          "nrmse": 0.9274631143743767,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003307222999978876
+        },
+        "dev12": {
+          "nrmse": 0.8630032544760643,
+          "route": "contracted",
+          "weight": 0.7070945691592009,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002027249000008169
+        },
+        "trees": {
+          "nrmse": 0.952257097758711,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03790785000001051
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 176,
+        "dev12": {
+          "nrmse": 0.813864722950823,
+          "route": "contracted",
+          "weight": 0.7165793238466636,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.002593246000003546
+        },
+        "geometry": {
+          "nrmse": 0.8137280357484682,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003283086999999796
+        },
+        "cold": {
+          "nrmse": 1.127550312361719,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0011135170000216021
+        },
+        "trees": {
+          "nrmse": 0.8355949231375591,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.04418812100001901
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 144,
+        "dev12": {
+          "nrmse": 0.8495821412814533,
+          "route": "contracted",
+          "weight": 0.8136033285230271,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0016357199999958993
+        },
+        "geometry": {
+          "nrmse": 0.8495821412814533,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025500229999977364
+        },
+        "trees": {
+          "nrmse": 0.8956922935275006,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026861478000000716
+        },
+        "cold": {
+          "nrmse": 0.9438141842590464,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0013246190000018032
+        }
+      }
+    ]
+  },
+  {
+    "name": "modechoice_group",
+    "seed": 19322,
+    "grouped": true,
+    "chronological": false,
+    "source_laws": 1,
+    "source_audit": [
+      0.07104199955642965
+    ],
+    "evidence": 0.07104199955642965,
+    "prep_seconds": 0.01509748499998409,
+    "audit_seconds": 0.0037811539999950128,
+    "rows": [
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 192,
+        "trees": {
+          "nrmse": 0.9395909600654372,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029472792000007075
+        },
+        "dev12": {
+          "nrmse": 0.9291221468220956,
+          "route": "contracted",
+          "weight": 0.5847728467169387,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.001678392999991729
+        },
+        "cold": {
+          "nrmse": 0.9889123678398787,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0025187260000052447
+        },
+        "geometry": {
+          "nrmse": 0.9303653795812316,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018450799999811807
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 176,
+        "trees": {
+          "nrmse": 0.9215246174687086,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.023819357999997237
+        },
+        "cold": {
+          "nrmse": 0.9885288782055985,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0010837730000048396
+        },
+        "dev12": {
+          "nrmse": 0.9348738493552036,
+          "route": "contracted",
+          "weight": 0.7017025618970192,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0013350049999871771
+        },
+        "geometry": {
+          "nrmse": 0.9348738493552036,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017148470000165617
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 144,
+        "cold": {
+          "nrmse": 0.9416456216316627,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0012148370000204523
+        },
+        "trees": {
+          "nrmse": 0.9179935109129898,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02572909400001322
+        },
+        "geometry": {
+          "nrmse": 0.9421427976399875,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017538749999914671
+        },
+        "dev12": {
+          "nrmse": 0.9421427976399875,
+          "route": "contracted",
+          "weight": 0.7452438472084022,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0015327270000113913
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 192,
+        "cold": {
+          "nrmse": 1.0482966705416337,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008824650000178735
+        },
+        "dev12": {
+          "nrmse": 1.036461512061309,
+          "route": "contracted",
+          "weight": 0.24171280838579767,
+          "config": [
+            0.01,
+            10.0
+          ],
+          "seconds": 0.0017840000000148848
+        },
+        "geometry": {
+          "nrmse": 1.0113382311087804,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0023464809999893532
+        },
+        "trees": {
+          "nrmse": 1.1363933284215584,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.023381591000003255
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 176,
+        "cold": {
+          "nrmse": 0.9939374708891627,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008658309999987068
+        },
+        "geometry": {
+          "nrmse": 0.9521955492848025,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019620529999997416
+        },
+        "dev12": {
+          "nrmse": 0.9521955492848025,
+          "route": "contracted",
+          "weight": 0.6939752229709569,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0019088640000006762
+        },
+        "trees": {
+          "nrmse": 0.933380862153538,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02522542799999883
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 144,
+        "geometry": {
+          "nrmse": 0.9847281469654261,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0035405179999941083
+        },
+        "trees": {
+          "nrmse": 0.9147673956734514,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03202455699999973
+        },
+        "cold": {
+          "nrmse": 0.999465489425156,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0018631560000130776
+        },
+        "dev12": {
+          "nrmse": 0.997054407059005,
+          "route": "contracted",
+          "weight": 0.8126594598990876,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002001981000006481
+        }
+      }
+    ]
+  },
+  {
+    "name": "macro_forecast",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": true,
+    "source_laws": 1,
+    "source_audit": [],
+    "evidence": 0.0,
+    "prep_seconds": 0.012447234000006802,
+    "audit_seconds": 1.6729999856579525e-06,
+    "rows": [
+      {
+        "name": "macro_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 34,
+        "cold": {
+          "nrmse": 1.0800601228221052,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001087569000020494
+        },
+        "geometry": {
+          "nrmse": 1.0800601228221052,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002226013000012017
+        },
+        "trees": {
+          "nrmse": 1.1060299842276524,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03081433600002015
+        },
+        "dev12": {
+          "nrmse": 1.0800601228221052,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.002759993000012173
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 18,
+        "trees": {
+          "nrmse": 1.0591698206298683,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030269400999998197
+        },
+        "cold": {
+          "nrmse": 1.0242308448742177,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.001342757000003303
+        },
+        "geometry": {
+          "nrmse": 1.027228407850388,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025637229999802003
+        },
+        "dev12": {
+          "nrmse": 1.0385267949007309,
+          "route": "contracted",
+          "weight": 0.2571592871894362,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0019488530000160154
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 34,
+        "trees": {
+          "nrmse": 1.2050127171987266,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03968203499999845
+        },
+        "cold": {
+          "nrmse": 1.2810794643977825,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0012870840000118733
+        },
+        "geometry": {
+          "nrmse": 1.2810794643977825,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0025873570000101154
+        },
+        "dev12": {
+          "nrmse": 1.2810794643977825,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0024611009999944145
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 18,
+        "dev12": {
+          "nrmse": 1.195093433996554,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0018304580000005899
+        },
+        "cold": {
+          "nrmse": 1.195093433996554,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.000960090999996055
+        },
+        "trees": {
+          "nrmse": 1.0457622650712595,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030994993999996723
+        },
+        "geometry": {
+          "nrmse": 1.195093433996554,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002607337000000598
+        }
+      }
+    ]
+  },
+  {
+    "name": "co2_forecast",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": true,
+    "source_laws": 2,
+    "source_audit": [
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.022778869000006807,
+    "audit_seconds": 0.0032085269999981847,
+    "rows": [
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 488,
+        "cold": {
+          "nrmse": 0.4393409843111132,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008128720000115663
+        },
+        "geometry": {
+          "nrmse": 0.3236052362146103,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0033047290000070006
+        },
+        "trees": {
+          "nrmse": 1.3987267044650389,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030066909999987956
+        },
+        "dev12": {
+          "nrmse": 0.3163184030403019,
+          "route": "contracted",
+          "weight": 0.43235534531332614,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0021179430000017874
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 472,
+        "trees": {
+          "nrmse": 1.5220652456295911,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03066513499999246
+        },
+        "cold": {
+          "nrmse": 0.44438676144112604,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011029819999919255
+        },
+        "geometry": {
+          "nrmse": 0.2295798001507258,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0029586569999935364
+        },
+        "dev12": {
+          "nrmse": 0.21019254382743074,
+          "route": "contracted",
+          "weight": 0.7902559505140575,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0021742360000018834
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 440,
+        "trees": {
+          "nrmse": 1.7346453749287676,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.029346785999990743
+        },
+        "cold": {
+          "nrmse": 0.9328148267760701,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0008716789999994035
+        },
+        "geometry": {
+          "nrmse": 0.13302645362224633,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0024900340000044707
+        },
+        "dev12": {
+          "nrmse": 0.13302645362224633,
+          "route": "contracted",
+          "weight": 1.0,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.0022797329999946214
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 488,
+        "dev12": {
+          "nrmse": 1.2649523993245777,
+          "route": "contracted",
+          "weight": 0.2658206560339674,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.0019528189999959977
+        },
+        "cold": {
+          "nrmse": 1.6149467869208387,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0010142499999972188
+        },
+        "trees": {
+          "nrmse": 1.456762389062117,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030950727000004008
+        },
+        "geometry": {
+          "nrmse": 1.3309878849725565,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0028256900000087626
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 472,
+        "geometry": {
+          "nrmse": 1.412644429015878,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0030262379999896893
+        },
+        "dev12": {
+          "nrmse": 1.5130420670322389,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0015359619999912866
+        },
+        "trees": {
+          "nrmse": 1.5439000956315858,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0303619369999808
+        },
+        "cold": {
+          "nrmse": 1.5130420670322389,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0016704810000192083
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 440,
+        "dev12": {
+          "nrmse": 0.46252335700786645,
+          "route": "contracted",
+          "weight": 0.6691743019813111,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.002117051999988462
+        },
+        "cold": {
+          "nrmse": 1.0060620896018992,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001537594999973635
+        },
+        "geometry": {
+          "nrmse": 0.46252335700786645,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0022821759999942515
+        },
+        "trees": {
+          "nrmse": 1.4601011505662715,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03211619300000734
+        }
+      }
+    ]
+  },
+  {
+    "name": "sunspot_forecast",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": true,
+    "source_laws": 2,
+    "source_audit": [
+      0.01865729223931358
+    ],
+    "evidence": 0.01865729223931358,
+    "prep_seconds": 0.012942025999990392,
+    "audit_seconds": 0.006307219999996505,
+    "rows": [
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 58,
+        "cold": {
+          "nrmse": 0.9465759501485992,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0010754110000164019
+        },
+        "geometry": {
+          "nrmse": 0.6263139859568939,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.004472226999979512
+        },
+        "trees": {
+          "nrmse": 0.9673774838908258,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03896403199999554
+        },
+        "dev12": {
+          "nrmse": 0.6091830573568956,
+          "route": "contracted",
+          "weight": 0.5782781556894906,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.005340690999986464
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 42,
+        "trees": {
+          "nrmse": 0.46641718287715733,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03246413700000517
+        },
+        "cold": {
+          "nrmse": 0.5377666554189073,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0013438680000206205
+        },
+        "geometry": {
+          "nrmse": 0.4382142675496296,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0027939130000049772
+        },
+        "dev12": {
+          "nrmse": 0.4382142675496296,
+          "route": "contracted",
+          "weight": 0.9368712750299009,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0024055990000135807
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 10,
+        "trees": {
+          "nrmse": 0.48436096708137555,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.03268649599999662
+        },
+        "cold": {
+          "nrmse": 0.3880401460113663,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0010169349999955557
+        },
+        "geometry": {
+          "nrmse": 0.33159066808107124,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0031353389999821957
+        },
+        "dev12": {
+          "nrmse": 0.329235910059297,
+          "route": "contracted",
+          "weight": 0.9037348562978232,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0020124769999938508
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 58,
+        "dev12": {
+          "nrmse": 0.35136705713987876,
+          "route": "contracted",
+          "weight": 0.7334015270848819,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.002281695000021955
+        },
+        "cold": {
+          "nrmse": 0.7753702237310646,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            10.0,
+            null
+          ],
+          "seconds": 0.0008023370000103114
+        },
+        "trees": {
+          "nrmse": 0.5136063270721481,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025550989999999274
+        },
+        "geometry": {
+          "nrmse": 0.35136705713987876,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002545956999995269
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 42,
+        "geometry": {
+          "nrmse": 0.36669705001514563,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.003294993999986673
+        },
+        "dev12": {
+          "nrmse": 0.36260491816539886,
+          "route": "contracted",
+          "weight": 0.7615477576296928,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.002114368000007971
+        },
+        "trees": {
+          "nrmse": 0.38666884254897393,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026542046000002983
+        },
+        "cold": {
+          "nrmse": 0.46715573658609977,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011652329999947142
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 10,
+        "dev12": {
+          "nrmse": 0.3160118890299183,
+          "route": "contracted",
+          "weight": 0.7863712733419796,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.002668017000019063
+        },
+        "cold": {
+          "nrmse": 0.43663264999395446,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.1,
+            null
+          ],
+          "seconds": 0.0011590449999800967
+        },
+        "geometry": {
+          "nrmse": 0.329744134358976,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.00301634199999512
+        },
+        "trees": {
+          "nrmse": 0.40115958444466004,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0298510110000052
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine_cross_chemistry",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0018921139660130028
+    ],
+    "evidence": 0.0009460569830065014,
+    "prep_seconds": 0.00196397600001319,
+    "audit_seconds": 0.006896151999995936,
+    "rows": [
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 28,
+        "dev12": {
+          "nrmse": 1.0558668512616327,
+          "route": "contracted",
+          "weight": 0.4009633993350497,
+          "config": [
+            10.0,
+            0.001
+          ],
+          "seconds": 0.001669780000014498
+        },
+        "trees": {
+          "nrmse": 1.0630016122666692,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028513471999985995
+        },
+        "geometry": {
+          "nrmse": 1.0558668512616327,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002220103999974299
+        },
+        "cold": {
+          "nrmse": 1.1040017742281603,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001614247999981444
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 12,
+        "geometry": {
+          "nrmse": 0.8024221203898881,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001862665999993851
+        },
+        "trees": {
+          "nrmse": 0.8141649521725219,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.034639344999988
+        },
+        "cold": {
+          "nrmse": 0.8364473880311862,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001210690999982944
+        },
+        "dev12": {
+          "nrmse": 0.8024221203898881,
+          "route": "contracted",
+          "weight": 0.34641223891514344,
+          "config": [
+            10.0,
+            0.01
+          ],
+          "seconds": 0.0012857220000057623
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 28,
+        "dev12": {
+          "nrmse": 0.8693588353419056,
+          "route": "contracted",
+          "weight": 0.2347031705586082,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0021197060000019974
+        },
+        "cold": {
+          "nrmse": 0.9020136802176724,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012807039999813696
+        },
+        "trees": {
+          "nrmse": 0.8172760586720943,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.030558187000025328
+        },
+        "geometry": {
+          "nrmse": 0.8366439683987111,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002396274999995285
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 12,
+        "cold": {
+          "nrmse": 0.9434661399640396,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.001114188000002514
+        },
+        "dev12": {
+          "nrmse": 0.9221082301042737,
+          "route": "contracted",
+          "weight": 0.3126943843190766,
+          "config": [
+            10.0,
+            1.0
+          ],
+          "seconds": 0.0013473330000124406
+        },
+        "trees": {
+          "nrmse": 0.8240440872716044,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02861105699997779
+        },
+        "geometry": {
+          "nrmse": 0.917130550557826,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.00280176399999732
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine_cross_chemistry",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.001457565999999133,
+    "audit_seconds": 0.005483021999992843,
+    "rows": [
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 28,
+        "dev12": {
+          "nrmse": 0.8821868455144571,
+          "route": "contracted",
+          "weight": 0.18578927591306277,
+          "config": [
+            0.1,
+            10.0
+          ],
+          "seconds": 0.0015000390000068364
+        },
+        "geometry": {
+          "nrmse": 0.8834990711549119,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0020939679999969485
+        },
+        "trees": {
+          "nrmse": 0.8530253363445301,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02825140499999179
+        },
+        "cold": {
+          "nrmse": 0.8943143709451573,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0011244930000202658
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 12,
+        "trees": {
+          "nrmse": 0.8209300328503918,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.027568744999996397
+        },
+        "cold": {
+          "nrmse": 0.846748361800455,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0009527899999852707
+        },
+        "dev12": {
+          "nrmse": 0.8267458812947722,
+          "route": "contracted",
+          "weight": 0.1811109598773189,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0015274400000180322
+        },
+        "geometry": {
+          "nrmse": 0.8267458812947722,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002335434999992003
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 28,
+        "cold": {
+          "nrmse": 0.9064242047493795,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0012701990000039132
+        },
+        "trees": {
+          "nrmse": 0.7843048995690456,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025168043000007856
+        },
+        "dev12": {
+          "nrmse": 0.9084817592649153,
+          "route": "contracted",
+          "weight": 0.22949848148088334,
+          "config": [
+            1.0,
+            0.001
+          ],
+          "seconds": 0.0013044399999841971
+        },
+        "geometry": {
+          "nrmse": 0.9117401010677068,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0021507719999931396
+        }
+      },
+      {
+        "name": "wine_cross_chemistry",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 12,
+        "cold": {
+          "nrmse": 1.0379102114516452,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            1.0,
+            null
+          ],
+          "seconds": 0.0014846069999805422
+        },
+        "dev12": {
+          "nrmse": 1.0589752217400854,
+          "route": "contracted",
+          "weight": 0.26951837547135393,
+          "config": [
+            10.0,
+            0.1
+          ],
+          "seconds": 0.001314333999999917
+        },
+        "trees": {
+          "nrmse": 0.9022928575435264,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02908763199999953
+        },
+        "geometry": {
+          "nrmse": 1.0589752217400854,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0018217749999962507
+        }
+      }
+    ]
+  },
+  {
+    "name": "cancer_counts",
+    "seed": 19321,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      -0.2024893669116084,
+      0.0
+    ],
+    "evidence": -0.1012446834558042,
+    "prep_seconds": 0.0077354640000066865,
+    "audit_seconds": 0.0054156209999973726,
+    "rows": [
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "trees": {
+          "nrmse": 0.8731463500774768,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02510854499999482
+        },
+        "cold": {
+          "nrmse": 0.2171532543988898,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0006576119999976981
+        },
+        "geometry": {
+          "nrmse": 0.20577628837095072,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001812851000011051
+        },
+        "dev12": {
+          "nrmse": 0.20575966013390115,
+          "route": "contracted",
+          "weight": 0.4750531639521268,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0012606150000067373
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "trees": {
+          "nrmse": 0.793176961395405,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025595715999997992
+        },
+        "cold": {
+          "nrmse": 0.24882417299310533,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.000993719999996756
+        },
+        "geometry": {
+          "nrmse": 0.24882417299310533,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0019313569999894753
+        },
+        "dev12": {
+          "nrmse": 0.24882417299310533,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.001234567000011566
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "trees": {
+          "nrmse": 0.6906281615142261,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02405591799998774
+        },
+        "cold": {
+          "nrmse": 0.403445152493443,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0009637160000011136
+        },
+        "dev12": {
+          "nrmse": 0.403445152493443,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.00160405299999411
+        },
+        "geometry": {
+          "nrmse": 0.403445152493443,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.001513178999999809
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "cold": {
+          "nrmse": 0.5817702456425272,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007857420000050297
+        },
+        "geometry": {
+          "nrmse": 0.5817702456425272,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017228389999957017
+        },
+        "dev12": {
+          "nrmse": 0.5817702456425272,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0011121250000201144
+        },
+        "trees": {
+          "nrmse": 0.9224122260988302,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025365579999999
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "trees": {
+          "nrmse": 0.735379566806061,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.026243864999997868
+        },
+        "dev12": {
+          "nrmse": 0.49375447129272143,
+          "route": "contracted",
+          "weight": 0.5031278892461054,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0013054910000107611
+        },
+        "cold": {
+          "nrmse": 0.5196401369788538,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.000938177999984191
+        },
+        "geometry": {
+          "nrmse": 0.4952241177635126,
+          "route": "geometry",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002114038000001983
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19321,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "cold": {
+          "nrmse": 0.7614273466951491,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0009997790000113582
+        },
+        "dev12": {
+          "nrmse": 0.7126590502181059,
+          "route": "contracted",
+          "weight": 0.6013770771612319,
+          "config": [
+            0.01,
+            0.001
+          ],
+          "seconds": 0.0015345199999785564
+        },
+        "geometry": {
+          "nrmse": 0.7126590502181059,
+          "route": "contracted",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0020390370000029634
+        },
+        "trees": {
+          "nrmse": 0.5635276391359652,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025313848999985566
+        }
+      }
+    ]
+  },
+  {
+    "name": "cancer_counts",
+    "seed": 19322,
+    "grouped": false,
+    "chronological": false,
+    "source_laws": 2,
+    "source_audit": [
+      0.0,
+      0.0
+    ],
+    "evidence": 0.0,
+    "prep_seconds": 0.005249816000002738,
+    "audit_seconds": 0.004143970000001218,
+    "rows": [
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "cold": {
+          "nrmse": 0.2778462642355363,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007975499999872682
+        },
+        "dev12": {
+          "nrmse": 0.2778462642355363,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.00129760999999462
+        },
+        "trees": {
+          "nrmse": 0.8672699677440018,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025575325999994902
+        },
+        "geometry": {
+          "nrmse": 0.2778462642355363,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0024027949999947396
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "geometry": {
+          "nrmse": 0.32842711570876704,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.002085576000013134
+        },
+        "cold": {
+          "nrmse": 0.32842711570876704,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007934439999814913
+        },
+        "trees": {
+          "nrmse": 0.4618767537206913,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.028865633999998863
+        },
+        "dev12": {
+          "nrmse": 0.32842711570876704,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0019132700000170644
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "dev12": {
+          "nrmse": 0.29930427824851935,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0015487910000047123
+        },
+        "cold": {
+          "nrmse": 0.29930427824851935,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0007118430000048193
+        },
+        "geometry": {
+          "nrmse": 0.29930427824851935,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0016849430000149823
+        },
+        "trees": {
+          "nrmse": 0.37649464366105634,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02680790900001284
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 59,
+        "trees": {
+          "nrmse": 1.0266225112051528,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.024406176000013602
+        },
+        "cold": {
+          "nrmse": 0.2048771803923223,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0010332589999961783
+        },
+        "geometry": {
+          "nrmse": 0.2048771803923223,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0017137060000038673
+        },
+        "dev12": {
+          "nrmse": 0.2048771803923223,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0013500670000041737
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 43,
+        "trees": {
+          "nrmse": 0.5169911777299727,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.025612089999981436
+        },
+        "geometry": {
+          "nrmse": 0.2328528846766875,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0016962290000037683
+        },
+        "cold": {
+          "nrmse": 0.2328528846766875,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0008981089999906544
+        },
+        "dev12": {
+          "nrmse": 0.2328528846766875,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.01,
+            null
+          ],
+          "seconds": 0.0015561820000016269
+        }
+      },
+      {
+        "name": "cancer_counts",
+        "seed": 19322,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 11,
+        "dev12": {
+          "nrmse": 0.19290942840104217,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.0016128460000004452
+        },
+        "geometry": {
+          "nrmse": 0.19290942840104217,
+          "route": "raw",
+          "weight": null,
+          "config": [],
+          "seconds": 0.0016518030000156614
+        },
+        "cold": {
+          "nrmse": 0.19290942840104217,
+          "route": "raw",
+          "weight": 0.0,
+          "config": [
+            0.001,
+            null
+          ],
+          "seconds": 0.002164401000015914
+        },
+        "trees": {
+          "nrmse": 0.490661159074859,
+          "route": "tree",
+          "weight": null,
+          "config": [],
+          "seconds": 0.02514223500000412
+        }
+      }
+    ]
+  }
+]

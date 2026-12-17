@@ -16,6 +16,7 @@ def check_node(n, width, depth=0):
     if (
         isinstance(n, (list, tuple))
         and n
+        and isinstance(n[0], str)
         and n[0] in OPS
         and len(n) == (3 if n[0] in "+-*/^" else 2)
     ):

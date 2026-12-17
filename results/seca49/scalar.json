@@ -1,0 +1,338 @@
+[
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.8662103347764065,
+    "scalar": 0.8622851180888692
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.8710248855299393,
+    "scalar": 0.8553149482267703
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.720530906163891,
+    "scalar": 0.7201449132768436
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.7064878636039308,
+    "scalar": 0.7105228889035267
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.7086147182202533,
+    "scalar": 0.711763502916746
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.6633581590893027,
+    "scalar": 0.6716206961278293
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.6100016029327802,
+    "scalar": 0.6039042472805901
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.5738099861743023,
+    "scalar": 0.6079693110232751
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.6589412879367349,
+    "scalar": 0.6437154051008559
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.6181043882518295,
+    "scalar": 0.5983242412225761
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "seed": 4863,
+    "ridge": 0.7694013023272124,
+    "scalar": 0.7615928059552355
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "seed": 4863,
+    "ridge": 0.7839694431578887,
+    "scalar": 0.7813793093371952
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.9120299945131056,
+    "scalar": 0.8867135786227027
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.9111990428991394,
+    "scalar": 0.898339082453031
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.7136175742000039,
+    "scalar": 0.7140767851641395
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.7125608449531925,
+    "scalar": 0.7250309689251245
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.7301863992568219,
+    "scalar": 0.7313879103482827
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.7093896768064523,
+    "scalar": 0.7098686143416939
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.6361452996880088,
+    "scalar": 0.6265132031528172
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.5519185547017226,
+    "scalar": 0.5222666301215257
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.651911940617249,
+    "scalar": 0.6351561395538817
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.6900049140249563,
+    "scalar": 0.6723968429402927
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "seed": 4919,
+    "ridge": 0.8187979394567397,
+    "scalar": 0.8066279367110214
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "seed": 4919,
+    "ridge": 0.8076047287744819,
+    "scalar": 0.7901065483975519
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.8321951172132562,
+    "scalar": 0.8048824855920005
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.849573815077903,
+    "scalar": 0.8420302072077297
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.6359661100941926,
+    "scalar": 0.6426296111552837
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.6837043006001596,
+    "scalar": 0.7027949020401905
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.6691752417250404,
+    "scalar": 0.6725494619687831
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.7086131313278092,
+    "scalar": 0.7084869019926873
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.6447655561693539,
+    "scalar": 0.6214820960625653
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.5801873090244506,
+    "scalar": 0.578486226160281
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.6484492416527287,
+    "scalar": 0.6640841156323458
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.7419786227796002,
+    "scalar": 0.7413837880783197
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "seed": 4951,
+    "ridge": 0.7813482354548204,
+    "scalar": 0.7718626997460878
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "seed": 4951,
+    "ridge": 0.7365642329301859,
+    "scalar": 0.7271831075827605
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.8586490555042273,
+    "scalar": 0.8364060840265982
+  },
+  {
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.7873753880681634,
+    "scalar": 0.7691845905031168
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.6616258757885821,
+    "scalar": 0.6616730454556605
+  },
+  {
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.7869929761437187,
+    "scalar": 0.7831691723045396
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.7170780830498575,
+    "scalar": 0.7217862205530486
+  },
+  {
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.673539872992197,
+    "scalar": 0.6823932849832155
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.6482155181747359,
+    "scalar": 0.6400338925260289
+  },
+  {
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.6527616278420328,
+    "scalar": 0.6414392446187799
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.661848481167169,
+    "scalar": 0.6512475462072231
+  },
+  {
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.7130504728778232,
+    "scalar": 0.7031094291718004
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "seed": 4981,
+    "ridge": 0.766860599365027,
+    "scalar": 0.7535240353414764
+  },
+  {
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "seed": 4981,
+    "ridge": 0.8048611714078546,
+    "scalar": 0.8140938225985458
+  }
+]

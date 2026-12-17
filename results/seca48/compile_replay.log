@@ -1,0 +1,10 @@
+{'name': 0, 'mode': 'meta', 'test': 130, 'max_abs': 1.3322676295501878e-15, 'seconds': [0.0030098590000307013, 0.000553945999968164], 'quad_tensor': True, 'radial': False}
+{'name': 0, 'mode': 'directional', 'test': 130, 'max_abs': 2.55351295663786e-15, 'seconds': [0.002786342000035802, 0.0014388600000074803], 'quad_tensor': True, 'radial': True}
+{'name': 1, 'mode': 'meta', 'test': 134, 'max_abs': 2.4980018054066022e-15, 'seconds': [0.0029967890000079933, 0.001401493000003029], 'quad_tensor': True, 'radial': True}
+{'name': 1, 'mode': 'directional', 'test': 134, 'max_abs': 7.733397255904606e-15, 'seconds': [0.002959973000088212, 0.0013353240000242295], 'quad_tensor': True, 'radial': True}
+{'name': 3, 'mode': 'meta', 'test': 135, 'max_abs': 9.547918011776346e-15, 'seconds': [0.00289096000005884, 0.0013228550000121686], 'quad_tensor': True, 'radial': True}
+{'name': 3, 'mode': 'directional', 'test': 135, 'max_abs': 1.3933298959045715e-14, 'seconds': [0.0029898080000521077, 0.0014186890000473795], 'quad_tensor': True, 'radial': True}
+{'name': 5, 'mode': 'meta', 'test': 134, 'max_abs': 2.886579864025407e-15, 'seconds': [0.002988986999980625, 0.0005567399999790723], 'quad_tensor': True, 'radial': False}
+{'name': 5, 'mode': 'directional', 'test': 134, 'max_abs': 5.218048215738236e-15, 'seconds': [0.0028503390000196305, 0.0012645470000052228], 'quad_tensor': True, 'radial': True}
+{'name': 9, 'mode': 'meta', 'test': 132, 'max_abs': 1.3683498778505054e-14, 'seconds': [0.0028312700000014956, 0.001328143000023374], 'quad_tensor': True, 'radial': True}
+{'name': 9, 'mode': 'directional', 'test': 132, 'max_abs': 1.2212453270876722e-14, 'seconds': [0.0027151849999427213, 0.0012587679999569445], 'quad_tensor': True, 'radial': True}

@@ -1,0 +1,110 @@
+[
+  {
+    "p": 32,
+    "n": 32,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.001137213999982123,
+    "shared_seconds": 0.0009134110000559303,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 32,
+    "n": 32,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.0012680300000056377,
+    "shared_seconds": 0.0008714299999610375,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 32,
+    "n": 64,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.002181094999968991,
+    "shared_seconds": 0.001612212999930307,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 32,
+    "n": 64,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.0019609020000643795,
+    "shared_seconds": 0.0014793860000281711,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 240,
+    "n": 32,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.002465873999994983,
+    "shared_seconds": 0.0015662179999935688,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 240,
+    "n": 32,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.0025038820000418127,
+    "shared_seconds": 0.0014654459999974279,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 240,
+    "n": 64,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.0030180599999312108,
+    "shared_seconds": 0.002221339000016087,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 240,
+    "n": 64,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.0035411640000120315,
+    "shared_seconds": 0.0025714989999414684,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 560,
+    "n": 32,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.006732704000000922,
+    "shared_seconds": 0.003982983000014428,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 560,
+    "n": 32,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.006769149999968249,
+    "shared_seconds": 0.0043435509999198985,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 560,
+    "n": 64,
+    "seed": 113,
+    "queries": 512,
+    "reference_seconds": 0.008504205999997794,
+    "shared_seconds": 0.004886501999976645,
+    "maxdiff": 0.0
+  },
+  {
+    "p": 560,
+    "n": 64,
+    "seed": 114,
+    "queries": 512,
+    "reference_seconds": 0.005529806000026838,
+    "shared_seconds": 0.003617252000026383,
+    "maxdiff": 0.0
+  }
+]

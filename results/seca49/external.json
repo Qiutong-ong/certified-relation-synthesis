@@ -1,0 +1,418 @@
+[
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_0",
+    "n": 24,
+    "trees": 0.9888653991701857,
+    "ridge": 1.2665508163437442
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_0",
+    "n": 48,
+    "trees": 0.8833194345901844,
+    "ridge": 1.1050531273757966
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_3",
+    "n": 24,
+    "trees": 1.1428590182963194,
+    "ridge": 1.1917548292207758
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_3",
+    "n": 48,
+    "trees": 1.017650607734347,
+    "ridge": 1.0958465054086728
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_6",
+    "n": 24,
+    "trees": 0.9088107147319857,
+    "ridge": 1.1702841149425258
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_6",
+    "n": 48,
+    "trees": 0.7920215662516771,
+    "ridge": 1.0154364642108868
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_8",
+    "n": 24,
+    "trees": 0.9792079882539511,
+    "ridge": 1.0888570587828397
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "digits_band_8",
+    "n": 48,
+    "trees": 0.934951517077847,
+    "ridge": 1.0194977995252466
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "trees": 0.9246567414975579,
+    "ridge": 0.8662103347764069
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "trees": 0.9654467049110022,
+    "ridge": 0.8710248855299393
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "trees": 0.755620335489649,
+    "ridge": 0.720530906163891
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "trees": 0.7746629010928944,
+    "ridge": 0.7064878636039308
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "trees": 0.7796312250347976,
+    "ridge": 0.7086147182202532
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "trees": 0.7695581457386749,
+    "ridge": 0.6633581590893026
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "trees": 0.6525442473778731,
+    "ridge": 0.61000160293278
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "trees": 0.6551272023075115,
+    "ridge": 0.5738099861743021
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "trees": 0.6995933654549251,
+    "ridge": 0.6589412879367349
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "trees": 0.6485796271452108,
+    "ridge": 0.6181043882518293
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "trees": 0.8092461493171208,
+    "ridge": 0.769401302327212
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "trees": 0.9587323446205341,
+    "ridge": 0.7839694431578885
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_0",
+    "n": 24,
+    "trees": 0.8432885653994674,
+    "ridge": 1.053118949648568
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_0",
+    "n": 47,
+    "trees": 0.7636047363312344,
+    "ridge": 0.894570132635704
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_1",
+    "n": 24,
+    "trees": 0.9948069117394236,
+    "ridge": 1.0131138742552463
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_1",
+    "n": 48,
+    "trees": 0.9287478588631373,
+    "ridge": 0.9793910050958782
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_2",
+    "n": 24,
+    "trees": 0.9741759687259878,
+    "ridge": 1.102502531866779
+  },
+  {
+    "kind": "fresh",
+    "seed": 4863,
+    "name": "wine_mineral_2",
+    "n": 36,
+    "trees": 0.8833572324886755,
+    "ridge": 0.9566199513760943
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_0",
+    "n": 24,
+    "trees": 0.9796785892212111,
+    "ridge": 1.2855887996723105
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_0",
+    "n": 48,
+    "trees": 0.8812064893681516,
+    "ridge": 1.1051246334006508
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_3",
+    "n": 24,
+    "trees": 1.1900144974903204,
+    "ridge": 1.2354814412470632
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_3",
+    "n": 48,
+    "trees": 1.0716146646134916,
+    "ridge": 1.1608672026054399
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_6",
+    "n": 24,
+    "trees": 0.848311409550766,
+    "ridge": 1.1289503123041944
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_6",
+    "n": 48,
+    "trees": 0.7501702062903003,
+    "ridge": 0.9999635635883117
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_8",
+    "n": 24,
+    "trees": 0.9865748376156993,
+    "ridge": 1.0928277498671344
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "digits_band_8",
+    "n": 48,
+    "trees": 0.9234391627687818,
+    "ridge": 1.0335149584332062
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_0",
+    "n": 24,
+    "trees": 0.8323697226871953,
+    "ridge": 0.8586490555042277
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_0",
+    "n": 48,
+    "trees": 0.8274573478860829,
+    "ridge": 0.7873753880681634
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_1",
+    "n": 24,
+    "trees": 0.7325235355635394,
+    "ridge": 0.6616258757885822
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_1",
+    "n": 48,
+    "trees": 0.7730232460685931,
+    "ridge": 0.7869929761437189
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_2",
+    "n": 24,
+    "trees": 0.7463685320348497,
+    "ridge": 0.7170780830498575
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_2",
+    "n": 48,
+    "trees": 0.7301810663508355,
+    "ridge": 0.6735398729921969
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_3",
+    "n": 24,
+    "trees": 0.621700620229416,
+    "ridge": 0.6482155181747361
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_3",
+    "n": 48,
+    "trees": 0.6616699710150148,
+    "ridge": 0.6527616278420328
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_4",
+    "n": 24,
+    "trees": 0.6837318689746268,
+    "ridge": 0.6618484811671692
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_4",
+    "n": 48,
+    "trees": 0.7533213659874802,
+    "ridge": 0.7130504728778232
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_5",
+    "n": 24,
+    "trees": 0.7907532016289827,
+    "ridge": 0.7668605993650266
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "diabetes_age_sex_5",
+    "n": 48,
+    "trees": 0.8077024168368666,
+    "ridge": 0.8048611714078547
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_0",
+    "n": 24,
+    "trees": 0.9551280371618991,
+    "ridge": 1.2127715726364785
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_0",
+    "n": 47,
+    "trees": 0.9328362667936898,
+    "ridge": 1.0585933527512605
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_1",
+    "n": 24,
+    "trees": 0.9995975262743486,
+    "ridge": 1.0319073965537349
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_1",
+    "n": 48,
+    "trees": 1.0394023157460452,
+    "ridge": 0.9942649910529489
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_2",
+    "n": 24,
+    "trees": 0.9784258773692613,
+    "ridge": 1.1321712880750654
+  },
+  {
+    "kind": "fresh",
+    "seed": 4981,
+    "name": "wine_mineral_2",
+    "n": 36,
+    "trees": 0.9761906107861608,
+    "ridge": 1.031151443191371
+  }
+]

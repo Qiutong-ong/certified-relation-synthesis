@@ -1,0 +1,530 @@
+[
+  {
+    "seed": 31531,
+    "d": 8,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.20568324899977597,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.04119221592024894,
+    "same_budget": 0.04119221592024894,
+    "new": 0.04119221592024894,
+    "old_s": 0.1547060840002814,
+    "same_budget_s": 0.14749591300005704,
+    "new_s": 0.11082202299985511,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 128,
+    "new_n": 128,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 128,
+    "orbits": 128,
+    "skipped": 0,
+    "signed_replays": 56,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31531,
+    "d": 16,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.20568324899977597,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.04021503862534247,
+    "same_budget": 0.04021503862534247,
+    "new": 0.04021503862534247,
+    "old_s": 0.5025133369999821,
+    "same_budget_s": 0.334524601999874,
+    "new_s": 0.3127559360000305,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 512,
+    "new_n": 512,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 512,
+    "orbits": 512,
+    "skipped": 0,
+    "signed_replays": 240,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31532,
+    "d": 8,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.15987718699943798,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.037616224302317224,
+    "same_budget": 0.037616224302317224,
+    "new": 0.037616224302317224,
+    "old_s": 0.17066949799936992,
+    "same_budget_s": 0.13171875300031388,
+    "new_s": 0.14131898599953274,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 128,
+    "new_n": 128,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 128,
+    "orbits": 128,
+    "skipped": 0,
+    "signed_replays": 56,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31532,
+    "d": 16,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.15987718699943798,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.03854715889157261,
+    "same_budget": 0.03854715889157261,
+    "new": 0.03854715889157261,
+    "old_s": 0.4123839410003711,
+    "same_budget_s": 0.30923375400016084,
+    "new_s": 0.34779872099989007,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 512,
+    "new_n": 512,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 512,
+    "orbits": 512,
+    "skipped": 0,
+    "signed_replays": 240,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31533,
+    "d": 8,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.12344031100019492,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.03511592694860507,
+    "same_budget": 0.03511592694860507,
+    "new": 0.03511592694860507,
+    "old_s": 0.1414204989996506,
+    "same_budget_s": 0.10807796799963398,
+    "new_s": 0.10132336700007727,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 128,
+    "new_n": 128,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 128,
+    "orbits": 128,
+    "skipped": 0,
+    "signed_replays": 56,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31533,
+    "d": 16,
+    "source": [
+      {
+        "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x0-x1))",
+        "accepted": true
+      },
+      {
+        "expression": "0 +1*cos((x2-x3))",
+        "accepted": true
+      }
+    ],
+    "prep_seconds": 0.12344031100019492,
+    "templates": [
+      [
+        "+",
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        [
+          "sin",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        "cos",
+        [
+          "-",
+          [
+            "port",
+            0
+          ],
+          [
+            "port",
+            1
+          ]
+        ]
+      ]
+    ],
+    "old": 0.0356927643458474,
+    "same_budget": 0.0356927643458474,
+    "new": 0.0356927643458474,
+    "old_s": 0.4001851869998063,
+    "same_budget_s": 0.303505892999965,
+    "new_s": 0.33870610799931455,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 512,
+    "new_n": 512,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 512,
+    "orbits": 512,
+    "skipped": 0,
+    "signed_replays": 240,
+    "fold_diff": 0.0
+  }
+]

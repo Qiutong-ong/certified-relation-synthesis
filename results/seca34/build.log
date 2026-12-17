@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /tmp/crs34/CRS
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: certified-relation-synthesis
+  Building wheel for certified-relation-synthesis (pyproject.toml): started
+  Building wheel for certified-relation-synthesis (pyproject.toml): finished with status 'done'
+  Created wheel for certified-relation-synthesis: filename=certified_relation_synthesis-0.8.1.dev26+seca.34-py3-none-any.whl size=483805 sha256=8558a6efc0442e273d4585dd8c23ebe53862dcb9d0f16d2affa378c460bd97cf
+  Stored in directory: /tmp/pip-ephem-wheel-cache-czzpbtzz/wheels/0e/e7/5f/9358ef960a00f12ea18bc19c0ae045f9098cf9d3da00985bbe
+Successfully built certified-relation-synthesis

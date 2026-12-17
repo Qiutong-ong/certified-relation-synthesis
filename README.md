@@ -1,42 +1,25 @@
-# Certified Relation Synthesis · v0.8
+# CRS v0.8 Find
 
-CRS learns executable equations from numerical data and uses certified bounds to reduce computation in exact decisions. v0.8 packages the SECA.3 work on residual-driven symbolic search and query-informed exact inner-product retrieval.
+从数据中发现可执行的数学关系，用于预测、空间补全和精确检索。
 
-- **Symbolic regression.** Export an executable expression with `solve`. Use `solve_residual` to add terms that reduce the incumbent model's residual in both directions across training folds.
-- **Certified retrieval.** Learn a coordinate order from historical queries. At query time, partial dot products and remainder bounds eliminate candidates before the survivor set is resolved by the exact decision kernel.
-- **Forecasting and relation reuse.** Fit multi-channel forecasts, reuse symbolic relations through `Bank`, and inspect numerical decision receipts.
+- **预测监测** · 提前估计下一个预测窗口的误差，帮助判断何时需要复查模型。
+- **空间补全** · 结合插值与局部关系，从图像或栅格的已知边界重建缺失区域。
+- **关系发现与检索** · 导出可执行的符号表达式，并通过误差界减少精确检索所需的计算。
 
-[Download v0.8](https://github.com/Qiutong-ong/certified-relation-synthesis/releases/tag/v0.8) · [Competitor benchmark](docs/v0.8-benchmarks.md) · [中文研究报告](REPORT-SECA3.md) · [API and reproduction](FUSION.md)
+[下载源码](https://github.com/Qiutong-ong/certified-relation-synthesis/archive/refs/tags/v0.8-find.zip) · [同类方法对比](#同类方法对比) · [完整结果与复现](REPORT-SECA50.md)
 
-## Results at a glance
+## 同类方法对比
 
-Compared with the preceding symbolic kernel, cross-fold residual search reduced median held-out NRMSE by **24.1% on Yacht**, **5.9% on Airfoil** and **27.8% on Energy Heating** across five shared splits. On the Fashion-MNIST exact retrieval task, the learned margin order cut inference time by **27.3%** relative to energy ordering with the same grouped bound. All tested winner indices agreed with the exact reference.
+| 任务 | 对照方法 | Find 表现 |
+|---|---|---|
+| 预测误差预估 | 七阶岭回归 | 10 条评测序列中赢 8 条，RMSE 平均降低 **9.52%**，PeMS08 降低约 **24%** |
+| 建筑照片缺口补全（同图） | 双调和插值 | RMSE 从 0.0888 降至 **0.0821** |
+| 花卉照片缺口补全（同图） | 薄板样条 | RMSE 从 0.0236 降至 **0.0235** |
 
-In a fresh matched-split benchmark, v0.8 recorded lower median NRMSE than PySR 2.7.3 on Concrete, Airfoil and Yacht under the stated search budget. It led both comparators on Yacht, while LightGBM 4.7.0 led on Concrete and Airfoil.
+这些数字来自同一评测条件下的对照。地形、跨图迁移及逐数据源结果见[完整报告](REPORT-SECA50.md)。符号回归同类工具 PySR 与 LightGBM 的同划分对照见 [CRS v0.8 基准](https://github.com/Qiutong-ong/certified-relation-synthesis/blob/v0.8/docs/v0.8-benchmarks.md)。
 
-The [benchmark report](docs/v0.8-benchmarks.md) gives matched-split PySR and LightGBM results, timing budgets, exact scan baselines and per-split records.
+## 开始使用
 
-## Quick start
+下载并解压源码，在项目目录运行 `python -m pip install .`。符号关系学习使用 `crs_v05.solve`，本版新增 `crs_v05.adaptive50`、`spatial50` 和 `errorforecast50` 三个模块。
 
-```bash
-python -m pip install .
-python -m unittest discover -q
-```
-
-```python
-from crs_v05 import solve_residual
-from crs_next import CertifiedArgmax, CoordinateArgmax, coordinate_order
-
-equation = solve_residual(X_train, y_train, X_valid, y_valid)
-print(equation.expression)
-
-base = CertifiedArgmax(weights, anchor)
-order = coordinate_order(base, historical_queries, objective="margin")
-engine = CoordinateArgmax(base, order, prefix=min(240, base.d - 1))
-index, receipt = engine.predict(query)
-assert base.verify_receipt(query, index, receipt)
-```
-
-The retrieval example expects at least two input coordinates. See the [API guide](FUSION.md) for exact scan, validation and configuration examples.
-
-[Data provenance](DATA_PROVENANCE.md) · [Changelog](CHANGELOG.md) · [Development history](DEVELOPMENT_HISTORY.md) · [Apache-2.0](LICENSE)
+[开发记录](DEVELOPMENT_HISTORY.md) · [数据来源](DATA_PROVENANCE.md) · [Apache-2.0](LICENSE)

@@ -1,0 +1,855 @@
+{
+  "compile_s": 0.7609685319999926,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    }
+  ],
+  "runs": [
+    {
+      "data": "digits",
+      "seed": 42,
+      "n": 1000,
+      "d": 64,
+      "queries": 597,
+      "prefix": 24,
+      "common_build_s": 0.0009767550000105985,
+      "order_s": 8.561100003134925e-05,
+      "old_build_s": 0.0005291460000762527,
+      "native_build_s": 0.0003246950000175275,
+      "native_full_build_s": 0.0002417119999336137,
+      "timed_build_s": 0.06657034700003805,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.0664060059999656,
+        "validation_seconds": {
+          "full": 0.004215278999936345,
+          "native-full": 0.0012986770000225079,
+          "energy:24": 0.001990309999996498,
+          "margin:24": 0.0023330399999395013
+        },
+        "estimated_payback_queries": 1639.3160369974278
+      },
+      "seconds": {
+        "seca3_full": 0.04102381999996396,
+        "seca3_batch": 0.03096264600003451,
+        "seca3_coordinate": 0.07701389800001834,
+        "python_matched_batch": 0.037297369000043545,
+        "native_coordinate": 0.05426586600003702,
+        "native_coordinate_batch": 0.01760002399998939,
+        "native_full_batch": 0.009643515000107072,
+        "timed_policy": 0.009441545999948175
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.041718402000014976,
+          0.04102381999996396,
+          0.040890210000043226
+        ],
+        "seca3_batch": [
+          0.0321183270000347,
+          0.030525766000096155,
+          0.03096264600003451
+        ],
+        "seca3_coordinate": [
+          0.10101511199991364,
+          0.07701389800001834,
+          0.07059601499997825
+        ],
+        "python_matched_batch": [
+          0.04138825900008669,
+          0.037297369000043545,
+          0.029550274000030186
+        ],
+        "native_coordinate": [
+          0.056364434999977675,
+          0.05321917100002338,
+          0.05426586600003702
+        ],
+        "native_coordinate_batch": [
+          0.01760002399998939,
+          0.019625470000050882,
+          0.012544516999923871
+        ],
+        "native_full_batch": [
+          0.02291350699999839,
+          0.009643515000107072,
+          0.00907082799994896
+        ],
+        "timed_policy": [
+          0.009298431000047458,
+          0.00945347499998661,
+          0.009441545999948175
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 1000.0,
+        "seca3_batch": 1000.0,
+        "seca3_coordinate": 94.54941373534338,
+        "python_matched_batch": 1000.0,
+        "native_coordinate": 19.23283082077052,
+        "native_coordinate_batch": 19.23283082077052,
+        "native_full_batch": 1000.0,
+        "timed_policy": 1000.0
+      },
+      "raw_fp32_s": 0.0008665560000054029,
+      "raw_matches": 597,
+      "verified": 597,
+      "verification_mean_rows": 9.291457286432161
+    },
+    {
+      "data": "china",
+      "seed": 42,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.04225199400002566,
+      "order_s": 0.0007156189999477647,
+      "old_build_s": 0.02462493899997753,
+      "native_build_s": 0.02862248400003864,
+      "native_full_build_s": 0.004745475000049737,
+      "timed_build_s": 0.8425586150000299,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.8422551109999858,
+        "validation_seconds": {
+          "full": 0.046327013999984956,
+          "native-full": 0.015073407999921073,
+          "energy:240": 0.056874782000022606,
+          "margin:240": 0.05185905600001206
+        },
+        "estimated_payback_queries": 1724.7394461902704
+      },
+      "seconds": {
+        "seca3_full": 0.48820735300000706,
+        "seca3_batch": 0.30240345400000024,
+        "seca3_coordinate": 0.690185745000008,
+        "python_matched_batch": 0.2800517050000053,
+        "native_coordinate": 0.3945915919999834,
+        "native_coordinate_batch": 0.2593876949999867,
+        "native_full_batch": 0.07464787899994008,
+        "timed_policy": 0.0781876649999731
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.48820735300000706,
+          0.4801676890000408,
+          0.5841832789999444
+        ],
+        "seca3_batch": [
+          0.3241575309999689,
+          0.29854835400010415,
+          0.30240345400000024
+        ],
+        "seca3_coordinate": [
+          0.690185745000008,
+          0.6945912360000648,
+          0.6849871809999968
+        ],
+        "python_matched_batch": [
+          0.2824781979999216,
+          0.2800517050000053,
+          0.2765434319999258
+        ],
+        "native_coordinate": [
+          0.3945915919999834,
+          0.3865096120000544,
+          0.3987882430000127
+        ],
+        "native_coordinate_batch": [
+          0.2593876949999867,
+          0.26619556199989347,
+          0.24819568299994899
+        ],
+        "native_full_batch": [
+          0.07961229499994715,
+          0.07417906600005608,
+          0.07464787899994008
+        ],
+        "timed_policy": [
+          0.09508346000006895,
+          0.07403075699994588,
+          0.0781876649999731
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 6000.0,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 2257.0833333333335,
+        "native_coordinate_batch": 2257.0911458333335,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.044967368000015995,
+      "raw_matches": 359,
+      "verified": 384,
+      "verification_mean_rows": 2348.8932291666665
+    },
+    {
+      "data": "flower",
+      "seed": 42,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.03653885599999285,
+      "order_s": 0.001418433000026198,
+      "old_build_s": 0.01858175199993184,
+      "native_build_s": 0.03815658799999255,
+      "native_full_build_s": 0.00888985100004902,
+      "timed_build_s": 0.471793703000003,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.47107690800010005,
+        "validation_seconds": {
+          "full": 0.027373151000006146,
+          "native-full": 0.012085546999969665,
+          "energy:240": 0.019356811999955426,
+          "margin:240": 0.01703868100003092
+        },
+        "estimated_payback_queries": 1972.1155854072658
+      },
+      "seconds": {
+        "seca3_full": 0.39413899099997707,
+        "seca3_batch": 0.16634459299996252,
+        "seca3_coordinate": 0.5807543520000991,
+        "python_matched_batch": 0.14980375499999354,
+        "native_coordinate": 0.2773178459999599,
+        "native_coordinate_batch": 0.1412052580000136,
+        "native_full_batch": 0.071717982999985,
+        "timed_policy": 0.06521187099997405
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.4098028560000557,
+          0.39367707700000665,
+          0.39413899099997707
+        ],
+        "seca3_batch": [
+          0.16634459299996252,
+          0.1612777450000067,
+          0.1699519070000406
+        ],
+        "seca3_coordinate": [
+          0.6134493329999486,
+          0.5807543520000991,
+          0.5687424360000932
+        ],
+        "python_matched_batch": [
+          0.14738284899999599,
+          0.14980375499999354,
+          0.15277060099992923
+        ],
+        "native_coordinate": [
+          0.2803923550000036,
+          0.2773178459999599,
+          0.26222899099991537
+        ],
+        "native_coordinate_batch": [
+          0.13547936200006916,
+          0.1591718839999885,
+          0.1412052580000136
+        ],
+        "native_full_batch": [
+          0.07295033699995201,
+          0.071717982999985,
+          0.06868630300004952
+        ],
+        "timed_policy": [
+          0.06521187099997405,
+          0.06728212899997743,
+          0.06387587099993652
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 5460.65625,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 980.7161458333334,
+        "native_coordinate_batch": 980.7213541666666,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.0473058290000381,
+      "raw_matches": 384,
+      "verified": 384,
+      "verification_mean_rows": 913.0859375
+    },
+    {
+      "data": "digits",
+      "seed": 43,
+      "n": 1000,
+      "d": 64,
+      "queries": 597,
+      "prefix": 24,
+      "common_build_s": 0.0006659289999788598,
+      "order_s": 6.745999996837782e-05,
+      "old_build_s": 0.00032610600010229973,
+      "native_build_s": 0.00032081899996683205,
+      "native_full_build_s": 0.0001271359999464039,
+      "timed_build_s": 0.04154414499998893,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.04141954399995029,
+        "validation_seconds": {
+          "full": 0.0040773880000415375,
+          "native-full": 0.0013140370000428447,
+          "energy:24": 0.0014527230000567215,
+          "margin:24": 0.001529544999925747
+        },
+        "estimated_payback_queries": 1079.1995544532097
+      },
+      "seconds": {
+        "seca3_full": 0.04227694799999426,
+        "seca3_batch": 0.03337624000005235,
+        "seca3_coordinate": 0.07536735700000463,
+        "python_matched_batch": 0.0318482350000977,
+        "native_coordinate": 0.05203305400004865,
+        "native_coordinate_batch": 0.012746104000029845,
+        "native_full_batch": 0.008887113000014324,
+        "timed_policy": 0.008907068999974399
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.04227694799999426,
+          0.04345853600000282,
+          0.038513335999937226
+        ],
+        "seca3_batch": [
+          0.0361387850000483,
+          0.03337624000005235,
+          0.031163661999926262
+        ],
+        "seca3_coordinate": [
+          0.08696284900008777,
+          0.07315169900005003,
+          0.07536735700000463
+        ],
+        "python_matched_batch": [
+          0.03279903599991485,
+          0.03038060599999426,
+          0.0318482350000977
+        ],
+        "native_coordinate": [
+          0.05203305400004865,
+          0.047806921000074,
+          0.052701049000006606
+        ],
+        "native_coordinate_batch": [
+          0.013228754000010667,
+          0.012746104000029845,
+          0.011515973000086888
+        ],
+        "native_full_batch": [
+          0.009047605000091608,
+          0.008292285000038646,
+          0.008887113000014324
+        ],
+        "timed_policy": [
+          0.00888205800004016,
+          0.008907068999974399,
+          0.008919713999944179
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 1000.0,
+        "seca3_batch": 1000.0,
+        "seca3_coordinate": 181.90452261306532,
+        "python_matched_batch": 1000.0,
+        "native_coordinate": 20.623115577889447,
+        "native_coordinate_batch": 20.623115577889447,
+        "native_full_batch": 1000.0,
+        "timed_policy": 1000.0
+      },
+      "raw_fp32_s": 0.0009469679999938307,
+      "raw_matches": 597,
+      "verified": 597,
+      "verification_mean_rows": 8.773869346733669
+    },
+    {
+      "data": "china",
+      "seed": 43,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.08139463199995589,
+      "order_s": 0.0005210330000409158,
+      "old_build_s": 0.03640461999998479,
+      "native_build_s": 0.025032108000004882,
+      "native_full_build_s": 0.005968234000079065,
+      "timed_build_s": 0.905059757999993,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.9048467989999835,
+        "validation_seconds": {
+          "full": 0.05281239600003573,
+          "native-full": 0.015218722999975398,
+          "energy:240": 0.04947700600007465,
+          "margin:240": 0.05197305499996219
+        },
+        "estimated_payback_queries": 1540.4239733613156
+      },
+      "seconds": {
+        "seca3_full": 0.4925230039999633,
+        "seca3_batch": 0.3214709320000111,
+        "seca3_coordinate": 0.735463831000061,
+        "python_matched_batch": 0.2758640250000326,
+        "native_coordinate": 0.39091223599996283,
+        "native_coordinate_batch": 0.2612693249999438,
+        "native_full_batch": 0.0766428489999953,
+        "timed_policy": 0.08022316300002785
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.49784848899992085,
+          0.4925230039999633,
+          0.4910618619999241
+        ],
+        "seca3_batch": [
+          0.3214709320000111,
+          0.32551183800001127,
+          0.3023705539999355
+        ],
+        "seca3_coordinate": [
+          0.7005794309999374,
+          0.7373639520000097,
+          0.735463831000061
+        ],
+        "python_matched_batch": [
+          0.2758640250000326,
+          0.27404046399999515,
+          0.27874580800005333
+        ],
+        "native_coordinate": [
+          0.37927727800001776,
+          0.39091223599996283,
+          0.39853813899992474
+        ],
+        "native_coordinate_batch": [
+          0.2694829590000154,
+          0.25160604699999567,
+          0.2612693249999438
+        ],
+        "native_full_batch": [
+          0.07415438500004257,
+          0.0766428489999953,
+          0.07986900600008084
+        ],
+        "timed_policy": [
+          0.08134063600004993,
+          0.08022316300002785,
+          0.07919680999998491
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 6000.0,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 2134.4557291666665,
+        "native_coordinate_batch": 2134.4635416666665,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.049905103000014606,
+      "raw_matches": 359,
+      "verified": 384,
+      "verification_mean_rows": 2205.7369791666665
+    },
+    {
+      "data": "flower",
+      "seed": 43,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.030639692000022478,
+      "order_s": 0.0002844459999096216,
+      "old_build_s": 0.020659666000028665,
+      "native_build_s": 0.017969708000009632,
+      "native_full_build_s": 0.004996300000016163,
+      "timed_build_s": 0.513631810999982,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.5133587789999865,
+        "validation_seconds": {
+          "full": 0.029392434999977013,
+          "native-full": 0.012592926000024818,
+          "energy:240": 0.025412043000073936,
+          "margin:240": 0.022239127000034387
+        },
+        "estimated_payback_queries": 1955.7096493768138
+      },
+      "seconds": {
+        "seca3_full": 0.39961026100002073,
+        "seca3_batch": 0.16769796299990958,
+        "seca3_coordinate": 0.6041715869999962,
+        "python_matched_batch": 0.15041714600010891,
+        "native_coordinate": 0.2763615030000892,
+        "native_coordinate_batch": 0.14319965200002116,
+        "native_full_batch": 0.06912039600001663,
+        "timed_policy": 0.06894191500009583
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.407172222999975,
+          0.39832497199995487,
+          0.39961026100002073
+        ],
+        "seca3_batch": [
+          0.16866468099999565,
+          0.16731363999997484,
+          0.16769796299990958
+        ],
+        "seca3_coordinate": [
+          0.5772831580000002,
+          0.6105137380000087,
+          0.6041715869999962
+        ],
+        "python_matched_batch": [
+          0.1537009979999766,
+          0.149641986000006,
+          0.15041714600010891
+        ],
+        "native_coordinate": [
+          0.28819639100004224,
+          0.2763615030000892,
+          0.27209768299996995
+        ],
+        "native_coordinate_batch": [
+          0.14319965200002116,
+          0.14667117700003018,
+          0.1362841010000011
+        ],
+        "native_full_batch": [
+          0.06912039600001663,
+          0.0667722009999352,
+          0.07384533399999782
+        ],
+        "timed_policy": [
+          0.06894191500009583,
+          0.06372502600004282,
+          0.07286040400003913
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 5644.705729166667,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 989.6770833333334,
+        "native_coordinate_batch": 989.6822916666666,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.045648470000060115,
+      "raw_matches": 383,
+      "verified": 384,
+      "verification_mean_rows": 937.2760416666666
+    },
+    {
+      "data": "digits",
+      "seed": 44,
+      "n": 1000,
+      "d": 64,
+      "queries": 597,
+      "prefix": 24,
+      "common_build_s": 0.0006703880000031859,
+      "order_s": 5.595499999344611e-05,
+      "old_build_s": 0.0002640039999732835,
+      "native_build_s": 0.0004601670000283775,
+      "native_full_build_s": 8.181799989870342e-05,
+      "timed_build_s": 0.04030134699996779,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.04018875200006278,
+        "validation_seconds": {
+          "full": 0.003972126000007847,
+          "native-full": 0.0010649179999973057,
+          "energy:24": 0.0014134720000811285,
+          "margin:24": 0.0014893919999394711
+        },
+        "estimated_payback_queries": 995.315830169024
+      },
+      "seconds": {
+        "seca3_full": 0.03995961700002226,
+        "seca3_batch": 0.03220073299996784,
+        "seca3_coordinate": 0.07244974700006424,
+        "python_matched_batch": 0.03281080099998235,
+        "native_coordinate": 0.05302138499996545,
+        "native_coordinate_batch": 0.013469447000034052,
+        "native_full_batch": 0.00861009900006593,
+        "timed_policy": 0.009946451000018897
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.04329451399996742,
+          0.03771536700003253,
+          0.03995961700002226
+        ],
+        "seca3_batch": [
+          0.03220073299996784,
+          0.03358386299998983,
+          0.031145942999955878
+        ],
+        "seca3_coordinate": [
+          0.07212978200004727,
+          0.07244974700006424,
+          0.07817035000005035
+        ],
+        "python_matched_batch": [
+          0.03334411299999829,
+          0.03281080099998235,
+          0.03243300399992677
+        ],
+        "native_coordinate": [
+          0.05302138499996545,
+          0.053722082999911436,
+          0.052211947000046166
+        ],
+        "native_coordinate_batch": [
+          0.010387796000031813,
+          0.014510426999891024,
+          0.013469447000034052
+        ],
+        "native_full_batch": [
+          0.010096051999994415,
+          0.008147386000018741,
+          0.00861009900006593
+        ],
+        "timed_policy": [
+          0.008367567000050258,
+          0.009946451000018897,
+          0.010924757999987378
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 1000.0,
+        "seca3_batch": 1000.0,
+        "seca3_coordinate": 99.11725293132328,
+        "python_matched_batch": 1000.0,
+        "native_coordinate": 18.80569514237856,
+        "native_coordinate_batch": 18.80569514237856,
+        "native_full_batch": 1000.0,
+        "timed_policy": 1000.0
+      },
+      "raw_fp32_s": 0.0009542219999048029,
+      "raw_matches": 597,
+      "verified": 597,
+      "verification_mean_rows": 8.603015075376884
+    },
+    {
+      "data": "china",
+      "seed": 44,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.04118936700001541,
+      "order_s": 0.00030884800003150303,
+      "old_build_s": 0.02800189999993563,
+      "native_build_s": 0.028280223999900045,
+      "native_full_build_s": 0.004772727000045052,
+      "timed_build_s": 0.8070924910000485,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.8068855600000688,
+        "validation_seconds": {
+          "full": 0.044208298999933504,
+          "native-full": 0.013426454999944326,
+          "energy:240": 0.05043324499990831,
+          "margin:240": 0.049134907999928146
+        },
+        "estimated_payback_queries": 1677.6342521917322
+      },
+      "seconds": {
+        "seca3_full": 0.49079885000003287,
+        "seca3_batch": 0.30424301299990475,
+        "seca3_coordinate": 0.704850577000002,
+        "python_matched_batch": 0.28520589499999005,
+        "native_coordinate": 0.3860223169999699,
+        "native_coordinate_batch": 0.2527963620000264,
+        "native_full_batch": 0.07948864599995886,
+        "timed_policy": 0.07804929600001742
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.49079885000003287,
+          0.4796209329999783,
+          0.5052606549999155
+        ],
+        "seca3_batch": [
+          0.3003321660000893,
+          0.3102076659999966,
+          0.30424301299990475
+        ],
+        "seca3_coordinate": [
+          0.7016103280000152,
+          0.704850577000002,
+          0.7303954369999701
+        ],
+        "python_matched_batch": [
+          0.28520589499999005,
+          0.2845300550000047,
+          0.2974645759999248
+        ],
+        "native_coordinate": [
+          0.38637434499992196,
+          0.3860223169999699,
+          0.38054305100001784
+        ],
+        "native_coordinate_batch": [
+          0.25543548799998916,
+          0.25026082500005487,
+          0.2527963620000264
+        ],
+        "native_full_batch": [
+          0.07948864599995886,
+          0.08545913599994037,
+          0.07565569500002312
+        ],
+        "timed_policy": [
+          0.07655975700004092,
+          0.07957164099991587,
+          0.07804929600001742
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 6000.0,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 2182.0572916666665,
+        "native_coordinate_batch": 2182.0598958333335,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.04919761099995412,
+      "raw_matches": 370,
+      "verified": 384,
+      "verification_mean_rows": 2269.8828125
+    },
+    {
+      "data": "flower",
+      "seed": 44,
+      "n": 6000,
+      "d": 768,
+      "queries": 384,
+      "prefix": 240,
+      "common_build_s": 0.030866525000078582,
+      "order_s": 0.0005387050000535965,
+      "old_build_s": 0.023781925000093906,
+      "native_build_s": 0.023226946000022508,
+      "native_full_build_s": 0.004912947999969219,
+      "timed_build_s": 0.4999186910000617,
+      "timed_selection": {
+        "selected": "native-full",
+        "tuning_seconds": 0.49966318000008414,
+        "validation_seconds": {
+          "full": 0.02958580899996832,
+          "native-full": 0.01178062899998622,
+          "energy:240": 0.022544108000033702,
+          "margin:240": 0.023052865000067868
+        },
+        "estimated_payback_queries": 1796.0191090479025
+      },
+      "seconds": {
+        "seca3_full": 0.39830104800000754,
+        "seca3_batch": 0.17815708900002392,
+        "seca3_coordinate": 0.5823579870000231,
+        "python_matched_batch": 0.15377562199989825,
+        "native_coordinate": 0.2680876030000263,
+        "native_coordinate_batch": 0.14027638900006423,
+        "native_full_batch": 0.07092094099994029,
+        "timed_policy": 0.07321133499999632
+      },
+      "all_seconds": {
+        "seca3_full": [
+          0.4487340470000163,
+          0.38571296999998594,
+          0.39830104800000754
+        ],
+        "seca3_batch": [
+          0.1839322540000694,
+          0.17815708900002392,
+          0.1750532180000164
+        ],
+        "seca3_coordinate": [
+          0.6124634640000295,
+          0.5792395499998975,
+          0.5823579870000231
+        ],
+        "python_matched_batch": [
+          0.15759189200002766,
+          0.15377562199989825,
+          0.14821973999994498
+        ],
+        "native_coordinate": [
+          0.2680876030000263,
+          0.2741981560000113,
+          0.25666777300000376
+        ],
+        "native_coordinate_batch": [
+          0.1365751390000014,
+          0.14027638900006423,
+          0.14634659299997566
+        ],
+        "native_full_batch": [
+          0.07092094099994029,
+          0.06978309699991314,
+          0.08366686299996218
+        ],
+        "timed_policy": [
+          0.10809426100001929,
+          0.07321133499999632,
+          0.06840346900003169
+        ]
+      },
+      "evaluated_rows": {
+        "seca3_full": 6000.0,
+        "seca3_batch": 6000.0,
+        "seca3_coordinate": 5642.705729166667,
+        "python_matched_batch": 6000.0,
+        "native_coordinate": 959.0234375,
+        "native_coordinate_batch": 959.0104166666666,
+        "native_full_batch": 6000.0,
+        "timed_policy": 6000.0
+      },
+      "raw_fp32_s": 0.04672896700003548,
+      "raw_matches": 382,
+      "verified": 384,
+      "verification_mean_rows": 870.5963541666666
+    }
+  ]
+}

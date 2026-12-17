@@ -1,0 +1,2382 @@
+[
+  {
+    "name": "digits",
+    "seed": 3201,
+    "prep": 0.020978432999982033,
+    "rows": [
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 48,
+        "query_rows": 433,
+        "laws": 0,
+        "old": 0.007705531999931736,
+        "new": 0.006390416000044752,
+        "query_old": 0.0012030909999793948,
+        "query_new": 0.0008793760000571638,
+        "peak_old": 413744,
+        "peak_new": 422160,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 48,
+        "query_rows": 417,
+        "laws": 0,
+        "old": 0.006481981999968411,
+        "new": 0.00603628499993647,
+        "query_old": 0.0006820629999992889,
+        "query_new": 0.0005161440000165385,
+        "peak_old": 605656,
+        "peak_new": 616128,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 48,
+        "query_rows": 385,
+        "laws": 0,
+        "old": 0.0070978690000629285,
+        "new": 0.006809801999906995,
+        "query_old": 0.000291888999981893,
+        "query_new": 0.0001495349999913742,
+        "peak_old": 16792,
+        "peak_new": 17040,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 48,
+        "query_rows": 321,
+        "laws": 0,
+        "old": 0.025640166000016507,
+        "new": 0.017977407999978823,
+        "query_old": 0.003316177999977299,
+        "query_new": 0.0012375610000390225,
+        "peak_old": 1326384,
+        "peak_new": 1714728,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 48,
+        "query_rows": 433,
+        "laws": 0,
+        "old": 0.009698202999970817,
+        "new": 0.008308740999950714,
+        "query_old": 0.0016646510000555281,
+        "query_new": 0.0011277979999704257,
+        "peak_old": 474673,
+        "peak_new": 423857,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 48,
+        "query_rows": 417,
+        "laws": 0,
+        "old": 0.009873001999949338,
+        "new": 0.008152119000101266,
+        "query_old": 0.002314934000082758,
+        "query_new": 0.0015572490000295147,
+        "peak_old": 879929,
+        "peak_new": 781105,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 48,
+        "query_rows": 385,
+        "laws": 0,
+        "old": 0.013063880999993671,
+        "new": 0.009012100000063583,
+        "query_old": 0.00215180199995757,
+        "query_new": 0.000884950999989087,
+        "peak_old": 953816,
+        "peak_new": 1057320,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 48,
+        "query_rows": 321,
+        "laws": 0,
+        "old": 0.016983456999923874,
+        "new": 0.016296642000042993,
+        "query_old": 0.0008661740000661666,
+        "query_new": 0.0007762169999523394,
+        "peak_old": 1326384,
+        "peak_new": 1722912,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits",
+    "seed": 3202,
+    "prep": 0.01658284300003743,
+    "rows": [
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 48,
+        "query_rows": 433,
+        "laws": 2,
+        "old": 0.012445055999933174,
+        "new": 0.012277884000013728,
+        "query_old": 0.0011595519999900716,
+        "query_new": 0.0008695020000004661,
+        "peak_old": 413744,
+        "peak_new": 404008,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 48,
+        "query_rows": 417,
+        "laws": 2,
+        "old": 0.016778802999965592,
+        "new": 0.014816945000006854,
+        "query_old": 0.0015912110000044777,
+        "query_new": 0.0010328300000992385,
+        "peak_old": 605656,
+        "peak_new": 605736,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 48,
+        "query_rows": 385,
+        "laws": 2,
+        "old": 0.02966382500005693,
+        "new": 0.025199856000085674,
+        "query_old": 0.00442197900008523,
+        "query_new": 0.0019296599999734099,
+        "peak_old": 1771600,
+        "peak_new": 1546258,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 48,
+        "query_rows": 321,
+        "laws": 2,
+        "old": 0.05653954900003555,
+        "new": 0.049720486000069286,
+        "query_old": 0.0037512899999683214,
+        "query_new": 0.002493993000030059,
+        "peak_old": 2650401,
+        "peak_new": 2326321,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 48,
+        "query_rows": 433,
+        "laws": 2,
+        "old": 0.011294506000012916,
+        "new": 0.010663359999966815,
+        "query_old": 0.0013916929999595595,
+        "query_new": 0.0013500180000391993,
+        "peak_old": 695107,
+        "peak_new": 636627,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 48,
+        "query_rows": 417,
+        "laws": 2,
+        "old": 0.012441233999993528,
+        "new": 0.012563536000016029,
+        "query_old": 0.0009283090000735683,
+        "query_new": 0.0008839659999466676,
+        "peak_old": 605984,
+        "peak_new": 617272,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 48,
+        "query_rows": 385,
+        "laws": 2,
+        "old": 0.02411350099998799,
+        "new": 0.02209680800001479,
+        "query_old": 0.0019259040000179084,
+        "query_new": 0.0014546480000490192,
+        "peak_old": 953816,
+        "peak_new": 1074128,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 48,
+        "query_rows": 321,
+        "laws": 2,
+        "old": 0.0471811310000021,
+        "new": 0.04653013799998007,
+        "query_old": 0.0009754530000236628,
+        "query_new": 0.0008961749999798485,
+        "peak_old": 1326384,
+        "peak_new": 1722864,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc",
+    "seed": 3201,
+    "prep": 0.014998866999917482,
+    "rows": [
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 28,
+        "query_rows": 126,
+        "laws": 2,
+        "old": 0.009342773000071247,
+        "new": 0.01005027799999425,
+        "query_old": 0.0005875670000250466,
+        "query_new": 0.0008732420000114871,
+        "peak_old": 100720,
+        "peak_new": 107648,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 28,
+        "query_rows": 110,
+        "laws": 2,
+        "old": 0.014796704999980648,
+        "new": 0.012729297999953815,
+        "query_old": 0.0006627059999573248,
+        "query_new": 0.0009203280000065206,
+        "peak_old": 144752,
+        "peak_new": 179024,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 28,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.021172949000060726,
+        "new": 0.020354101000066294,
+        "query_old": 0.0007995030000529368,
+        "query_new": 0.0007558900000503854,
+        "peak_old": 327694,
+        "peak_new": 290102,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 28,
+        "query_rows": 14,
+        "laws": 2,
+        "old": 0.05269062499996835,
+        "new": 0.050733656999909726,
+        "query_old": 0.0008435380000264558,
+        "query_new": 0.0009736790000260953,
+        "peak_old": 135314,
+        "peak_new": 160418,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 28,
+        "query_rows": 126,
+        "laws": 2,
+        "old": 0.007121319999896514,
+        "new": 0.007097223999949165,
+        "query_old": 0.00015763700002935366,
+        "query_new": 0.00010308799994618312,
+        "peak_old": 6432,
+        "peak_new": 7870,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 28,
+        "query_rows": 110,
+        "laws": 2,
+        "old": 0.012064030000033199,
+        "new": 0.01092417999996087,
+        "query_old": 0.0005441969999537832,
+        "query_new": 0.0004936469999847759,
+        "peak_old": 144480,
+        "peak_new": 172944,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 28,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.021200319999934436,
+        "new": 0.019188948999953936,
+        "query_old": 0.0005777320000106556,
+        "query_new": 0.0005046820000416119,
+        "peak_old": 183392,
+        "peak_new": 243344,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 28,
+        "query_rows": 14,
+        "laws": 2,
+        "old": 0.052425165000045126,
+        "new": 0.04643731300006948,
+        "query_old": 0.0005764920000501661,
+        "query_new": 0.0006367129999489407,
+        "peak_old": 64880,
+        "peak_new": 89504,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc",
+    "seed": 3202,
+    "prep": 0.016611492000038197,
+    "rows": [
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 28,
+        "query_rows": 126,
+        "laws": 2,
+        "old": 0.014203126999973392,
+        "new": 0.013922364999984893,
+        "query_old": 0.002720726999996259,
+        "query_new": 0.0032719060000090394,
+        "peak_old": 470563,
+        "peak_new": 430906,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 28,
+        "query_rows": 110,
+        "laws": 2,
+        "old": 0.016696501999945212,
+        "new": 0.01725787999998829,
+        "query_old": 0.002991007999980866,
+        "query_new": 0.0039570089999187985,
+        "peak_old": 580873,
+        "peak_new": 565865,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 28,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.028429344000073797,
+        "new": 0.02524467499995353,
+        "query_old": 0.0036564709999993283,
+        "query_new": 0.0030747869999459,
+        "peak_old": 717442,
+        "peak_new": 454327,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 28,
+        "query_rows": 14,
+        "laws": 2,
+        "old": 0.05860495499996432,
+        "new": 0.05112063899991881,
+        "query_old": 0.003633746999980758,
+        "query_new": 0.0027292649999708374,
+        "peak_old": 274892,
+        "peak_new": 162353,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 28,
+        "query_rows": 126,
+        "laws": 2,
+        "old": 0.014190947000088272,
+        "new": 0.013275751999913155,
+        "query_old": 0.0019046709999201994,
+        "query_new": 0.0022658300000557574,
+        "peak_old": 359346,
+        "peak_new": 361914,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 28,
+        "query_rows": 110,
+        "laws": 2,
+        "old": 0.01677397900004962,
+        "new": 0.016499078000038025,
+        "query_old": 0.001409634999959053,
+        "query_new": 0.002411069000004318,
+        "peak_old": 235894,
+        "peak_new": 210622,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 28,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.030509954000081052,
+        "new": 0.026630734000036682,
+        "query_old": 0.004252401000030659,
+        "query_new": 0.00365163300000404,
+        "peak_old": 717442,
+        "peak_new": 448103,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 28,
+        "query_rows": 14,
+        "laws": 2,
+        "old": 0.06397975699997005,
+        "new": 0.05613188300003458,
+        "query_old": 0.0012064799999507159,
+        "query_new": 0.0023688480000600975,
+        "peak_old": 119062,
+        "peak_new": 106942,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine",
+    "seed": 3201,
+    "prep": 0.0012979750000567947,
+    "rows": [
+      {
+        "dataset": "wine",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 8,
+        "query_rows": 28,
+        "laws": 1,
+        "old": 0.010859681000056298,
+        "new": 0.009080487000005633,
+        "query_old": 0.0003676009999935559,
+        "query_new": 0.0003374520000534176,
+        "peak_old": 30008,
+        "peak_new": 32904,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 8,
+        "query_rows": 12,
+        "laws": 1,
+        "old": 0.011627844999907211,
+        "new": 0.010665227999993476,
+        "query_old": 0.00042054499999721884,
+        "query_new": 0.00043077200007246574,
+        "peak_old": 37100,
+        "peak_new": 34140,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 8,
+        "query_rows": 28,
+        "laws": 1,
+        "old": 0.008707208999908289,
+        "new": 0.008358322999924894,
+        "query_old": 0.00014627600000949315,
+        "query_new": 0.00020935700001700752,
+        "peak_old": 28224,
+        "peak_new": 34120,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 8,
+        "query_rows": 12,
+        "laws": 1,
+        "old": 0.010224887999925159,
+        "new": 0.009525327000005746,
+        "query_old": 0.00010266300000694173,
+        "query_new": 0.00012346400001206348,
+        "peak_old": 16336,
+        "peak_new": 22448,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine",
+    "seed": 3202,
+    "prep": 0.0013199249999615859,
+    "rows": [
+      {
+        "dataset": "wine",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 8,
+        "query_rows": 28,
+        "laws": 2,
+        "old": 0.00821338499997637,
+        "new": 0.008063691000074868,
+        "query_old": 0.00022036200005004503,
+        "query_new": 0.00028280799995172856,
+        "peak_old": 41716,
+        "peak_new": 39372,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 8,
+        "query_rows": 12,
+        "laws": 2,
+        "old": 0.011712397999986024,
+        "new": 0.01117825599999378,
+        "query_old": 0.0003556909999815616,
+        "query_new": 0.0004579139999805193,
+        "peak_old": 26232,
+        "peak_new": 32544,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 8,
+        "query_rows": 28,
+        "laws": 2,
+        "old": 0.009263306999969245,
+        "new": 0.008954557000038221,
+        "query_old": 0.0004732050000484378,
+        "query_new": 0.0005342750000636443,
+        "peak_old": 43708,
+        "peak_new": 40028,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 8,
+        "query_rows": 12,
+        "laws": 2,
+        "old": 0.012226515000065774,
+        "new": 0.011047110000049543,
+        "query_old": 0.00041629099996498553,
+        "query_new": 0.00043007000010675256,
+        "peak_old": 28492,
+        "peak_new": 27204,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 3201,
+    "prep": 0.012629732999926091,
+    "rows": [
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 10,
+        "query_rows": 94,
+        "laws": 1,
+        "old": 0.006971454999984417,
+        "new": 0.006715853999935462,
+        "query_old": 0.0001942610000469358,
+        "query_new": 0.00021766400004707975,
+        "peak_old": 10472,
+        "peak_new": 12042,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 10,
+        "query_rows": 78,
+        "laws": 1,
+        "old": 0.009518482000089534,
+        "new": 0.009326300999987325,
+        "query_old": 0.00018022699998709868,
+        "query_new": 0.00023773899999923742,
+        "peak_old": 9520,
+        "peak_new": 11386,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 10,
+        "query_rows": 46,
+        "laws": 1,
+        "old": 0.02094670600001791,
+        "new": 0.018463900000028843,
+        "query_old": 0.00032570600001236016,
+        "query_new": 0.00047154300000329386,
+        "peak_old": 102784,
+        "peak_new": 148272,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 10,
+        "query_rows": 94,
+        "laws": 1,
+        "old": 0.008952961999966647,
+        "new": 0.008757839000054446,
+        "query_old": 0.0004820839999410964,
+        "query_new": 0.0005609170000298036,
+        "peak_old": 146914,
+        "peak_new": 134106,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 10,
+        "query_rows": 78,
+        "laws": 1,
+        "old": 0.010638821999918946,
+        "new": 0.010968601000058698,
+        "query_old": 0.00040151200005311694,
+        "query_new": 0.0004856689999996888,
+        "peak_old": 168334,
+        "peak_new": 149894,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 10,
+        "query_rows": 46,
+        "laws": 1,
+        "old": 0.021880839000004926,
+        "new": 0.019000282999968476,
+        "query_old": 0.0003708829999595764,
+        "query_new": 0.00046120000001792505,
+        "peak_old": 102784,
+        "peak_new": 148032,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 3202,
+    "prep": 0.013882935000083307,
+    "rows": [
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 10,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.009336610999980621,
+        "new": 0.009061707000000752,
+        "query_old": 0.0005019630000333564,
+        "query_new": 0.0006118559999777062,
+        "peak_old": 62408,
+        "peak_new": 79880,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 10,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.008599194999987958,
+        "new": 0.008572038000011162,
+        "query_old": 6.682599996565841e-05,
+        "query_new": 6.723600006353081e-05,
+        "peak_old": 4512,
+        "peak_new": 6316,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 10,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.01774391399999331,
+        "new": 0.01774345599994831,
+        "query_old": 0.00014535000002524612,
+        "query_new": 0.00019431999999142135,
+        "peak_old": 102784,
+        "peak_new": 146224,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 10,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.0109658930000478,
+        "new": 0.010203764000038973,
+        "query_old": 0.000749356000028456,
+        "query_new": 0.001305817999991632,
+        "peak_old": 62408,
+        "peak_new": 76424,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 10,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.015507432000049448,
+        "new": 0.013547915999993165,
+        "query_old": 0.0027914139999438703,
+        "query_new": 0.0021927690000893563,
+        "peak_old": 404918,
+        "peak_new": 320442,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 10,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.021756783000000723,
+        "new": 0.020293293000008816,
+        "query_old": 0.00014458200007538835,
+        "query_new": 0.0001860779999560691,
+        "peak_old": 102784,
+        "peak_new": 146272,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_cross",
+    "seed": 3201,
+    "prep": 0.017598321999912514,
+    "rows": [
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.013687866000054782,
+        "new": 0.01273692300003404,
+        "query_old": 0.004037067000012939,
+        "query_new": 0.0027187770000409728,
+        "peak_old": 1012112,
+        "peak_new": 1018400,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.019768169000030866,
+        "new": 0.01645652499996686,
+        "query_old": 0.0038959019999538214,
+        "query_new": 0.0026013540000349167,
+        "peak_old": 950488,
+        "peak_new": 945752,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.030268189000025814,
+        "new": 0.03011536700000761,
+        "query_old": 0.004877314999930604,
+        "query_new": 0.003757676999953219,
+        "peak_old": 1241111,
+        "peak_new": 1447583,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.06009436699991966,
+        "new": 0.056973559999960344,
+        "query_old": 0.0027530950000027588,
+        "query_new": 0.001964225000051556,
+        "peak_old": 1091012,
+        "peak_new": 956844,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.013025098000071011,
+        "new": 0.012562205999984144,
+        "query_old": 0.0026369680000470908,
+        "query_new": 0.0019561880000082965,
+        "peak_old": 1139543,
+        "peak_new": 1137847,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.018971313000065493,
+        "new": 0.016737545000069076,
+        "query_old": 0.004719262999969942,
+        "query_new": 0.002626773999963916,
+        "peak_old": 1239701,
+        "peak_new": 1120487,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03157605900003091,
+        "new": 0.025089115000014317,
+        "query_old": 0.004650303000062195,
+        "query_new": 0.001841466999962904,
+        "peak_old": 1286340,
+        "peak_new": 1111279,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.06914302699999553,
+        "new": 0.06121864700003243,
+        "query_old": 0.00591249899991908,
+        "query_new": 0.00321720700003425,
+        "peak_old": 1533200,
+        "peak_new": 1273227,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_cross",
+    "seed": 3202,
+    "prep": 0.01619797099999687,
+    "rows": [
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.015193290000070192,
+        "new": 0.012220937999927628,
+        "query_old": 0.0031546899999739253,
+        "query_new": 0.002013679000015145,
+        "peak_old": 1012112,
+        "peak_new": 1018304,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.01990663300000506,
+        "new": 0.01546047700003328,
+        "query_old": 0.004499004999956924,
+        "query_new": 0.002870763000032639,
+        "peak_old": 1368592,
+        "peak_new": 1137684,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03315798899996025,
+        "new": 0.026986797999938972,
+        "query_old": 0.0038604070000474167,
+        "query_new": 0.0020193489999655867,
+        "peak_old": 863544,
+        "peak_new": 859496,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.07291257099996074,
+        "new": 0.06197524600008819,
+        "query_old": 0.006458447999989403,
+        "query_new": 0.0024026180000191744,
+        "peak_old": 1272656,
+        "peak_new": 1120084,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.0170499439999503,
+        "new": 0.015340025999989848,
+        "query_old": 0.0032968479999908595,
+        "query_new": 0.002094609999971908,
+        "peak_old": 1012440,
+        "peak_new": 1007288,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.02366054999993139,
+        "new": 0.01981292100003884,
+        "query_old": 0.005672436999930142,
+        "query_new": 0.004077764000044226,
+        "peak_old": 1307524,
+        "peak_new": 1225736,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03359640700000455,
+        "new": 0.030191181999953187,
+        "query_old": 0.003808662999972512,
+        "query_new": 0.002185104000091087,
+        "peak_old": 863872,
+        "peak_new": 859872,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.0657834119999734,
+        "new": 0.05746812300003512,
+        "query_old": 0.0035706189999018534,
+        "query_new": 0.001775559000066096,
+        "peak_old": 802000,
+        "peak_new": 799488,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 3201,
+    "prep": 0.016287451999914992,
+    "rows": [
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.01713031700001011,
+        "new": 0.014918177999902582,
+        "query_old": 0.004070489000014277,
+        "query_new": 0.002673630999993293,
+        "peak_old": 972862,
+        "peak_new": 975494,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.02001995299997361,
+        "new": 0.018699470000001384,
+        "query_old": 0.0046148459999812985,
+        "query_new": 0.0031970819999287414,
+        "peak_old": 774496,
+        "peak_new": 843254,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.03334521199997198,
+        "new": 0.03223674100001972,
+        "query_old": 0.004568742999936148,
+        "query_new": 0.0029309119998970345,
+        "peak_old": 528776,
+        "peak_new": 597070,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.02050396099991758,
+        "new": 0.015983067999968625,
+        "query_old": 0.006012811999994483,
+        "query_new": 0.003413647000002129,
+        "peak_old": 1065314,
+        "peak_new": 970102,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.02328000299996802,
+        "new": 0.020097540999927332,
+        "query_old": 0.0059912839999469725,
+        "query_new": 0.0033652160000201548,
+        "peak_old": 946264,
+        "peak_new": 840102,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.03743605999989086,
+        "new": 0.03603515800000423,
+        "query_old": 0.006969475999994756,
+        "query_new": 0.003538360999982615,
+        "peak_old": 642994,
+        "peak_new": 597078,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 3202,
+    "prep": 0.01954135400001178,
+    "rows": [
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.020677938000062568,
+        "new": 0.01723005799999555,
+        "query_old": 0.007282976000055896,
+        "query_new": 0.0031674680000151056,
+        "peak_old": 1077820,
+        "peak_new": 980884,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.025812157000018487,
+        "new": 0.021933832999934566,
+        "query_old": 0.006103044000042246,
+        "query_new": 0.003773905000002742,
+        "peak_old": 934204,
+        "peak_new": 848020,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.039542515000107414,
+        "new": 0.034153428999957214,
+        "query_old": 0.0064679470000328365,
+        "query_new": 0.0031615760000249793,
+        "peak_old": 678420,
+        "peak_new": 608868,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.019150145000025987,
+        "new": 0.01429660300004798,
+        "query_old": 0.0054379659999312935,
+        "query_new": 0.0024677779999819904,
+        "peak_old": 910032,
+        "peak_new": 908432,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.02252855200003978,
+        "new": 0.02108299100007116,
+        "query_old": 0.004329849999976432,
+        "query_new": 0.002024438000034934,
+        "peak_old": 849204,
+        "peak_new": 850292,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.04687059599996246,
+        "new": 0.03823143399995388,
+        "query_old": 0.011883846999921843,
+        "query_new": 0.007458546999941973,
+        "peak_old": 707128,
+        "peak_new": 602172,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 3201,
+    "prep": 0.03141992299993035,
+    "rows": [
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.027451127000063025,
+        "new": 0.02473757799998566,
+        "query_old": 0.006402256000001216,
+        "query_new": 0.0030140339999888965,
+        "peak_old": 1134992,
+        "peak_new": 1084672,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.03679117400008636,
+        "new": 0.03224425600001268,
+        "query_old": 0.007056840000018383,
+        "query_new": 0.004929121999907693,
+        "peak_old": 1127512,
+        "peak_new": 1120800,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03626577399995767,
+        "new": 0.03726817100005064,
+        "query_old": 0.005433919999973114,
+        "query_new": 0.0038554579999754424,
+        "peak_old": 1217712,
+        "peak_new": 1423384,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.06817271600004915,
+        "new": 0.06376576900004238,
+        "query_old": 0.005300738999949317,
+        "query_new": 0.004414255999904526,
+        "peak_old": 1381940,
+        "peak_new": 1909040,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.013883452000072793,
+        "new": 0.011319134000018494,
+        "query_old": 0.003276429000038661,
+        "query_new": 0.0017767419999472622,
+        "peak_old": 1012112,
+        "peak_new": 1018064,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.018979327000010926,
+        "new": 0.0176219579999497,
+        "query_old": 0.0038249089999453645,
+        "query_new": 0.0025669699999752993,
+        "peak_old": 1110072,
+        "peak_new": 1117456,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.030731845999980578,
+        "new": 0.028109147000009216,
+        "query_old": 0.0036825040000394438,
+        "query_new": 0.0017308640000237574,
+        "peak_old": 863768,
+        "peak_new": 859768,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3201,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.07223738699997284,
+        "new": 0.06321186799993939,
+        "query_old": 0.0043000089999623015,
+        "query_new": 0.0018028010000534778,
+        "peak_old": 802224,
+        "peak_new": 799760,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 3202,
+    "prep": 0.02016873000002306,
+    "rows": [
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.01861416899998858,
+        "new": 0.014479732000040713,
+        "query_old": 0.004897896999978002,
+        "query_new": 0.0023240419999410733,
+        "peak_old": 1262819,
+        "peak_new": 1128977,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.021653535000041302,
+        "new": 0.01799761999996008,
+        "query_old": 0.003899596999985988,
+        "query_new": 0.001957033000053343,
+        "peak_old": 950432,
+        "peak_new": 945616,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03716855300001498,
+        "new": 0.03440537700009827,
+        "query_old": 0.004996594999965964,
+        "query_new": 0.004233773999999357,
+        "peak_old": 1241729,
+        "peak_new": 1447081,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.06891785899995284,
+        "new": 0.05782192700007727,
+        "query_old": 0.0043560289999504676,
+        "query_new": 0.0024184610000475004,
+        "peak_old": 1091012,
+        "peak_new": 958668,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 240,
+        "query_rows": 244,
+        "laws": 2,
+        "old": 0.013880422999932307,
+        "new": 0.014918124000018906,
+        "query_old": 0.002558684999939942,
+        "query_new": 0.0018072220000249217,
+        "peak_old": 1137537,
+        "peak_new": 1135889,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 240,
+        "query_rows": 228,
+        "laws": 2,
+        "old": 0.021350126000015734,
+        "new": 0.019158276999974078,
+        "query_old": 0.004936566000083076,
+        "query_new": 0.0031101499999977023,
+        "peak_old": 1237555,
+        "peak_new": 1240795,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 240,
+        "query_rows": 196,
+        "laws": 2,
+        "old": 0.03188266500001191,
+        "new": 0.02634865200002423,
+        "query_old": 0.003562062000014521,
+        "query_new": 0.0015052709999281433,
+        "peak_old": 863544,
+        "peak_new": 859496,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3202,
+        "labels": 128,
+        "dimension": 240,
+        "query_rows": 132,
+        "laws": 2,
+        "old": 0.0666748019999659,
+        "new": 0.0576565290000417,
+        "query_old": 0.003948610999941593,
+        "query_new": 0.002093041999955858,
+        "peak_old": 802272,
+        "peak_new": 799760,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_cross",
+    "seed": 3201,
+    "prep": 0.0189225730000544,
+    "rows": [
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.0214952749998929,
+        "new": 0.018901117000041268,
+        "query_old": 0.006522383000060472,
+        "query_new": 0.005800217999990309,
+        "peak_old": 1126192,
+        "peak_new": 1121232,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.028767277000042668,
+        "new": 0.02253603999997722,
+        "query_old": 0.008260608000000502,
+        "query_new": 0.004480793000084304,
+        "peak_old": 987776,
+        "peak_new": 861856,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.039945742999975664,
+        "new": 0.035377766000010524,
+        "query_old": 0.006753578000029847,
+        "query_new": 0.004153536999979224,
+        "peak_old": 520824,
+        "peak_new": 520456,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.023871405999898343,
+        "new": 0.02034231200002523,
+        "query_old": 0.007493468000006942,
+        "query_new": 0.004403531999969346,
+        "peak_old": 1185728,
+        "peak_new": 1061008,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.02435078100006649,
+        "new": 0.020928820999984055,
+        "query_old": 0.0052344950000815516,
+        "query_new": 0.003973398999960409,
+        "peak_old": 766544,
+        "peak_new": 765408,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3201,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.0360200770001029,
+        "new": 0.033676119999995535,
+        "query_old": 0.005082162000007884,
+        "query_new": 0.0038359850000233564,
+        "peak_old": 520824,
+        "peak_new": 520456,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_cross",
+    "seed": 3202,
+    "prep": 0.016764654999974482,
+    "rows": [
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.01911758300002475,
+        "new": 0.01413049100005992,
+        "query_old": 0.005502391000050011,
+        "query_new": 0.002068130999987261,
+        "peak_old": 964592,
+        "peak_new": 940312,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.023891592000040873,
+        "new": 0.01939587100002882,
+        "query_old": 0.005091892999985248,
+        "query_new": 0.0021952629999759665,
+        "peak_old": 833520,
+        "peak_new": 811880,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.03990435299999717,
+        "new": 0.03305075299999771,
+        "query_old": 0.0057286400000293725,
+        "query_new": 0.002933099000074435,
+        "peak_old": 589944,
+        "peak_new": 572840,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 16,
+        "dimension": 560,
+        "query_rows": 94,
+        "laws": 2,
+        "old": 0.020618995999939216,
+        "new": 0.015961046999905193,
+        "query_old": 0.004615105000084441,
+        "query_new": 0.0025441120000095907,
+        "peak_old": 910256,
+        "peak_new": 908704,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 32,
+        "dimension": 560,
+        "query_rows": 78,
+        "laws": 2,
+        "old": 0.022807210999985728,
+        "new": 0.018536886999982016,
+        "query_old": 0.00558895599999687,
+        "query_new": 0.0027148140000008425,
+        "peak_old": 834640,
+        "peak_new": 812160,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3202,
+        "labels": 64,
+        "dimension": 560,
+        "query_rows": 46,
+        "laws": 2,
+        "old": 0.03679149699996742,
+        "new": 0.03106146599998283,
+        "query_old": 0.005117416999951274,
+        "query_new": 0.0027198410000437434,
+        "peak_old": 589944,
+        "peak_new": 572840,
+        "maxdiff": 0.0,
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "name": "star98_math",
+  "seed": 28102,
+  "chronological": false,
+  "grouped": false,
+  "source": [
+    true,
+    true
+  ],
+  "prep_seconds": 0.018197911000015665,
+  "rows": [
+    {
+      "name": "star98_math",
+      "seed": 28102,
+      "task": 0,
+      "labels": 16,
+      "n_train": 16,
+      "n_test": 48,
+      "dev10": {
+        "nrmse": null,
+        "seconds": 0.0020561429998906533,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "compiled": {
+        "nrmse": null,
+        "seconds": 0.0014978500000779604,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "guarded": {
+        "nrmse": 0.6741483813373431,
+        "seconds": 0.0019167820000802749,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ]
+      },
+      "max_abs_diff": 0.0,
+      "nonfinite_rows": {
+        "dev10": 1,
+        "compiled": 1,
+        "guarded": 0
+      }
+    },
+    {
+      "name": "star98_math",
+      "seed": 28102,
+      "task": 0,
+      "labels": 32,
+      "n_train": 32,
+      "n_test": 33,
+      "dev10": {
+        "nrmse": 0.7478316858150134,
+        "seconds": 0.001760776999844893,
+        "route": "raw",
+        "config": [
+          0.1,
+          null
+        ]
+      },
+      "compiled": {
+        "nrmse": 0.7478316858150134,
+        "seconds": 0.0012233260001721646,
+        "route": "raw",
+        "config": [
+          0.1,
+          null
+        ]
+      },
+      "guarded": {
+        "nrmse": 0.7478316858150134,
+        "seconds": 0.001135734000172306,
+        "route": "raw",
+        "config": [
+          0.1,
+          null
+        ]
+      },
+      "max_abs_diff": 0.0,
+      "nonfinite_rows": {
+        "dev10": 0,
+        "compiled": 0,
+        "guarded": 0
+      }
+    },
+    {
+      "name": "star98_math",
+      "seed": 28102,
+      "task": 1,
+      "labels": 16,
+      "n_train": 16,
+      "n_test": 47,
+      "compiled": {
+        "nrmse": null,
+        "seconds": 0.0014625969999997324,
+        "route": "prior",
+        "config": [
+          0.1,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "guarded": {
+        "nrmse": 0.5099101922002152,
+        "seconds": 0.0016895690000637842,
+        "route": "prior",
+        "config": [
+          0.1,
+          1.0
+        ]
+      },
+      "dev10": {
+        "nrmse": null,
+        "seconds": 0.002085467000142671,
+        "route": "prior",
+        "config": [
+          0.1,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "max_abs_diff": 0.0,
+      "nonfinite_rows": {
+        "dev10": 1,
+        "compiled": 1,
+        "guarded": 0
+      }
+    },
+    {
+      "name": "star98_math",
+      "seed": 28102,
+      "task": 1,
+      "labels": 32,
+      "n_train": 32,
+      "n_test": 33,
+      "guarded": {
+        "nrmse": 0.6190864274393483,
+        "seconds": 0.001703690999875107,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ]
+      },
+      "compiled": {
+        "nrmse": null,
+        "seconds": 0.0016733449999719596,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "dev10": {
+        "nrmse": null,
+        "seconds": 0.001960549000159517,
+        "route": "prior",
+        "config": [
+          1.0,
+          1.0
+        ],
+        "nonfinite_prediction": true
+      },
+      "max_abs_diff": 0.0,
+      "nonfinite_rows": {
+        "dev10": 1,
+        "compiled": 1,
+        "guarded": 0
+      }
+    }
+  ]
+}

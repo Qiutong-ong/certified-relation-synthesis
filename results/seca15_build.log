@@ -1,0 +1,15 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/crs_dev7/CRS
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: certified-relation-synthesis
+  Building wheel for certified-relation-synthesis (pyproject.toml): started
+  Building wheel for certified-relation-synthesis (pyproject.toml): finished with status 'done'
+  Created wheel for certified-relation-synthesis: filename=certified_relation_synthesis-0.8.1.dev7+seca.15-py3-none-any.whl size=303625 sha256=c74ba3160a57df5235018aaf1e606633db5911dacf4a811dc820c3dc34e7332f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-s4f3tn23/wheels/e5/8d/f5/848e427b734b34cf106ea0c9c507b2fb7d30c45ae8792fb915
+Successfully built certified-relation-synthesis
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /tmp/crs15_wheel/certified_relation_synthesis-0.8.1.dev7+seca.15-py3-none-any.whl
+Installing collected packages: certified-relation-synthesis
+Successfully installed certified-relation-synthesis-0.8.1.dev7+seca.15
+(((0, 1), 1), ((1, 0), 1))

@@ -1,0 +1,3359 @@
+[
+  {
+    "name": "diabetes",
+    "kind": "same_target",
+    "seed": 1901,
+    "sizes": [
+      132,
+      44,
+      45,
+      88,
+      66,
+      67
+    ],
+    "source_seconds": 0.01581633299974783,
+    "source_accepted": true,
+    "stored_nodes": 5,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.7144855644070158,
+        "times": [
+          0.0005867279996891739,
+          0.00048571099978289567,
+          0.00077582700032508
+        ],
+        "complexity": 68,
+        "validation": null,
+        "seconds": 0.0005867279996891739
+      },
+      "innovation": {
+        "nrmse": 0.7237678372676707,
+        "times": [
+          0.002112156999828585,
+          0.0020264430004317546,
+          0.0023237139994307654
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 5,
+        "complexity": 10,
+        "validation": 0.7216160882705669,
+        "seconds": 0.002112156999828585
+      },
+      "stable": {
+        "nrmse": 0.7724455971749377,
+        "times": [
+          0.009151856999778829,
+          0.009140844000285142,
+          0.008529130000169971
+        ],
+        "complexity": 20,
+        "validation": 0.7427392502372475,
+        "seconds": 0.009140844000285142
+      },
+      "innovation_direct": {
+        "nrmse": 0.7237678372676707,
+        "times": [
+          0.0018092239997713477,
+          0.0022701219995724387,
+          0.0013672900004166877
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 5,
+        "complexity": 10,
+        "validation": 0.7216160882705669,
+        "seconds": 0.0018092239997713477
+      },
+      "ridge_raw": {
+        "nrmse": 0.7237678372676707,
+        "times": [
+          8.401499962928938e-05,
+          0.00010369800020271214,
+          0.0002130109996869578
+        ],
+        "complexity": 10,
+        "validation": null,
+        "seconds": 0.00010369800020271214
+      },
+      "pooled_stable": {
+        "nrmse": 0.7153078807430644,
+        "times": [
+          0.16362342100001115,
+          0.12185919399962586,
+          0.14714948399978311
+        ],
+        "complexity": 756,
+        "validation": 0.636600838099938,
+        "seconds": 0.14714948399978311
+      },
+      "warm_no_expand": {
+        "nrmse": 0.7359594556072472,
+        "times": [
+          0.0024298950002048514,
+          0.0023412909995386144,
+          0.0022819189998699585
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 65,
+        "validation": 0.7437150472055098,
+        "complexity": 14,
+        "seconds": 0.0023412909995386144
+      },
+      "history_calibration": {
+        "nrmse": 0.8242650297337011,
+        "times": [
+          0.0005496419998962665,
+          0.00014723200001753867,
+          0.0001736430003802525
+        ],
+        "seconds": 0.0001736430003802525
+      },
+      "empty": {
+        "nrmse": 0.7718165017615723,
+        "times": [
+          0.00796168399938324,
+          0.003350131999468431,
+          0.003799895000156539
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 80,
+        "validation": 0.7243946710550576,
+        "complexity": 9,
+        "seconds": 0.003799895000156539
+      },
+      "warm": {
+        "nrmse": 0.7500918915117257,
+        "times": [
+          0.010708984000302735,
+          0.007097732000147516,
+          0.009454904999984137
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 2,
+        "candidate_evaluations": 178,
+        "validation": 0.7397685147709145,
+        "complexity": 26,
+        "seconds": 0.009454904999984137
+      }
+    }
+  },
+  {
+    "name": "diabetes",
+    "kind": "same_target",
+    "seed": 1902,
+    "sizes": [
+      132,
+      44,
+      45,
+      88,
+      66,
+      67
+    ],
+    "source_seconds": 0.015345427000283962,
+    "source_accepted": true,
+    "stored_nodes": 3,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.7825501705032587,
+        "times": [
+          0.0018978529997184523,
+          0.001428386000043247,
+          0.001327631999629375
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 3,
+        "complexity": 10,
+        "validation": 0.8173810829500655,
+        "seconds": 0.001428386000043247
+      },
+      "pooled_stable": {
+        "nrmse": 0.7819271871451611,
+        "times": [
+          0.13695923400064203,
+          0.13212576300065848,
+          0.12718552600017574
+        ],
+        "complexity": 744,
+        "validation": 0.6990763468486335,
+        "seconds": 0.13212576300065848
+      },
+      "warm": {
+        "nrmse": 0.8591478366987594,
+        "times": [
+          0.009046904000570066,
+          0.01234242499958782,
+          0.01069150199964497
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 4,
+        "candidate_evaluations": 206,
+        "validation": 0.9164874314712176,
+        "complexity": 47,
+        "seconds": 0.01069150199964497
+      },
+      "empty": {
+        "nrmse": 0.8591478366987594,
+        "times": [
+          0.011568701999749464,
+          0.01131583100050193,
+          0.008135410999784654
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 4,
+        "candidate_evaluations": 182,
+        "validation": 0.9164874314712175,
+        "complexity": 43,
+        "seconds": 0.01131583100050193
+      },
+      "history_calibration": {
+        "nrmse": 0.7426341506679202,
+        "times": [
+          0.00020030200084875105,
+          0.00013678699997399235,
+          0.00010739199933595955
+        ],
+        "seconds": 0.00013678699997399235
+      },
+      "ridge_raw": {
+        "nrmse": 0.7825501705032587,
+        "times": [
+          0.00011317099961161148,
+          0.00010232200020254822,
+          0.00011702900064847199
+        ],
+        "complexity": 10,
+        "validation": null,
+        "seconds": 0.00011317099961161148
+      },
+      "stable": {
+        "nrmse": 0.8276748501557811,
+        "times": [
+          0.008779703000072914,
+          0.01173889399979089,
+          0.008402187999308808
+        ],
+        "complexity": 60,
+        "validation": 0.8069513354718573,
+        "seconds": 0.008779703000072914
+      },
+      "innovation_direct": {
+        "nrmse": 0.7825501705032587,
+        "times": [
+          0.0011040279996450408,
+          0.001518920000307844,
+          0.0014850560000922997
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 3,
+        "complexity": 10,
+        "validation": 0.8173810829500655,
+        "seconds": 0.0014850560000922997
+      },
+      "warm_no_expand": {
+        "nrmse": 0.8490623548951726,
+        "times": [
+          0.0015642620001017349,
+          0.0023020419994281838,
+          0.0016976880006041029
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 55,
+        "validation": 0.8816937326115213,
+        "complexity": 8,
+        "seconds": 0.0016976880006041029
+      },
+      "joint_ridge": {
+        "nrmse": 0.7828096443791843,
+        "times": [
+          0.0002786470004139119,
+          0.00028675099929387216,
+          0.0003152959998260485
+        ],
+        "complexity": 39,
+        "validation": null,
+        "seconds": 0.00028675099929387216
+      }
+    }
+  },
+  {
+    "name": "diabetes",
+    "kind": "same_target",
+    "seed": 1903,
+    "sizes": [
+      132,
+      44,
+      45,
+      88,
+      66,
+      67
+    ],
+    "source_seconds": 0.015747186000226066,
+    "source_accepted": true,
+    "stored_nodes": 14,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.6942310949273233,
+        "times": [
+          0.00021978199947625399,
+          0.00011078600073233247,
+          0.000163290000273264
+        ],
+        "complexity": 10,
+        "validation": null,
+        "seconds": 0.000163290000273264
+      },
+      "pooled_stable": {
+        "nrmse": 0.7044226852923369,
+        "times": [
+          0.13038183900061995,
+          0.14943089700045675,
+          0.14523834200008423
+        ],
+        "complexity": 184,
+        "validation": 0.7595217672160225,
+        "seconds": 0.14523834200008423
+      },
+      "innovation": {
+        "nrmse": 0.691007196851482,
+        "times": [
+          0.004131388000132574,
+          0.00273392600047373,
+          0.0027961750001850305
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 14,
+        "complexity": 183,
+        "validation": 0.8116937858103825,
+        "seconds": 0.0027961750001850305
+      },
+      "joint_ridge": {
+        "nrmse": 0.7312489931693554,
+        "times": [
+          0.0009014099996420555,
+          0.0007160920004025684,
+          0.0006785469995520543
+        ],
+        "complexity": 183,
+        "validation": null,
+        "seconds": 0.0007160920004025684
+      },
+      "warm": {
+        "nrmse": 0.6572274058613125,
+        "times": [
+          0.012241509999512346,
+          0.011291392999737582,
+          0.013311246999364812
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 294,
+        "validation": 0.8246197322114116,
+        "complexity": 62,
+        "seconds": 0.012241509999512346
+      },
+      "history_calibration": {
+        "nrmse": 0.72498805737338,
+        "times": [
+          0.0003861149998556357,
+          0.0004470269996090792,
+          0.0007903590003479621
+        ],
+        "seconds": 0.0004470269996090792
+      },
+      "warm_no_expand": {
+        "nrmse": 0.6572274058613125,
+        "times": [
+          0.0030185700006768457,
+          0.0035731489997488097,
+          0.003957042999900295
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 164,
+        "validation": 0.8246197322114116,
+        "complexity": 62,
+        "seconds": 0.0035731489997488097
+      },
+      "stable": {
+        "nrmse": 0.6941247087049538,
+        "times": [
+          0.00885060699965834,
+          0.009953203000804933,
+          0.007471592000001692
+        ],
+        "complexity": 21,
+        "validation": 0.7902895473597799,
+        "seconds": 0.00885060699965834
+      },
+      "innovation_direct": {
+        "nrmse": 0.691007196851482,
+        "times": [
+          0.007576891999633517,
+          0.003054810000321595,
+          0.003941812999983085
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 14,
+        "complexity": 183,
+        "validation": 0.8116937858103825,
+        "seconds": 0.003941812999983085
+      },
+      "empty": {
+        "nrmse": 0.696771364217278,
+        "times": [
+          0.002203576000283647,
+          0.002183951999541023,
+          0.0020486880002863472
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 37,
+        "validation": 0.8011253262290571,
+        "complexity": 2,
+        "seconds": 0.002183951999541023
+      }
+    }
+  },
+  {
+    "name": "fair",
+    "kind": "same_target",
+    "seed": 1901,
+    "sizes": [
+      1909,
+      637,
+      637,
+      1273,
+      955,
+      955
+    ],
+    "source_seconds": 0.3250581570000577,
+    "source_accepted": true,
+    "stored_nodes": 13,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.9771600934353026,
+        "times": [
+          0.002680562000023201,
+          0.004137343999900622,
+          0.0026270870002917945
+        ],
+        "complexity": 266,
+        "validation": null,
+        "seconds": 0.002680562000023201
+      },
+      "innovation": {
+        "nrmse": 0.9798181012508471,
+        "times": [
+          0.006856190000689821,
+          0.0077025709997542435,
+          0.00780383800065465
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 13,
+        "complexity": 266,
+        "validation": 1.1101152160012204,
+        "seconds": 0.0077025709997542435
+      },
+      "stable": {
+        "nrmse": 0.9757554249279622,
+        "times": [
+          0.2300914779998493,
+          0.22973866400025145,
+          0.18936216499969305
+        ],
+        "complexity": 189,
+        "validation": 1.1080147051711884,
+        "seconds": 0.22973866400025145
+      },
+      "innovation_direct": {
+        "nrmse": 0.9798181012508471,
+        "times": [
+          0.007218909000584972,
+          0.010527786000238848,
+          0.011341856999933952
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 13,
+        "complexity": 266,
+        "validation": 1.1101152160012204,
+        "seconds": 0.010527786000238848
+      },
+      "ridge_raw": {
+        "nrmse": 0.9822345334731446,
+        "times": [
+          0.00031063499955052976,
+          0.00027397200028644875,
+          0.0006584420007129665
+        ],
+        "complexity": 8,
+        "validation": null,
+        "seconds": 0.00031063499955052976
+      },
+      "pooled_stable": {
+        "nrmse": 0.9780948587399374,
+        "times": [
+          0.4974641629996768,
+          0.5049561860005269,
+          0.44780560299932404
+        ],
+        "complexity": 81,
+        "validation": 0.8897429246390307,
+        "seconds": 0.4974641629996768
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9791245175723354,
+        "times": [
+          0.005951563999587961,
+          0.00873881600000459,
+          0.004932384000312595
+        ],
+        "route": "proposal",
+        "inherited": 2,
+        "generated": 0,
+        "candidate_evaluations": 78,
+        "validation": 1.1102630427298632,
+        "complexity": 29,
+        "seconds": 0.005951563999587961
+      },
+      "history_calibration": {
+        "nrmse": 0.9808571180786306,
+        "times": [
+          0.0006763269993825816,
+          0.0010897140000452055,
+          0.0007578019994980423
+        ],
+        "seconds": 0.0007578019994980423
+      },
+      "empty": {
+        "nrmse": 0.9825140146905397,
+        "times": [
+          0.007423134999953618,
+          0.008906248999664967,
+          0.006236060999981419
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 48,
+        "validation": 1.116379439985098,
+        "complexity": 13,
+        "seconds": 0.007423134999953618
+      },
+      "warm": {
+        "nrmse": 0.9791245175723354,
+        "times": [
+          0.010267061999911675,
+          0.01391563600009249,
+          0.01149671999974089
+        ],
+        "route": "proposal",
+        "inherited": 2,
+        "generated": 0,
+        "candidate_evaluations": 100,
+        "validation": 1.1102630427298632,
+        "complexity": 29,
+        "seconds": 0.01149671999974089
+      }
+    }
+  },
+  {
+    "name": "fair",
+    "kind": "same_target",
+    "seed": 1902,
+    "sizes": [
+      1909,
+      637,
+      637,
+      1273,
+      955,
+      955
+    ],
+    "source_seconds": 0.20546252199983428,
+    "source_accepted": true,
+    "stored_nodes": 48,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.9804672612988433,
+        "times": [
+          0.019735048999791616,
+          0.020853590999649896,
+          0.02394765400003962
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 48,
+        "complexity": 8,
+        "validation": 0.7488849003996524,
+        "seconds": 0.020853590999649896
+      },
+      "pooled_stable": {
+        "nrmse": 0.9756832764724334,
+        "times": [
+          0.3457801679996919,
+          0.29532079299951874,
+          0.4548754870002085
+        ],
+        "complexity": 172,
+        "validation": 0.8342666780541926,
+        "seconds": 0.3457801679996919
+      },
+      "warm": {
+        "nrmse": 0.9924868220869485,
+        "times": [
+          0.04660692299967195,
+          0.04307818400047836,
+          0.03817924299983133
+        ],
+        "route": "proposal",
+        "inherited": 6,
+        "generated": 1,
+        "candidate_evaluations": 530,
+        "validation": 0.7632209246844337,
+        "complexity": 118,
+        "seconds": 0.04307818400047836
+      },
+      "empty": {
+        "nrmse": 0.9840603352284241,
+        "times": [
+          0.01628280699969764,
+          0.021189824999964912,
+          0.020961188999535807
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 3,
+        "candidate_evaluations": 129,
+        "validation": 0.75041579504309,
+        "complexity": 36,
+        "seconds": 0.020961188999535807
+      },
+      "history_calibration": {
+        "nrmse": 0.971505258653131,
+        "times": [
+          0.0075076240000271355,
+          0.0056811539998307126,
+          0.004842008999730751
+        ],
+        "seconds": 0.0056811539998307126
+      },
+      "ridge_raw": {
+        "nrmse": 0.9804672612988433,
+        "times": [
+          0.0005786659994555521,
+          0.00030219600012060255,
+          0.000755287000174576
+        ],
+        "complexity": 8,
+        "validation": null,
+        "seconds": 0.0005786659994555521
+      },
+      "stable": {
+        "nrmse": 0.9745841801731566,
+        "times": [
+          0.15442618899942318,
+          0.1639882649997162,
+          0.23520405599992955
+        ],
+        "complexity": 56,
+        "validation": 0.7460197209776627,
+        "seconds": 0.1639882649997162
+      },
+      "innovation_direct": {
+        "nrmse": 0.9804672612988433,
+        "times": [
+          0.020337205000032554,
+          0.027608131999841135,
+          0.01717840499986778
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 48,
+        "complexity": 8,
+        "validation": 0.7488849003996524,
+        "seconds": 0.020337205000032554
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9792027949844414,
+        "times": [
+          0.018793741000081354,
+          0.015236958999594208,
+          0.01796370499960176
+        ],
+        "route": "proposal",
+        "inherited": 6,
+        "generated": 0,
+        "candidate_evaluations": 371,
+        "validation": 0.758352707676337,
+        "complexity": 85,
+        "seconds": 0.01796370499960176
+      },
+      "joint_ridge": {
+        "nrmse": 1.0005012821113257,
+        "times": [
+          0.007712485000411107,
+          0.011654255999928864,
+          0.018312082999727863
+        ],
+        "complexity": 714,
+        "validation": null,
+        "seconds": 0.011654255999928864
+      }
+    }
+  },
+  {
+    "name": "fair",
+    "kind": "same_target",
+    "seed": 1903,
+    "sizes": [
+      1909,
+      637,
+      637,
+      1273,
+      955,
+      955
+    ],
+    "source_seconds": 0.21988776800026244,
+    "source_accepted": true,
+    "stored_nodes": 21,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.9787915346218584,
+        "times": [
+          0.0006591310002477258,
+          0.00036699799966299906,
+          0.0007546520000687451
+        ],
+        "complexity": 8,
+        "validation": null,
+        "seconds": 0.0006591310002477258
+      },
+      "pooled_stable": {
+        "nrmse": 0.9604199238401295,
+        "times": [
+          0.39458006199947704,
+          0.276262405000125,
+          0.29875704200003383
+        ],
+        "complexity": 202,
+        "validation": 1.1606382476087078,
+        "seconds": 0.29875704200003383
+      },
+      "innovation": {
+        "nrmse": 0.97341514412741,
+        "times": [
+          0.00622919100078434,
+          0.005539701000088826,
+          0.005567655000049854
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 21,
+        "complexity": 230,
+        "validation": 1.1335108223825696,
+        "seconds": 0.005567655000049854
+      },
+      "joint_ridge": {
+        "nrmse": 0.9778611718919921,
+        "times": [
+          0.0020169710005575325,
+          0.001912839999931748,
+          0.0016117420000227867
+        ],
+        "complexity": 230,
+        "validation": null,
+        "seconds": 0.001912839999931748
+      },
+      "warm": {
+        "nrmse": 0.9671284200810908,
+        "times": [
+          0.0408709129997078,
+          0.0339098099993862,
+          0.027100014000097872
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 3,
+        "candidate_evaluations": 334,
+        "validation": 1.1300563127492858,
+        "complexity": 68,
+        "seconds": 0.0339098099993862
+      },
+      "history_calibration": {
+        "nrmse": 0.966868782731141,
+        "times": [
+          0.0020865409996986273,
+          0.0007730260003881995,
+          0.0009319159998995019
+        ],
+        "seconds": 0.0009319159998995019
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9696270891508947,
+        "times": [
+          0.0135781089993543,
+          0.008348106999619631,
+          0.007649803000276734
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 0,
+        "candidate_evaluations": 159,
+        "validation": 1.1367557503094532,
+        "complexity": 44,
+        "seconds": 0.008348106999619631
+      },
+      "stable": {
+        "nrmse": 0.9683243374226967,
+        "times": [
+          0.17314905100010947,
+          0.15319381300014356,
+          0.15136262299984082
+        ],
+        "complexity": 76,
+        "validation": 1.1310707356113714,
+        "seconds": 0.15319381300014356
+      },
+      "innovation_direct": {
+        "nrmse": 0.97341514412741,
+        "times": [
+          0.007913213999927393,
+          0.008009977999790863,
+          0.009389961000124458
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 21,
+        "complexity": 230,
+        "validation": 1.1335108223825696,
+        "seconds": 0.008009977999790863
+      },
+      "empty": {
+        "nrmse": 0.9709861270645758,
+        "times": [
+          0.016525976999218983,
+          0.015036082000733586,
+          0.013712703999772202
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 3,
+        "candidate_evaluations": 129,
+        "validation": 1.1320043618531868,
+        "complexity": 26,
+        "seconds": 0.015036082000733586
+      }
+    }
+  },
+  {
+    "name": "engel",
+    "kind": "same_target",
+    "seed": 1901,
+    "sizes": [
+      70,
+      24,
+      23,
+      47,
+      35,
+      36
+    ],
+    "source_seconds": 0.0016394550002587494,
+    "source_accepted": true,
+    "stored_nodes": 1,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.5200628550941977,
+        "times": [
+          0.00016235299972322537,
+          0.00012536700069176732,
+          0.00013377400046010735
+        ],
+        "complexity": 6,
+        "validation": null,
+        "seconds": 0.00013377400046010735
+      },
+      "innovation": {
+        "nrmse": 0.5219987015491201,
+        "times": [
+          0.0014102899995123153,
+          0.0007459610005753348,
+          0.0009999949998018565
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 1,
+        "complexity": 1,
+        "validation": 0.42940758421596176,
+        "seconds": 0.0009999949998018565
+      },
+      "stable": {
+        "nrmse": 0.5209726970303942,
+        "times": [
+          0.0018416000002616784,
+          0.001257619000170962,
+          0.0016700899996067164
+        ],
+        "complexity": 11,
+        "validation": 0.42530775470021753,
+        "seconds": 0.0016700899996067164
+      },
+      "innovation_direct": {
+        "nrmse": 0.5219987015491201,
+        "times": [
+          0.0011712109999280074,
+          0.0007697179999013315,
+          0.001642603000618692
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 1,
+        "complexity": 1,
+        "validation": 0.42940758421596176,
+        "seconds": 0.0011712109999280074
+      },
+      "ridge_raw": {
+        "nrmse": 0.5219987015491201,
+        "times": [
+          0.00011042500045732595,
+          7.04970007063821e-05,
+          6.380000013450626e-05
+        ],
+        "complexity": 1,
+        "validation": null,
+        "seconds": 7.04970007063821e-05
+      },
+      "pooled_stable": {
+        "nrmse": 0.5474443378803469,
+        "times": [
+          0.0025922969998646295,
+          0.0020587440003509982,
+          0.0019507669994709431
+        ],
+        "complexity": 20,
+        "validation": 0.3791146672289428,
+        "seconds": 0.0020587440003509982
+      },
+      "warm_no_expand": {
+        "nrmse": 0.5219987015491203,
+        "times": [
+          0.00080527299996902,
+          0.0007228640006360365,
+          0.0010407230001874268
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 3,
+        "validation": 0.42940758421596176,
+        "complexity": 5,
+        "seconds": 0.00080527299996902
+      },
+      "history_calibration": {
+        "nrmse": 0.5181176569761683,
+        "times": [
+          8.440399960818468e-05,
+          7.091400038916618e-05,
+          6.732300062139984e-05
+        ],
+        "seconds": 7.091400038916618e-05
+      },
+      "empty": {
+        "nrmse": 0.5219987015491201,
+        "times": [
+          0.0013573050000559306,
+          0.0012288309999348712,
+          0.0013826599997628364
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 4,
+        "validation": 0.42940758421596176,
+        "complexity": 1,
+        "seconds": 0.0013573050000559306
+      },
+      "warm": {
+        "nrmse": 0.5219987015491203,
+        "times": [
+          0.0012019319992759847,
+          0.00241400600043562,
+          0.0012552099997265032
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 6,
+        "validation": 0.42940758421596176,
+        "complexity": 5,
+        "seconds": 0.0012552099997265032
+      }
+    }
+  },
+  {
+    "name": "engel",
+    "kind": "same_target",
+    "seed": 1902,
+    "sizes": [
+      70,
+      24,
+      23,
+      47,
+      35,
+      36
+    ],
+    "source_seconds": 0.002697118000469345,
+    "source_accepted": true,
+    "stored_nodes": 2,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.5072908872958466,
+        "times": [
+          0.0009950209996532067,
+          0.0008421479997196002,
+          0.0010584510000626324
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 2,
+        "complexity": 1,
+        "validation": 0.1908012188172233,
+        "seconds": 0.0009950209996532067
+      },
+      "pooled_stable": {
+        "nrmse": 0.5074780714302226,
+        "times": [
+          0.0018990329999724054,
+          0.0015760419992147945,
+          0.0008919789997889893
+        ],
+        "complexity": 5,
+        "validation": 0.2611874220956801,
+        "seconds": 0.0015760419992147945
+      },
+      "warm": {
+        "nrmse": 0.5242228050547929,
+        "times": [
+          0.002980860999741708,
+          0.002138525999725971,
+          0.002007571999456559
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 1,
+        "candidate_evaluations": 16,
+        "validation": 0.1769820126125422,
+        "complexity": 16,
+        "seconds": 0.002138525999725971
+      },
+      "empty": {
+        "nrmse": 0.5242228050547929,
+        "times": [
+          0.002399451999735902,
+          0.0018545069997344399,
+          0.0017535279994262964
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 10,
+        "validation": 0.17698201261254218,
+        "complexity": 8,
+        "seconds": 0.0018545069997344399
+      },
+      "history_calibration": {
+        "nrmse": 0.5077513593241374,
+        "times": [
+          7.817599998816149e-05,
+          7.577500036859419e-05,
+          7.72260000303504e-05
+        ],
+        "seconds": 7.72260000303504e-05
+      },
+      "ridge_raw": {
+        "nrmse": 0.5072908872958466,
+        "times": [
+          7.099100002960768e-05,
+          0.0003508140007397742,
+          7.25859999874956e-05
+        ],
+        "complexity": 1,
+        "validation": null,
+        "seconds": 7.25859999874956e-05
+      },
+      "stable": {
+        "nrmse": 0.5224917033473767,
+        "times": [
+          0.0013029109995841281,
+          0.0012652630002776277,
+          0.0011192239999218145
+        ],
+        "complexity": 12,
+        "validation": 0.17848113353347383,
+        "seconds": 0.0012652630002776277
+      },
+      "innovation_direct": {
+        "nrmse": 0.5072908872958466,
+        "times": [
+          0.0021753240007456043,
+          0.0008829470007185591,
+          0.0008646510004837182
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 2,
+        "complexity": 1,
+        "validation": 0.1908012188172233,
+        "seconds": 0.0008829470007185591
+      },
+      "warm_no_expand": {
+        "nrmse": 0.5072908872958466,
+        "times": [
+          0.0009685909999461728,
+          0.0008450230006928905,
+          0.000880608000443317
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 5,
+        "validation": 0.19080121881722334,
+        "complexity": 5,
+        "seconds": 0.000880608000443317
+      },
+      "joint_ridge": {
+        "nrmse": 0.507290492088408,
+        "times": [
+          0.00020135400063736597,
+          0.00016083900027297204,
+          0.00017126400052802637
+        ],
+        "complexity": 14,
+        "validation": null,
+        "seconds": 0.00017126400052802637
+      }
+    }
+  },
+  {
+    "name": "engel",
+    "kind": "same_target",
+    "seed": 1903,
+    "sizes": [
+      70,
+      24,
+      23,
+      47,
+      35,
+      36
+    ],
+    "source_seconds": 0.001717822000500746,
+    "source_accepted": true,
+    "stored_nodes": 1,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.33102844512374807,
+        "times": [
+          0.00012738999976136256,
+          6.942900017747888e-05,
+          8.681700001034187e-05
+        ],
+        "complexity": 1,
+        "validation": null,
+        "seconds": 8.681700001034187e-05
+      },
+      "pooled_stable": {
+        "nrmse": 0.3101674668025262,
+        "times": [
+          0.001525249999758671,
+          0.0017692480005280231,
+          0.0014528450001307647
+        ],
+        "complexity": 5,
+        "validation": 0.8274677558096287,
+        "seconds": 0.001525249999758671
+      },
+      "innovation": {
+        "nrmse": 0.33102844512374807,
+        "times": [
+          0.0013578699999925448,
+          0.0010343650001232163,
+          0.0009813890001169057
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 1,
+        "complexity": 1,
+        "validation": 0.7647302198670074,
+        "seconds": 0.0010343650001232163
+      },
+      "joint_ridge": {
+        "nrmse": 0.3333869037919894,
+        "times": [
+          0.00014277599984779954,
+          0.00015167699984885985,
+          0.00021081900013086852
+        ],
+        "complexity": 6,
+        "validation": null,
+        "seconds": 0.00015167699984885985
+      },
+      "warm": {
+        "nrmse": 0.33102844512374824,
+        "times": [
+          0.0015568100006930763,
+          0.0015583370004605968,
+          0.0022015800004737685
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 6,
+        "validation": 0.764730219867007,
+        "complexity": 5,
+        "seconds": 0.0015583370004605968
+      },
+      "history_calibration": {
+        "nrmse": 0.33584462994028885,
+        "times": [
+          6.431200017686933e-05,
+          9.004700041259639e-05,
+          0.00011501799963298254
+        ],
+        "seconds": 9.004700041259639e-05
+      },
+      "warm_no_expand": {
+        "nrmse": 0.33102844512374824,
+        "times": [
+          0.0009476949999225326,
+          0.0008275749996755621,
+          0.001338949999990291
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 3,
+        "validation": 0.764730219867007,
+        "complexity": 5,
+        "seconds": 0.0009476949999225326
+      },
+      "stable": {
+        "nrmse": 0.4204960117760786,
+        "times": [
+          0.001530087999526586,
+          0.0018606800003908575,
+          0.0018701190001593204
+        ],
+        "complexity": 13,
+        "validation": 0.6654819979584913,
+        "seconds": 0.0018606800003908575
+      },
+      "innovation_direct": {
+        "nrmse": 0.33102844512374807,
+        "times": [
+          0.0007946239993543713,
+          0.00120339699969918,
+          0.000729166999917652
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 1,
+        "complexity": 1,
+        "validation": 0.7647302198670074,
+        "seconds": 0.0007946239993543713
+      },
+      "empty": {
+        "nrmse": 0.33102844512374807,
+        "times": [
+          0.0010308020000593388,
+          0.0015246500006469432,
+          0.001958464999916032
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 4,
+        "validation": 0.7647302198670074,
+        "complexity": 1,
+        "seconds": 0.0015246500006469432
+      }
+    }
+  },
+  {
+    "name": "randhie",
+    "kind": "same_target",
+    "seed": 1901,
+    "sizes": [
+      6057,
+      2019,
+      2019,
+      4038,
+      3028,
+      3029
+    ],
+    "source_seconds": 0.22002549700027885,
+    "source_accepted": true,
+    "stored_nodes": 37,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.9651054114312251,
+        "times": [
+          0.01663146500050061,
+          0.01936225999997987,
+          0.023331854000389285
+        ],
+        "complexity": 893,
+        "validation": null,
+        "seconds": 0.01936225999997987
+      },
+      "innovation": {
+        "nrmse": 0.963635480224848,
+        "times": [
+          0.043152612000085355,
+          0.05019571499997255,
+          0.054482315000313974
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 37,
+        "complexity": 893,
+        "validation": 1.0428075295250978,
+        "seconds": 0.05019571499997255
+      },
+      "stable": {
+        "nrmse": 0.9689974293635996,
+        "times": [
+          0.2912430879996464,
+          0.3714084579996779,
+          0.3820947089998299
+        ],
+        "complexity": 365,
+        "validation": 1.0431127987790416,
+        "seconds": 0.3714084579996779
+      },
+      "innovation_direct": {
+        "nrmse": 0.963635480224848,
+        "times": [
+          0.04105663300015294,
+          0.04682089200014161,
+          0.11497631400015962
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 37,
+        "complexity": 893,
+        "validation": 1.0428075295250978,
+        "seconds": 0.04682089200014161
+      },
+      "ridge_raw": {
+        "nrmse": 0.9645580252693748,
+        "times": [
+          0.0017795149997255066,
+          0.0027579809993767412,
+          0.0016779140005382942
+        ],
+        "complexity": 9,
+        "validation": null,
+        "seconds": 0.0017795149997255066
+      },
+      "pooled_stable": {
+        "nrmse": 0.9557882128859668,
+        "times": [
+          0.3638143099997251,
+          0.47304232899932686,
+          0.3130127000003995
+        ],
+        "complexity": 1936,
+        "validation": 1.046868998681723,
+        "seconds": 0.3638143099997251
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9632034603710239,
+        "times": [
+          0.03806345200064243,
+          0.03939247299967974,
+          0.03555460900042817
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 0,
+        "candidate_evaluations": 261,
+        "validation": 1.044032033777344,
+        "complexity": 69,
+        "seconds": 0.03806345200064243
+      },
+      "history_calibration": {
+        "nrmse": 0.9626162513892349,
+        "times": [
+          0.005652406999615778,
+          0.0048792300003697164,
+          0.009132385000157228
+        ],
+        "seconds": 0.005652406999615778
+      },
+      "empty": {
+        "nrmse": 0.965744997142416,
+        "times": [
+          0.09416293799949926,
+          0.044666626999969594,
+          0.043820625999615004
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 103,
+        "validation": 1.04554454170892,
+        "complexity": 11,
+        "seconds": 0.044666626999969594
+      },
+      "warm": {
+        "nrmse": 0.9632034603710239,
+        "times": [
+          0.08720851700036292,
+          0.0813598369995816,
+          0.10366401900046185
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 0,
+        "candidate_evaluations": 321,
+        "validation": 1.044032033777344,
+        "complexity": 69,
+        "seconds": 0.08720851700036292
+      }
+    }
+  },
+  {
+    "name": "randhie",
+    "kind": "same_target",
+    "seed": 1902,
+    "sizes": [
+      6057,
+      2019,
+      2019,
+      4038,
+      3028,
+      3029
+    ],
+    "source_seconds": 0.358823933000167,
+    "source_accepted": true,
+    "stored_nodes": 48,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.9673761568573659,
+        "times": [
+          0.03972029099986685,
+          0.04282869600046979,
+          0.07732959899931302
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 48,
+        "complexity": 9,
+        "validation": 0.9010438405271204,
+        "seconds": 0.04282869600046979
+      },
+      "pooled_stable": {
+        "nrmse": 0.9640858175550902,
+        "times": [
+          0.2798335779998524,
+          0.28207733599992935,
+          0.34748361999936606
+        ],
+        "complexity": 8536,
+        "validation": 0.8783487717221521,
+        "seconds": 0.28207733599992935
+      },
+      "warm": {
+        "nrmse": 0.9685749456727445,
+        "times": [
+          0.09705225299967424,
+          0.07415985799980263,
+          0.08710262500062527
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 1,
+        "candidate_evaluations": 458,
+        "validation": 0.9022245339860339,
+        "complexity": 92,
+        "seconds": 0.08710262500062527
+      },
+      "empty": {
+        "nrmse": 0.9727344023167783,
+        "times": [
+          0.016631217999929504,
+          0.02890525000020716,
+          0.01841813999999431
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 52,
+        "validation": 0.9049340323700115,
+        "complexity": 3,
+        "seconds": 0.01841813999999431
+      },
+      "history_calibration": {
+        "nrmse": 0.9627644717266867,
+        "times": [
+          0.045746441000119376,
+          0.048195610999755445,
+          0.05085770900041098
+        ],
+        "seconds": 0.048195610999755445
+      },
+      "ridge_raw": {
+        "nrmse": 0.9673761568573659,
+        "times": [
+          0.0011170180005137809,
+          0.0009747010008140933,
+          0.0009908800002449425
+        ],
+        "complexity": 9,
+        "validation": null,
+        "seconds": 0.0009908800002449425
+      },
+      "stable": {
+        "nrmse": 0.9667371033116025,
+        "times": [
+          0.18388050999965344,
+          0.19849898400025268,
+          0.1688258929998483
+        ],
+        "complexity": 349,
+        "validation": 0.9010594234881282,
+        "seconds": 0.18388050999965344
+      },
+      "innovation_direct": {
+        "nrmse": 0.9673761568573659,
+        "times": [
+          0.05478347699954611,
+          0.06812212299973908,
+          0.05085816300015722
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 48,
+        "complexity": 9,
+        "validation": 0.9010438405271204,
+        "seconds": 0.05478347699954611
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9706330172489295,
+        "times": [
+          0.04085861700059468,
+          0.0492788310002652,
+          0.049549177999324456
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 0,
+        "candidate_evaluations": 327,
+        "validation": 0.9041015811671189,
+        "complexity": 62,
+        "seconds": 0.0492788310002652
+      },
+      "joint_ridge": {
+        "nrmse": 0.9642816711142232,
+        "times": [
+          0.02148289999968256,
+          0.025051979000636493,
+          0.020422960999894713
+        ],
+        "complexity": 767,
+        "validation": null,
+        "seconds": 0.02148289999968256
+      }
+    }
+  },
+  {
+    "name": "randhie",
+    "kind": "same_target",
+    "seed": 1903,
+    "sizes": [
+      6057,
+      2019,
+      2019,
+      4038,
+      3028,
+      3029
+    ],
+    "source_seconds": 0.17805935299929843,
+    "source_accepted": true,
+    "stored_nodes": 17,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.9653716174541088,
+        "times": [
+          0.001528452999991714,
+          0.0007940149998830748,
+          0.0016774470004747855
+        ],
+        "complexity": 9,
+        "validation": null,
+        "seconds": 0.001528452999991714
+      },
+      "pooled_stable": {
+        "nrmse": 0.9634572415021757,
+        "times": [
+          0.3718002269997669,
+          0.3080006809996121,
+          0.3064228289995299
+        ],
+        "complexity": 721,
+        "validation": 1.119436648687475,
+        "seconds": 0.3080006809996121
+      },
+      "innovation": {
+        "nrmse": 0.9653716174541088,
+        "times": [
+          0.01768945399999211,
+          0.026756507000754937,
+          0.02443546199992852
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 17,
+        "complexity": 9,
+        "validation": 1.124844789838064,
+        "seconds": 0.02443546199992852
+      },
+      "joint_ridge": {
+        "nrmse": 0.9638517988927171,
+        "times": [
+          0.009248966999621189,
+          0.009855412000433716,
+          0.008807348999653186
+        ],
+        "complexity": 439,
+        "validation": null,
+        "seconds": 0.009248966999621189
+      },
+      "warm": {
+        "nrmse": 0.9686532950425294,
+        "times": [
+          0.03200178600036452,
+          0.03599756299990986,
+          0.02951084400046966
+        ],
+        "route": "proposal",
+        "inherited": 2,
+        "generated": 0,
+        "candidate_evaluations": 119,
+        "validation": 1.123134058779134,
+        "complexity": 55,
+        "seconds": 0.03200178600036452
+      },
+      "history_calibration": {
+        "nrmse": 0.9635469658659745,
+        "times": [
+          0.0031459589999940363,
+          0.001965464000022621,
+          0.0025117579998550355
+        ],
+        "seconds": 0.0025117579998550355
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9686532950425294,
+        "times": [
+          0.020898757000395562,
+          0.017822253999838722,
+          0.020874007000202255
+        ],
+        "route": "proposal",
+        "inherited": 2,
+        "generated": 0,
+        "candidate_evaluations": 98,
+        "validation": 1.123134058779134,
+        "complexity": 55,
+        "seconds": 0.020874007000202255
+      },
+      "stable": {
+        "nrmse": 0.9618157082201233,
+        "times": [
+          0.2085106079994148,
+          0.20269585200003348,
+          0.2054767229992649
+        ],
+        "complexity": 308,
+        "validation": 1.1177645314648466,
+        "seconds": 0.2054767229992649
+      },
+      "innovation_direct": {
+        "nrmse": 0.9653716174541088,
+        "times": [
+          0.021522673000617942,
+          0.018914092000159144,
+          0.025967905000470637
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 17,
+        "complexity": 9,
+        "validation": 1.124844789838064,
+        "seconds": 0.021522673000617942
+      },
+      "empty": {
+        "nrmse": 0.96958839696573,
+        "times": [
+          0.021517711000342388,
+          0.024709673999495863,
+          0.023096627999620978
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 75,
+        "validation": 1.126454786834577,
+        "complexity": 4,
+        "seconds": 0.023096627999620978
+      }
+    }
+  },
+  {
+    "name": "anes96",
+    "kind": "same_target",
+    "seed": 1901,
+    "sizes": [
+      283,
+      94,
+      95,
+      188,
+      142,
+      142
+    ],
+    "source_seconds": 0.048176248999880045,
+    "source_accepted": true,
+    "stored_nodes": 5,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.7982143463164835,
+        "times": [
+          0.0011035529996661353,
+          0.0004213640004309127,
+          0.0006971129996600212
+        ],
+        "complexity": 70,
+        "validation": null,
+        "seconds": 0.0006971129996600212
+      },
+      "innovation": {
+        "nrmse": 0.7891343489897185,
+        "times": [
+          0.002789927999401698,
+          0.002882318999581912,
+          0.0018804889996317797
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 5,
+        "complexity": 70,
+        "validation": 0.7934892280281335,
+        "seconds": 0.002789927999401698
+      },
+      "stable": {
+        "nrmse": 0.7984768659013113,
+        "times": [
+          0.0056910120001703035,
+          0.00412747100017441,
+          0.005096094000691664
+        ],
+        "complexity": 22,
+        "validation": 0.8050726277220807,
+        "seconds": 0.005096094000691664
+      },
+      "innovation_direct": {
+        "nrmse": 0.7891343489897185,
+        "times": [
+          0.0029697669997403864,
+          0.001920788999996148,
+          0.0031398110004374757
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 5,
+        "complexity": 70,
+        "validation": 0.7934892280281335,
+        "seconds": 0.0029697669997403864
+      },
+      "ridge_raw": {
+        "nrmse": 0.7923567777908158,
+        "times": [
+          0.00011370199990778929,
+          9.274900003219955e-05,
+          0.00037611900006595533
+        ],
+        "complexity": 5,
+        "validation": null,
+        "seconds": 0.00011370199990778929
+      },
+      "pooled_stable": {
+        "nrmse": 0.7624915039361095,
+        "times": [
+          0.054759677999754786,
+          0.05967386000065744,
+          0.054247598000074504
+        ],
+        "complexity": 101,
+        "validation": 0.777590550454163,
+        "seconds": 0.054759677999754786
+      },
+      "warm_no_expand": {
+        "nrmse": 0.8045298661996281,
+        "times": [
+          0.0017487450004409766,
+          0.0016268959998342325,
+          0.001702737000414345
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 27,
+        "validation": 0.8083999685196598,
+        "complexity": 7,
+        "seconds": 0.001702737000414345
+      },
+      "history_calibration": {
+        "nrmse": 0.7532349195486588,
+        "times": [
+          0.00017275499976676656,
+          0.00015867699949012604,
+          0.00017182700048579136
+        ],
+        "seconds": 0.00017182700048579136
+      },
+      "empty": {
+        "nrmse": 0.8033474323946481,
+        "times": [
+          0.003064705999349826,
+          0.0039487929998358595,
+          0.004258506000041962
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 36,
+        "validation": 0.80603086192017,
+        "complexity": 8,
+        "seconds": 0.0039487929998358595
+      },
+      "warm": {
+        "nrmse": 0.8045298661996281,
+        "times": [
+          0.0029781020002701553,
+          0.004300398999475874,
+          0.0028070039998056018
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 37,
+        "validation": 0.8083999685196598,
+        "complexity": 7,
+        "seconds": 0.0029781020002701553
+      }
+    }
+  },
+  {
+    "name": "anes96",
+    "kind": "same_target",
+    "seed": 1902,
+    "sizes": [
+      283,
+      94,
+      95,
+      188,
+      142,
+      142
+    ],
+    "source_seconds": 0.04775639699983003,
+    "source_accepted": true,
+    "stored_nodes": 32,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.7892612886484975,
+        "times": [
+          0.005949675999545434,
+          0.008585335000134364,
+          0.006975403000069491
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 32,
+        "complexity": 5,
+        "validation": 0.7907185561538853,
+        "seconds": 0.006975403000069491
+      },
+      "pooled_stable": {
+        "nrmse": 0.7571084188171949,
+        "times": [
+          0.04904080899996188,
+          0.05918640100026096,
+          0.0702626420006709
+        ],
+        "complexity": 107,
+        "validation": 0.7399741685525507,
+        "seconds": 0.05918640100026096
+      },
+      "warm": {
+        "nrmse": 0.782320420656911,
+        "times": [
+          0.016878747000191652,
+          0.01109729600011633,
+          0.015543743000307586
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 0,
+        "candidate_evaluations": 332,
+        "validation": 0.8037514171132641,
+        "complexity": 50,
+        "seconds": 0.015543743000307586
+      },
+      "empty": {
+        "nrmse": 0.7867950314843256,
+        "times": [
+          0.006068202999813366,
+          0.006075636000787199,
+          0.0065447879997009295
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 2,
+        "candidate_evaluations": 79,
+        "validation": 0.7700808785682584,
+        "complexity": 20,
+        "seconds": 0.006075636000787199
+      },
+      "history_calibration": {
+        "nrmse": 0.7320014576008989,
+        "times": [
+          0.0007675610004298505,
+          0.0007316310002352111,
+          0.000682550999954401
+        ],
+        "seconds": 0.0007316310002352111
+      },
+      "ridge_raw": {
+        "nrmse": 0.7892612886484975,
+        "times": [
+          0.0003172030001223902,
+          0.0002422460001980653,
+          0.0002005480000661919
+        ],
+        "complexity": 5,
+        "validation": null,
+        "seconds": 0.0002422460001980653
+      },
+      "stable": {
+        "nrmse": 0.7628032610573129,
+        "times": [
+          0.006012099000145099,
+          0.006284298000537092,
+          0.005676616000528156
+        ],
+        "complexity": 86,
+        "validation": 0.760841917103672,
+        "seconds": 0.006012099000145099
+      },
+      "innovation_direct": {
+        "nrmse": 0.7892612886484975,
+        "times": [
+          0.011529446000167809,
+          0.005933010000262584,
+          0.005698256999494333
+        ],
+        "route": "raw",
+        "penalty": null,
+        "history_columns": 32,
+        "complexity": 5,
+        "validation": 0.7907185561538853,
+        "seconds": 0.005933010000262584
+      },
+      "warm_no_expand": {
+        "nrmse": 0.782320420656911,
+        "times": [
+          0.005280178999782947,
+          0.005162315999768907,
+          0.005378478999773506
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 0,
+        "candidate_evaluations": 238,
+        "validation": 0.8037514171132641,
+        "complexity": 50,
+        "seconds": 0.005280178999782947
+      },
+      "joint_ridge": {
+        "nrmse": 0.8095916194724392,
+        "times": [
+          0.002376677999563981,
+          0.002282907000335399,
+          0.003646559000117122
+        ],
+        "complexity": 389,
+        "validation": null,
+        "seconds": 0.002376677999563981
+      }
+    }
+  },
+  {
+    "name": "anes96",
+    "kind": "same_target",
+    "seed": 1903,
+    "sizes": [
+      283,
+      94,
+      95,
+      188,
+      142,
+      142
+    ],
+    "source_seconds": 0.046154163999744924,
+    "source_accepted": true,
+    "stored_nodes": 1,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.7471463031387695,
+        "times": [
+          0.00026151299971388653,
+          0.0006513050002467935,
+          0.00026157400043302914
+        ],
+        "complexity": 5,
+        "validation": null,
+        "seconds": 0.00026157400043302914
+      },
+      "pooled_stable": {
+        "nrmse": 0.7594170288320211,
+        "times": [
+          0.07171499899959599,
+          0.10286947599979612,
+          0.07731460299964965
+        ],
+        "complexity": 384,
+        "validation": 0.7057752812195296,
+        "seconds": 0.07731460299964965
+      },
+      "innovation": {
+        "nrmse": 0.755739090040026,
+        "times": [
+          0.0026552320005066576,
+          0.0015370129995062598,
+          0.001924886999404407
+        ],
+        "route": "innovation",
+        "penalty": 0.001,
+        "history_columns": 1,
+        "complexity": 11,
+        "validation": 0.6752194320419828,
+        "seconds": 0.001924886999404407
+      },
+      "joint_ridge": {
+        "nrmse": 0.7530948806086666,
+        "times": [
+          0.00047046600047906395,
+          0.00029591699967568275,
+          0.00032599099995422876
+        ],
+        "complexity": 11,
+        "validation": null,
+        "seconds": 0.00032599099995422876
+      },
+      "warm": {
+        "nrmse": 0.7683516816920387,
+        "times": [
+          0.0026536980003584176,
+          0.003934415000003355,
+          0.002819543999976304
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 25,
+        "validation": 0.7092677543451726,
+        "complexity": 7,
+        "seconds": 0.002819543999976304
+      },
+      "history_calibration": {
+        "nrmse": 0.793782308252408,
+        "times": [
+          9.808599952521035e-05,
+          8.615600017947145e-05,
+          7.171100060077151e-05
+        ],
+        "seconds": 8.615600017947145e-05
+      },
+      "warm_no_expand": {
+        "nrmse": 0.7683516816920387,
+        "times": [
+          0.0010019809997174889,
+          0.0012665419999393634,
+          0.0021095990005051135
+        ],
+        "route": "proposal",
+        "inherited": 1,
+        "generated": 0,
+        "candidate_evaluations": 15,
+        "validation": 0.7092677543451726,
+        "complexity": 7,
+        "seconds": 0.0012665419999393634
+      },
+      "stable": {
+        "nrmse": 0.7781519935880238,
+        "times": [
+          0.004516953999882389,
+          0.005297398000038811,
+          0.0059809980002683005
+        ],
+        "complexity": 58,
+        "validation": 0.674037203631013,
+        "seconds": 0.005297398000038811
+      },
+      "innovation_direct": {
+        "nrmse": 0.755739090040026,
+        "times": [
+          0.001442667999981495,
+          0.002375189999838767,
+          0.0010293400000591646
+        ],
+        "route": "innovation",
+        "penalty": 0.001,
+        "history_columns": 1,
+        "complexity": 11,
+        "validation": 0.6752194320419828,
+        "seconds": 0.001442667999981495
+      },
+      "empty": {
+        "nrmse": 0.7658791322962215,
+        "times": [
+          0.005346402000213857,
+          0.0050770209991242155,
+          0.005672975000379665
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 36,
+        "validation": 0.7069465742531086,
+        "complexity": 8,
+        "seconds": 0.005346402000213857
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_13_to_21",
+    "kind": "cross_target",
+    "seed": 1901,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.1748794260001887,
+    "source_accepted": true,
+    "stored_nodes": 48,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.7541702671338236,
+        "times": [
+          0.005442132000098354,
+          0.0027749900000344496,
+          0.003905917000338377
+        ],
+        "complexity": 612,
+        "validation": null,
+        "seconds": 0.003905917000338377
+      },
+      "innovation": {
+        "nrmse": 0.7654898274514981,
+        "times": [
+          0.00943685599941091,
+          0.011274987999968289,
+          0.009439684000426496
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 612,
+        "validation": 0.7977821577186224,
+        "seconds": 0.009439684000426496
+      },
+      "stable": {
+        "nrmse": 0.7259887696773151,
+        "times": [
+          0.11897521599985339,
+          0.10818595399996411,
+          0.11059586999999738
+        ],
+        "complexity": 10620,
+        "validation": 0.7234017652921868,
+        "seconds": 0.11059586999999738
+      },
+      "innovation_direct": {
+        "nrmse": 0.7654898274514981,
+        "times": [
+          0.009708971000691236,
+          0.008362091999515542,
+          0.009978510000109964
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 612,
+        "validation": 0.7977821577186224,
+        "seconds": 0.009708971000691236
+      },
+      "ridge_raw": {
+        "nrmse": 0.8561991150974112,
+        "times": [
+          0.00038226899960136507,
+          0.0005622979997497168,
+          0.00031534399931842927
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00038226899960136507
+      },
+      "warm_no_expand": {
+        "nrmse": 0.8459094699707969,
+        "times": [
+          0.007318859999941196,
+          0.009183091000522836,
+          0.008082031000412826
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 484,
+        "validation": 0.9415979179853456,
+        "complexity": 63,
+        "seconds": 0.008082031000412826
+      },
+      "history_calibration": {
+        "nrmse": 0.8717076981462876,
+        "times": [
+          0.0013130249999449006,
+          0.001179761999992479,
+          0.0015220189998217393
+        ],
+        "seconds": 0.0013130249999449006
+      },
+      "empty": {
+        "nrmse": 0.8497767356535693,
+        "times": [
+          0.013622112999655656,
+          0.016038775999732025,
+          0.01033814699985669
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 2,
+        "candidate_evaluations": 230,
+        "validation": 0.876935534661283,
+        "complexity": 28,
+        "seconds": 0.013622112999655656
+      },
+      "warm": {
+        "nrmse": 0.8459094699707969,
+        "times": [
+          0.02407685800062609,
+          0.020096764000300027,
+          0.024984501999824715
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 614,
+        "validation": 0.9415979179853456,
+        "complexity": 63,
+        "seconds": 0.02407685800062609
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_13_to_21",
+    "kind": "cross_target",
+    "seed": 1902,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.18841295200036257,
+    "source_accepted": true,
+    "stored_nodes": 17,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.8484369183556086,
+        "times": [
+          0.009885632999612426,
+          0.006793080000534246,
+          0.00414931900013471
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 17,
+        "complexity": 226,
+        "validation": 0.7587968605293233,
+        "seconds": 0.006793080000534246
+      },
+      "ridge_raw": {
+        "nrmse": 0.9272503088683319,
+        "times": [
+          0.00025253400053770747,
+          0.00022174599962454522,
+          0.0004379559995868476
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00025253400053770747
+      },
+      "empty": {
+        "nrmse": 0.9641007389526067,
+        "times": [
+          0.01354577399979462,
+          0.013068258000203059,
+          0.014510104000692081
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 4,
+        "candidate_evaluations": 227,
+        "validation": 0.8383663869912716,
+        "complexity": 78,
+        "seconds": 0.01354577399979462
+      },
+      "history_calibration": {
+        "nrmse": 0.8671331937670456,
+        "times": [
+          0.00044920199979969766,
+          0.000444221000179823,
+          0.0005704830000468064
+        ],
+        "seconds": 0.00044920199979969766
+      },
+      "innovation_direct": {
+        "nrmse": 0.8484369183556086,
+        "times": [
+          0.004162172999713221,
+          0.0046906060006222106,
+          0.005103749999761931
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 17,
+        "complexity": 226,
+        "validation": 0.7587968605293233,
+        "seconds": 0.0046906060006222106
+      },
+      "stable": {
+        "nrmse": 0.7883163303395914,
+        "times": [
+          0.11436818299989682,
+          0.10965510000005452,
+          0.11766128599992953
+        ],
+        "complexity": 10668,
+        "validation": 0.6758246222142015,
+        "seconds": 0.11436818299989682
+      },
+      "warm_no_expand": {
+        "nrmse": 0.863730982288032,
+        "times": [
+          0.005228121999607538,
+          0.005935627000326349,
+          0.00596192200009682
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 236,
+        "validation": 0.794592935611962,
+        "complexity": 63,
+        "seconds": 0.005935627000326349
+      },
+      "warm": {
+        "nrmse": 0.8917694149081468,
+        "times": [
+          0.01648565499999677,
+          0.020676821999586537,
+          0.01583858899994084
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 3,
+        "candidate_evaluations": 365,
+        "validation": 0.7973700882610695,
+        "complexity": 96,
+        "seconds": 0.01648565499999677
+      },
+      "joint_ridge": {
+        "nrmse": 0.818060838473344,
+        "times": [
+          0.0013984650004204013,
+          0.0021224210004220367,
+          0.002057843999864417
+        ],
+        "complexity": 226,
+        "validation": null,
+        "seconds": 0.002057843999864417
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_13_to_21",
+    "kind": "cross_target",
+    "seed": 1903,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.16064080399974046,
+    "source_accepted": true,
+    "stored_nodes": 48,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.8859566119014016,
+        "times": [
+          0.0004951190003339434,
+          0.00025670700051705353,
+          0.00026177099971391726
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00026177099971391726
+      },
+      "history_calibration": {
+        "nrmse": 0.7665385761731834,
+        "times": [
+          0.021221015000264742,
+          0.01861351099978492,
+          0.023155640000368294
+        ],
+        "seconds": 0.021221015000264742
+      },
+      "innovation": {
+        "nrmse": 0.8571881050584348,
+        "times": [
+          0.012824837000152911,
+          0.013371806000577635,
+          0.010234160000436532
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 592,
+        "validation": 0.8178625827863002,
+        "seconds": 0.012824837000152911
+      },
+      "joint_ridge": {
+        "nrmse": 0.87770261811138,
+        "times": [
+          0.005094912000458862,
+          0.0052604889997383,
+          0.0036017200000060257
+        ],
+        "complexity": 592,
+        "validation": null,
+        "seconds": 0.005094912000458862
+      },
+      "warm_no_expand": {
+        "nrmse": 0.8696568642142852,
+        "times": [
+          0.01344379999954981,
+          0.008790232000137621,
+          0.008984031000181858
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 484,
+        "validation": 0.8137874062374213,
+        "complexity": 63,
+        "seconds": 0.008984031000181858
+      },
+      "warm": {
+        "nrmse": 0.8696568642142852,
+        "times": [
+          0.02193479300058243,
+          0.0301351779999095,
+          0.030589195000175096
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 614,
+        "validation": 0.8137874062374213,
+        "complexity": 63,
+        "seconds": 0.0301351779999095
+      },
+      "stable": {
+        "nrmse": 0.7209614936455202,
+        "times": [
+          0.11823058599929936,
+          0.12438181699963025,
+          0.1124180790002356
+        ],
+        "complexity": 10620,
+        "validation": 0.725008253305488,
+        "seconds": 0.11823058599929936
+      },
+      "innovation_direct": {
+        "nrmse": 0.8571881050584348,
+        "times": [
+          0.016473816000143415,
+          0.014591727000151877,
+          0.013364926999201998
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 592,
+        "validation": 0.8178625827863002,
+        "seconds": 0.014591727000151877
+      },
+      "empty": {
+        "nrmse": 0.8927404897660327,
+        "times": [
+          0.014720800999384664,
+          0.012841089999710675,
+          0.019178968999767676
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 3,
+        "candidate_evaluations": 230,
+        "validation": 0.8652203626871631,
+        "complexity": 38,
+        "seconds": 0.014720800999384664
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_37_to_45",
+    "kind": "cross_target",
+    "seed": 1901,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.1261561149995032,
+    "source_accepted": true,
+    "stored_nodes": 35,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.9108753608688893,
+        "times": [
+          0.003292428999884578,
+          0.0019327959998918232,
+          0.002117435999934969
+        ],
+        "complexity": 436,
+        "validation": null,
+        "seconds": 0.002117435999934969
+      },
+      "innovation": {
+        "nrmse": 0.8977554285864313,
+        "times": [
+          0.006806697999309108,
+          0.013729577999583853,
+          0.006815124999775435
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 35,
+        "complexity": 436,
+        "validation": 0.8770640549580873,
+        "seconds": 0.006815124999775435
+      },
+      "stable": {
+        "nrmse": 0.8894278157467627,
+        "times": [
+          0.10362406200056284,
+          0.10389695100002427,
+          0.12038783799926023
+        ],
+        "complexity": 2620,
+        "validation": 0.8467104163859271,
+        "seconds": 0.10389695100002427
+      },
+      "innovation_direct": {
+        "nrmse": 0.8977554285864313,
+        "times": [
+          0.006474861000242527,
+          0.007102963999386702,
+          0.009007659999952011
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 35,
+        "complexity": 436,
+        "validation": 0.8770640549580873,
+        "seconds": 0.007102963999386702
+      },
+      "ridge_raw": {
+        "nrmse": 0.906061274063055,
+        "times": [
+          0.00021043700053269276,
+          0.000514389999807463,
+          0.0004150620006839745
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.0004150620006839745
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9205319016078514,
+        "times": [
+          0.006723071999658714,
+          0.007333308999477595,
+          0.00657423899974674
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 380,
+        "validation": 0.8699971661008575,
+        "complexity": 69,
+        "seconds": 0.006723071999658714
+      },
+      "history_calibration": {
+        "nrmse": 0.9305990045663088,
+        "times": [
+          0.001261643999896478,
+          0.0009748310003487859,
+          0.001348711999526131
+        ],
+        "seconds": 0.001261643999896478
+      },
+      "empty": {
+        "nrmse": 0.9601252823609192,
+        "times": [
+          0.01494247600021481,
+          0.013922324000304798,
+          0.014711489999172045
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 2,
+        "candidate_evaluations": 230,
+        "validation": 0.9207594449375847,
+        "complexity": 24,
+        "seconds": 0.014711489999172045
+      },
+      "warm": {
+        "nrmse": 0.936101537691675,
+        "times": [
+          0.018166435999773967,
+          0.01726929999949789,
+          0.017256346000067424
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 2,
+        "candidate_evaluations": 506,
+        "validation": 0.867070214790964,
+        "complexity": 75,
+        "seconds": 0.01726929999949789
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_37_to_45",
+    "kind": "cross_target",
+    "seed": 1902,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.12813595100033126,
+    "source_accepted": true,
+    "stored_nodes": 18,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.8569082683637976,
+        "times": [
+          0.004624686000170186,
+          0.004254591999597324,
+          0.006620938999731152
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 18,
+        "complexity": 243,
+        "validation": 0.8382198851985895,
+        "seconds": 0.004624686000170186
+      },
+      "ridge_raw": {
+        "nrmse": 0.8769349494827045,
+        "times": [
+          0.00022331100080918986,
+          0.0002787889998216997,
+          0.00021436899987747893
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00022331100080918986
+      },
+      "empty": {
+        "nrmse": 0.915072983692336,
+        "times": [
+          0.01432680200014147,
+          0.016860025999449135,
+          0.017845680999926117
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 4,
+        "candidate_evaluations": 230,
+        "validation": 0.9323244038077255,
+        "complexity": 39,
+        "seconds": 0.016860025999449135
+      },
+      "history_calibration": {
+        "nrmse": 0.9136442974076454,
+        "times": [
+          0.00043176300005143275,
+          0.0003979499997512903,
+          0.001287565999518847
+        ],
+        "seconds": 0.00043176300005143275
+      },
+      "innovation_direct": {
+        "nrmse": 0.8569082683637976,
+        "times": [
+          0.004911326999717858,
+          0.006739497999660671,
+          0.008462150000013935
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 18,
+        "complexity": 243,
+        "validation": 0.8382198851985895,
+        "seconds": 0.006739497999660671
+      },
+      "stable": {
+        "nrmse": 0.8576728628320673,
+        "times": [
+          0.1081282730001476,
+          0.10839338200003112,
+          0.11418428699926153
+        ],
+        "complexity": 2668,
+        "validation": 0.826226904685088,
+        "seconds": 0.10839338200003112
+      },
+      "warm_no_expand": {
+        "nrmse": 0.9040071011663949,
+        "times": [
+          0.005611517999568605,
+          0.0042812350002350286,
+          0.004901014999632025
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 244,
+        "validation": 0.8545618445019088,
+        "complexity": 59,
+        "seconds": 0.004901014999632025
+      },
+      "warm": {
+        "nrmse": 0.9040071011663949,
+        "times": [
+          0.02229444499971578,
+          0.01669648499955656,
+          0.015062352999848372
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 374,
+        "validation": 0.8545618445019088,
+        "complexity": 59,
+        "seconds": 0.01669648499955656
+      },
+      "joint_ridge": {
+        "nrmse": 0.8656688331792245,
+        "times": [
+          0.0019637080004031304,
+          0.0015957180003169924,
+          0.0017342370001642848
+        ],
+        "complexity": 243,
+        "validation": null,
+        "seconds": 0.0017342370001642848
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_37_to_45",
+    "kind": "cross_target",
+    "seed": 1903,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.1463625200003662,
+    "source_accepted": true,
+    "stored_nodes": 14,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.8602231601880352,
+        "times": [
+          0.00038543500068044523,
+          0.0002087579996441491,
+          0.00020660500013036653
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.0002087579996441491
+      },
+      "history_calibration": {
+        "nrmse": 0.890261625120785,
+        "times": [
+          0.00034848300037992885,
+          0.00035082100021099905,
+          0.00047566900047968375
+        ],
+        "seconds": 0.00035082100021099905
+      },
+      "innovation": {
+        "nrmse": 0.8078000036959687,
+        "times": [
+          0.008716270999684639,
+          0.0057198509994123015,
+          0.0037068460005684756
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 14,
+        "complexity": 180,
+        "validation": 0.8761982636676489,
+        "seconds": 0.0057198509994123015
+      },
+      "joint_ridge": {
+        "nrmse": 0.804497944277682,
+        "times": [
+          0.001084266000361822,
+          0.0013487679998434032,
+          0.0009705190004751785
+        ],
+        "complexity": 180,
+        "validation": null,
+        "seconds": 0.001084266000361822
+      },
+      "warm_no_expand": {
+        "nrmse": 0.8482989082860033,
+        "times": [
+          0.013886472999729449,
+          0.011484079999718233,
+          0.005847280999660143
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 212,
+        "validation": 0.8953076244651478,
+        "complexity": 59,
+        "seconds": 0.011484079999718233
+      },
+      "warm": {
+        "nrmse": 0.8807823773950968,
+        "times": [
+          0.020880932999716606,
+          0.020464399000047706,
+          0.019426032000410487
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 2,
+        "candidate_evaluations": 339,
+        "validation": 0.885427902154461,
+        "complexity": 78,
+        "seconds": 0.020464399000047706
+      },
+      "stable": {
+        "nrmse": 0.806409431171884,
+        "times": [
+          0.17236519099969883,
+          0.11540369799968175,
+          0.12210651700024755
+        ],
+        "complexity": 10620,
+        "validation": 0.8292399982539136,
+        "seconds": 0.12210651700024755
+      },
+      "innovation_direct": {
+        "nrmse": 0.8078000036959687,
+        "times": [
+          0.006771241999558697,
+          0.0037940249994790065,
+          0.010561498999777541
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 14,
+        "complexity": 180,
+        "validation": 0.8761982636676489,
+        "seconds": 0.006771241999558697
+      },
+      "empty": {
+        "nrmse": 0.9172456030453401,
+        "times": [
+          0.004433871000401268,
+          0.003111854999588104,
+          0.003079047999563045
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 0,
+        "candidate_evaluations": 55,
+        "validation": 0.9517626640634007,
+        "complexity": 2,
+        "seconds": 0.003111854999588104
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_43_to_44",
+    "kind": "cross_target",
+    "seed": 1901,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.13043689999994967,
+    "source_accepted": true,
+    "stored_nodes": 46,
+    "outcomes": {
+      "joint_ridge": {
+        "nrmse": 0.7243730834302121,
+        "times": [
+          0.002557107000029646,
+          0.002402824000455439,
+          0.002321092999409302
+        ],
+        "complexity": 558,
+        "validation": null,
+        "seconds": 0.002402824000455439
+      },
+      "innovation": {
+        "nrmse": 0.7350722912250582,
+        "times": [
+          0.008198034999622905,
+          0.010036218999630364,
+          0.007536324000284367
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 46,
+        "complexity": 558,
+        "validation": 0.7902235665848348,
+        "seconds": 0.008198034999622905
+      },
+      "stable": {
+        "nrmse": 0.725508016387159,
+        "times": [
+          0.34366760499960947,
+          0.12233438000021124,
+          0.11665923799955635
+        ],
+        "complexity": 10620,
+        "validation": 0.7688550798225312,
+        "seconds": 0.12233438000021124
+      },
+      "innovation_direct": {
+        "nrmse": 0.7350722912250582,
+        "times": [
+          0.010025358999882883,
+          0.011073001000113436,
+          0.01029431100050715
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 46,
+        "complexity": 558,
+        "validation": 0.7902235665848348,
+        "seconds": 0.01029431100050715
+      },
+      "ridge_raw": {
+        "nrmse": 0.7809417631596143,
+        "times": [
+          0.00032186399948841427,
+          0.00029700699997192714,
+          0.0002199239997935365
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00029700699997192714
+      },
+      "warm_no_expand": {
+        "nrmse": 0.7608246621690341,
+        "times": [
+          0.010878230999878724,
+          0.008592866000071808,
+          0.007735328000308073
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 468,
+        "validation": 0.7863033896281189,
+        "complexity": 61,
+        "seconds": 0.008592866000071808
+      },
+      "history_calibration": {
+        "nrmse": 0.8513102076424631,
+        "times": [
+          0.0012204780005049543,
+          0.0014642320002167253,
+          0.0010018089997174684
+        ],
+        "seconds": 0.0012204780005049543
+      },
+      "empty": {
+        "nrmse": 0.7752125865618249,
+        "times": [
+          0.011089027999332757,
+          0.010343539000132296,
+          0.009033952000208956
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 185,
+        "validation": 0.8292606391841401,
+        "complexity": 11,
+        "seconds": 0.010343539000132296
+      },
+      "warm": {
+        "nrmse": 0.7608246621690341,
+        "times": [
+          0.021112258000357542,
+          0.024147940000148083,
+          0.02201648599930195
+        ],
+        "route": "proposal",
+        "inherited": 5,
+        "generated": 0,
+        "candidate_evaluations": 598,
+        "validation": 0.7863033896281189,
+        "complexity": 61,
+        "seconds": 0.02201648599930195
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_43_to_44",
+    "kind": "cross_target",
+    "seed": 1902,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.1386127400000987,
+    "source_accepted": true,
+    "stored_nodes": 42,
+    "outcomes": {
+      "innovation": {
+        "nrmse": 0.7648357789709005,
+        "times": [
+          0.008945440999923449,
+          0.007729177999863168,
+          0.006551372999638261
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 42,
+        "complexity": 490,
+        "validation": 0.7322289425110525,
+        "seconds": 0.007729177999863168
+      },
+      "ridge_raw": {
+        "nrmse": 0.799495060075006,
+        "times": [
+          0.0002365889995417092,
+          0.0004623140002877335,
+          0.00025672599986137357
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00025672599986137357
+      },
+      "empty": {
+        "nrmse": 0.7272146648101138,
+        "times": [
+          0.013833965999765496,
+          0.01324255899999116,
+          0.014121639000222785
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 4,
+        "candidate_evaluations": 225,
+        "validation": 0.72606677602431,
+        "complexity": 88,
+        "seconds": 0.013833965999765496
+      },
+      "history_calibration": {
+        "nrmse": 0.8824043694533301,
+        "times": [
+          0.0009693790007077041,
+          0.0010115300001416472,
+          0.0008690389995535952
+        ],
+        "seconds": 0.0009693790007077041
+      },
+      "innovation_direct": {
+        "nrmse": 0.7648357789709005,
+        "times": [
+          0.0073658860001160065,
+          0.007847321000554075,
+          0.006306170000243583
+        ],
+        "route": "innovation",
+        "penalty": 0.1,
+        "history_columns": 42,
+        "complexity": 490,
+        "validation": 0.7322289425110525,
+        "seconds": 0.0073658860001160065
+      },
+      "stable": {
+        "nrmse": 0.7226923859471421,
+        "times": [
+          0.1184091150007589,
+          0.12144501600050717,
+          0.12510349200056226
+        ],
+        "complexity": 10668,
+        "validation": 0.7281110395362247,
+        "seconds": 0.12144501600050717
+      },
+      "warm_no_expand": {
+        "nrmse": 0.7692353642256303,
+        "times": [
+          0.006774201000553148,
+          0.008437672000582097,
+          0.00648498499958805
+        ],
+        "route": "proposal",
+        "inherited": 6,
+        "generated": 0,
+        "candidate_evaluations": 436,
+        "validation": 0.7365333631348842,
+        "complexity": 70,
+        "seconds": 0.006774201000553148
+      },
+      "warm": {
+        "nrmse": 0.7692353642256303,
+        "times": [
+          0.023037805000058142,
+          0.019112128999950073,
+          0.021683774999473826
+        ],
+        "route": "proposal",
+        "inherited": 6,
+        "generated": 0,
+        "candidate_evaluations": 566,
+        "validation": 0.7365333631348842,
+        "complexity": 70,
+        "seconds": 0.021683774999473826
+      },
+      "joint_ridge": {
+        "nrmse": 0.7922444523066402,
+        "times": [
+          0.002778467999632994,
+          0.0024151990000973456,
+          0.0033798869999372982
+        ],
+        "complexity": 490,
+        "validation": null,
+        "seconds": 0.002778467999632994
+      }
+    }
+  },
+  {
+    "name": "digits_pixel_43_to_44",
+    "kind": "cross_target",
+    "seed": 1903,
+    "sizes": [
+      539,
+      179,
+      180,
+      359,
+      270,
+      270
+    ],
+    "source_seconds": 0.1850758760001554,
+    "source_accepted": true,
+    "stored_nodes": 48,
+    "outcomes": {
+      "ridge_raw": {
+        "nrmse": 0.7427044844823011,
+        "times": [
+          0.000334523999299563,
+          0.0005236509996393579,
+          0.00048572300056548556
+        ],
+        "complexity": 16,
+        "validation": null,
+        "seconds": 0.00048572300056548556
+      },
+      "history_calibration": {
+        "nrmse": 0.8875147142197999,
+        "times": [
+          0.020858570999735093,
+          0.020231964999766205,
+          0.019263710999439354
+        ],
+        "seconds": 0.020231964999766205
+      },
+      "innovation": {
+        "nrmse": 0.7383526826041216,
+        "times": [
+          0.012709704999906535,
+          0.012712846999420435,
+          0.013317777999873215
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 592,
+        "validation": 0.770846639372439,
+        "seconds": 0.012712846999420435
+      },
+      "joint_ridge": {
+        "nrmse": 0.7795003524820175,
+        "times": [
+          0.00445571500040387,
+          0.0052440170002228115,
+          0.005041655999775685
+        ],
+        "complexity": 592,
+        "validation": null,
+        "seconds": 0.005041655999775685
+      },
+      "warm_no_expand": {
+        "nrmse": 0.7659902394587204,
+        "times": [
+          0.009696375000203261,
+          0.015282395000213,
+          0.009003192999443854
+        ],
+        "route": "proposal",
+        "inherited": 4,
+        "generated": 0,
+        "candidate_evaluations": 484,
+        "validation": 0.7915935405132059,
+        "complexity": 52,
+        "seconds": 0.009696375000203261
+      },
+      "warm": {
+        "nrmse": 0.7606376859577063,
+        "times": [
+          0.030833906999760075,
+          0.028004134000184422,
+          0.022066245999667444
+        ],
+        "route": "proposal",
+        "inherited": 3,
+        "generated": 1,
+        "candidate_evaluations": 611,
+        "validation": 0.7980143399548124,
+        "complexity": 62,
+        "seconds": 0.028004134000184422
+      },
+      "stable": {
+        "nrmse": 0.6512186445359954,
+        "times": [
+          0.12008381199939322,
+          0.11879300700002204,
+          0.12562569900001108
+        ],
+        "complexity": 10620,
+        "validation": 0.7133585491975337,
+        "seconds": 0.12008381199939322
+      },
+      "innovation_direct": {
+        "nrmse": 0.7383526826041216,
+        "times": [
+          0.0164181460004329,
+          0.011997281000731164,
+          0.012536834999991697
+        ],
+        "route": "innovation",
+        "penalty": 1.0,
+        "history_columns": 48,
+        "complexity": 592,
+        "validation": 0.770846639372439,
+        "seconds": 0.012536834999991697
+      },
+      "empty": {
+        "nrmse": 0.7530562098769532,
+        "times": [
+          0.008396625999921525,
+          0.007730754000476736,
+          0.01155556899993826
+        ],
+        "route": "proposal",
+        "inherited": 0,
+        "generated": 1,
+        "candidate_evaluations": 145,
+        "validation": 0.8045293109952285,
+        "complexity": 11,
+        "seconds": 0.008396625999921525
+      }
+    }
+  }
+]

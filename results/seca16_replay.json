@@ -1,0 +1,3144 @@
+{
+  "controlled": [
+    {
+      "seed": 31501,
+      "family": "rebound-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.4736190070016164,
+      "old": 0.11310213638937788,
+      "same_budget": 0.11310213638937788,
+      "new": 0.11310213638937788,
+      "old_s": 0.16400379600054293,
+      "same_budget_s": 0.10518645100091817,
+      "new_s": 0.07866258600006404,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31501,
+      "family": "rebound-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.4736190070016164,
+      "old": 0.07428504040236314,
+      "same_budget": 0.07428504040236314,
+      "new": 0.07428504040236314,
+      "old_s": 0.0853144449993124,
+      "same_budget_s": 0.05383557399909478,
+      "new_s": 0.05504911699972581,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31501,
+      "family": "composite-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.4736190070016164,
+      "old": 0.09210436999268568,
+      "same_budget": 0.09210436999268568,
+      "new": 0.09210436999268568,
+      "old_s": 0.08425604200056114,
+      "same_budget_s": 0.05203648099995917,
+      "new_s": 0.04965190700022504,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31501,
+      "family": "composite-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.4736190070016164,
+      "old": 0.08664045830252058,
+      "same_budget": 0.08664045830252058,
+      "new": 0.08664045830252058,
+      "old_s": 0.08264288899954408,
+      "same_budget_s": 0.05194096399827686,
+      "new_s": 0.049260330999459256,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31501,
+      "family": "unrelated-linear",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.4736190070016164,
+      "old": 0.03434661907404825,
+      "same_budget": 0.03434661907404825,
+      "new": 0.03434661907404825,
+      "old_s": 0.06872925100105931,
+      "same_budget_s": 0.04748764000032679,
+      "new_s": 0.044586584001081064,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31502,
+      "family": "rebound-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.3618451490001462,
+      "old": 0.05820115932584571,
+      "same_budget": 0.05820115932584571,
+      "new": 0.05820115932584571,
+      "old_s": 0.08127852399957192,
+      "same_budget_s": 0.052588112999728764,
+      "new_s": 0.049960910000663716,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31502,
+      "family": "rebound-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.3618451490001462,
+      "old": 0.10935136159996384,
+      "same_budget": 0.10935136159996384,
+      "new": 0.10935136159996384,
+      "old_s": 0.08141545099897485,
+      "same_budget_s": 0.04900518799877318,
+      "new_s": 0.052990218999184435,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31502,
+      "family": "composite-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.3618451490001462,
+      "old": 0.05869253355085898,
+      "same_budget": 0.05869253355085898,
+      "new": 0.05869253355085898,
+      "old_s": 0.0913546600004338,
+      "same_budget_s": 0.049604273999648285,
+      "new_s": 0.049764565999794286,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31502,
+      "family": "composite-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.3618451490001462,
+      "old": 0.10104372469199883,
+      "same_budget": 0.10104372469199883,
+      "new": 0.10104372469199883,
+      "old_s": 0.08387964199937414,
+      "same_budget_s": 0.04936058199928084,
+      "new_s": 0.04939686899888329,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31502,
+      "family": "unrelated-linear",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.3618451490001462,
+      "old": 0.04966583298065209,
+      "same_budget": 0.04966583298065209,
+      "new": 0.04966583298065209,
+      "old_s": 0.06875430100080848,
+      "same_budget_s": 0.04349884700059192,
+      "new_s": 0.04397668199999316,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31503,
+      "family": "rebound-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.43099569200057886,
+      "old": 0.10278706141407874,
+      "same_budget": 0.10278706141407874,
+      "new": 0.10278706141407874,
+      "old_s": 0.08562270299989905,
+      "same_budget_s": 0.04910682999980054,
+      "new_s": 0.051416102000075625,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31503,
+      "family": "rebound-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.43099569200057886,
+      "old": 0.08455665343807336,
+      "same_budget": 0.08455665343807336,
+      "new": 0.08455665343807336,
+      "old_s": 0.08488791399940965,
+      "same_budget_s": 0.05158843299977889,
+      "new_s": 0.0517697909999697,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31503,
+      "family": "composite-product",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.43099569200057886,
+      "old": 0.09481650151929955,
+      "same_budget": 0.09481650151929955,
+      "new": 0.09481650151929955,
+      "old_s": 0.07768717500039202,
+      "same_budget_s": 0.04727238600025885,
+      "new_s": 0.04814182100017206,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31503,
+      "family": "composite-rational",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.43099569200057886,
+      "old": 0.10998221109675985,
+      "same_budget": 0.10998221109675985,
+      "new": 0.10998221109675985,
+      "old_s": 0.08495272000072873,
+      "same_budget_s": 0.05167749900101626,
+      "new_s": 0.04649709799923585,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31503,
+      "family": "unrelated-linear",
+      "source": [
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x0*x1))"
+        },
+        {
+          "family": "sin-product",
+          "accepted": true,
+          "expression": "0 +1*sin((x2*x3))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x0+x1))"
+        },
+        {
+          "family": "cos-sum",
+          "accepted": true,
+          "expression": "0 +1*cos((x2+x3))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+        },
+        {
+          "family": "rational",
+          "accepted": true,
+          "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+        }
+      ],
+      "templates": [
+        {
+          "template": [
+            "/",
+            [
+              "port",
+              0
+            ],
+            [
+              "+",
+              1.0,
+              [
+                "^",
+                [
+                  "port",
+                  0
+                ],
+                2.0
+              ]
+            ]
+          ],
+          "sources": [
+            "rational-0",
+            "rational-1"
+          ],
+          "arity": 1
+        },
+        {
+          "template": [
+            "cos",
+            [
+              "+",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "cos-sum-0",
+            "cos-sum-1"
+          ],
+          "arity": 2
+        },
+        {
+          "template": [
+            "sin",
+            [
+              "*",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          "sources": [
+            "sin-product-0",
+            "sin-product-1"
+          ],
+          "arity": 2
+        }
+      ],
+      "prep_seconds": 0.43099569200057886,
+      "old": 0.0279573715195622,
+      "same_budget": 0.0279573715195622,
+      "new": 0.0279573715195622,
+      "old_s": 0.09358539599998039,
+      "same_budget_s": 0.05011189300057595,
+      "new_s": 0.048485643999811145,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 99,
+      "new_n": 99,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 171,
+      "orbits": 99,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    }
+  ],
+  "signed": [
+    {
+      "seed": 31531,
+      "d": 8,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.12858200000118813,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.04119221592024894,
+      "same_budget": 0.04119221592024894,
+      "new": 0.04119221592024894,
+      "old_s": 0.12835737199930009,
+      "same_budget_s": 0.0927397049999854,
+      "new_s": 0.09080926700153213,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 128,
+      "new_n": 128,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 128,
+      "orbits": 128,
+      "skipped": 0,
+      "signed_replays": 56,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31531,
+      "d": 16,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.12858200000118813,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.04021503862534247,
+      "same_budget": 0.04021503862534247,
+      "new": 0.04021503862534247,
+      "old_s": 0.3869769129996712,
+      "same_budget_s": 0.26604229399890755,
+      "new_s": 0.2621171470000263,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 512,
+      "new_n": 512,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 512,
+      "orbits": 512,
+      "skipped": 0,
+      "signed_replays": 240,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31532,
+      "d": 8,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.11951582599976973,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.037616224302317224,
+      "same_budget": 0.037616224302317224,
+      "new": 0.037616224302317224,
+      "old_s": 0.1719035909991362,
+      "same_budget_s": 0.13822046699897328,
+      "new_s": 0.11574404400016647,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 128,
+      "new_n": 128,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 128,
+      "orbits": 128,
+      "skipped": 0,
+      "signed_replays": 56,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31532,
+      "d": 16,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.11951582599976973,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.03854715889157261,
+      "same_budget": 0.03854715889157261,
+      "new": 0.03854715889157261,
+      "old_s": 0.5015236159997585,
+      "same_budget_s": 0.3621292309999262,
+      "new_s": 0.380746894999902,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 512,
+      "new_n": 512,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 512,
+      "orbits": 512,
+      "skipped": 0,
+      "signed_replays": 240,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31533,
+      "d": 8,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.1479219720004039,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.03511592694860507,
+      "same_budget": 0.03511592694860507,
+      "new": 0.03511592694860507,
+      "old_s": 0.13470802499978163,
+      "same_budget_s": 0.10054969900011201,
+      "new_s": 0.09889144199951261,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 128,
+      "new_n": 128,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 128,
+      "orbits": 128,
+      "skipped": 0,
+      "signed_replays": 56,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31533,
+      "d": 16,
+      "source": [
+        {
+          "expression": "0 -0.5*(sin((x1-x0))+sin((x1-x0)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 -0.5*(sin((x3-x2))+sin((x3-x2)))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x0-x1))",
+          "accepted": true
+        },
+        {
+          "expression": "0 +1*cos((x2-x3))",
+          "accepted": true
+        }
+      ],
+      "prep_seconds": 0.1479219720004039,
+      "templates": [
+        [
+          "+",
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ],
+          [
+            "sin",
+            [
+              "-",
+              [
+                "port",
+                0
+              ],
+              [
+                "port",
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          "cos",
+          [
+            "-",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ]
+      ],
+      "old": 0.0356927643458474,
+      "same_budget": 0.0356927643458474,
+      "new": 0.0356927643458474,
+      "old_s": 0.36117378800008737,
+      "same_budget_s": 0.2515064750004967,
+      "new_s": 0.23396890199910558,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 512,
+      "new_n": 512,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 512,
+      "orbits": 512,
+      "skipped": 0,
+      "signed_replays": 240,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    }
+  ],
+  "wide_full": [
+    {
+      "seed": 31511,
+      "d": 16,
+      "prep_seconds": 0.2132899179996457,
+      "old": 0.05041209736012742,
+      "same_budget": 0.05041209736012742,
+      "new": 0.05041209736012742,
+      "old_s": 0.11463401000037265,
+      "same_budget_s": 0.06786622900108341,
+      "new_s": 0.07147810399874288,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 136,
+      "new_n": 136,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 256,
+      "orbits": 136,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31511,
+      "d": 24,
+      "prep_seconds": 0.2132899179996457,
+      "old": 0.050605110505689686,
+      "same_budget": 0.050605110505689686,
+      "new": 0.050605110505689686,
+      "old_s": 0.18703311399985978,
+      "same_budget_s": 0.10437789000025077,
+      "new_s": 0.09900811999978032,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 300,
+      "new_n": 300,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 576,
+      "orbits": 300,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31511,
+      "d": 32,
+      "prep_seconds": 0.2132899179996457,
+      "old": 0.05341877286002473,
+      "same_budget": 0.05341877286002473,
+      "new": 0.05341877286002473,
+      "old_s": 0.30497793600079603,
+      "same_budget_s": 0.14046769900051004,
+      "new_s": 0.1384305999999924,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 528,
+      "new_n": 528,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 1024,
+      "orbits": 528,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31512,
+      "d": 16,
+      "prep_seconds": 0.13537254400034726,
+      "old": 0.04843184374877789,
+      "same_budget": 0.04843184374877789,
+      "new": 0.04843184374877789,
+      "old_s": 0.24773299700063944,
+      "same_budget_s": 0.15293477900013386,
+      "new_s": 0.19955976699930034,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 136,
+      "new_n": 136,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 256,
+      "orbits": 136,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31512,
+      "d": 24,
+      "prep_seconds": 0.13537254400034726,
+      "old": 0.05020008059381981,
+      "same_budget": 0.05020008059381981,
+      "new": 0.05020008059381981,
+      "old_s": 0.24112438099837163,
+      "same_budget_s": 0.15789734800091537,
+      "new_s": 0.15165354799864872,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 300,
+      "new_n": 300,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 576,
+      "orbits": 300,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31512,
+      "d": 32,
+      "prep_seconds": 0.13537254400034726,
+      "old": 0.06273107640581212,
+      "same_budget": 0.06273107640581212,
+      "new": 0.06273107640581212,
+      "old_s": 0.35675990100025956,
+      "same_budget_s": 0.13672337500065623,
+      "new_s": 0.1606478749999951,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 528,
+      "new_n": 528,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 1024,
+      "orbits": 528,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31513,
+      "d": 16,
+      "prep_seconds": 0.10732602500138455,
+      "old": 0.05140977831122497,
+      "same_budget": 0.05140977831122497,
+      "new": 0.05140977831122497,
+      "old_s": 0.11507272999915585,
+      "same_budget_s": 0.07414244699975825,
+      "new_s": 0.07138199400105805,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 136,
+      "new_n": 136,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 256,
+      "orbits": 136,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31513,
+      "d": 24,
+      "prep_seconds": 0.10732602500138455,
+      "old": 0.0553665313464213,
+      "same_budget": 0.0553665313464213,
+      "new": 0.0553665313464213,
+      "old_s": 0.18127564499991422,
+      "same_budget_s": 0.10205388699978357,
+      "new_s": 0.09826315899954352,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 300,
+      "new_n": 300,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 576,
+      "orbits": 300,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "seed": 31513,
+      "d": 32,
+      "prep_seconds": 0.10732602500138455,
+      "old": 0.054207913272467344,
+      "same_budget": 0.054207913272467344,
+      "new": 0.054207913272467344,
+      "old_s": 0.29723674100023345,
+      "same_budget_s": 0.16855315499924473,
+      "new_s": 0.13892495199979749,
+      "old_route": "abstract",
+      "same_route": "abstract",
+      "new_route": "abstract",
+      "old_n": 528,
+      "new_n": 528,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 1024,
+      "orbits": 528,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    }
+  ],
+  "natural": [
+    {
+      "name": "fair",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.2914341390005575,
+      "old": 1.0205149560157363,
+      "same_budget": 1.0205149560157363,
+      "new": 1.0205149560157363,
+      "old_s": 0.09067854000022635,
+      "same_budget_s": 0.09363819299869647,
+      "new_s": 0.08529444200030412,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "fair",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.3922162050002953,
+      "old": 0.9782968083778639,
+      "same_budget": 0.9782968083778639,
+      "new": 0.9782968083778639,
+      "old_s": 0.03588196499913465,
+      "same_budget_s": 0.03893876199981605,
+      "new_s": 0.03545889000088209,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "randhie",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.408156853998662,
+      "old": 0.9783248490663885,
+      "same_budget": 0.9783248490663885,
+      "new": 0.9783248490663885,
+      "old_s": 0.14046729500114452,
+      "same_budget_s": 0.11655882400009432,
+      "new_s": 0.11265945999912219,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "randhie",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.35176998199858645,
+      "old": 0.9659309958190123,
+      "same_budget": 0.9659309958190123,
+      "new": 0.9659309958190123,
+      "old_s": 0.14905175099920598,
+      "same_budget_s": 0.14425797399962903,
+      "new_s": 0.137187851998533,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "digits_same",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.3307978600005299,
+      "old": 0.840082738183069,
+      "same_budget": 0.840082738183069,
+      "new": 0.840082738183069,
+      "old_s": 0.07882253699972352,
+      "same_budget_s": 0.08740751599907526,
+      "new_s": 0.09045268800036865,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "digits_same",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.3654615279992868,
+      "old": 0.8574920346535722,
+      "same_budget": 0.8574920346535722,
+      "new": 0.8574920346535722,
+      "old_s": 0.08223939399977098,
+      "same_budget_s": 0.07826218599984713,
+      "new_s": 0.07924231300057727,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "digits_cross",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.3676069169996481,
+      "old": 0.7446874338481497,
+      "same_budget": 0.7446874338481497,
+      "new": 0.7446874338481497,
+      "old_s": 0.08250956099982432,
+      "same_budget_s": 0.08792347400049039,
+      "new_s": 0.0781441380004253,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "digits_cross",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.44650862499838695,
+      "old": 0.7280276664665504,
+      "same_budget": 0.7280276664665504,
+      "new": 0.7280276664665504,
+      "old_s": 0.0782751240003563,
+      "same_budget_s": 0.0760107740006788,
+      "new_s": 0.07671492100053001,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "wdbc_same",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.017130507998444955,
+      "old": 0.63566110186321,
+      "same_budget": 0.63566110186321,
+      "new": 0.63566110186321,
+      "old_s": 0.02822949900109961,
+      "same_budget_s": 0.025848098999631475,
+      "new_s": 0.027080239000497386,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "wdbc_same",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.018918560001111473,
+      "old": 0.6934663387580942,
+      "same_budget": 0.6934663387580942,
+      "new": 0.6934663387580942,
+      "old_s": 0.03394544300135749,
+      "same_budget_s": 0.03411403999962204,
+      "new_s": 0.0342468260005262,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "wdbc_cross",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.020138194999162806,
+      "old": 0.63566110186321,
+      "same_budget": 0.63566110186321,
+      "new": 0.63566110186321,
+      "old_s": 0.028712851999443956,
+      "same_budget_s": 0.03166370100007043,
+      "new_s": 0.03331038499891292,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "wdbc_cross",
+      "seed": 31522,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.021584763999271672,
+      "old": 0.7220330615088696,
+      "same_budget": 0.7220330615088696,
+      "new": 0.7220330615088696,
+      "old_s": 0.02890793299957295,
+      "same_budget_s": 0.030193718999726116,
+      "new_s": 0.030182391999915126,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "diabetes",
+      "seed": 31521,
+      "source": [
+        true,
+        true
+      ],
+      "templates": 0,
+      "prep_seconds": 0.020122903999435948,
+      "old": 0.7905604246899894,
+      "same_budget": 0.7905604246899894,
+      "new": 0.7905604246899894,
+      "old_s": 0.03341502900002524,
+      "same_budget_s": 0.03322066900000209,
+      "new_s": 0.034540626000307384,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    },
+    {
+      "name": "diabetes",
+      "seed": 31522,
+      "source": [
+        true,
+        false
+      ],
+      "templates": 0,
+      "prep_seconds": 0.021458707000419963,
+      "old": 0.6896465330888985,
+      "same_budget": 0.6896465330888985,
+      "new": 0.6896465330888985,
+      "old_s": 0.02955503500015766,
+      "same_budget_s": 0.026736122999864165,
+      "new_s": 0.026844871001230786,
+      "old_route": "baseline",
+      "same_route": "baseline",
+      "new_route": "baseline",
+      "old_n": 0,
+      "new_n": 0,
+      "max_delta": 0.0,
+      "same_config": true,
+      "raw_bindings": 0,
+      "orbits": 0,
+      "skipped": 0,
+      "signed_replays": 0,
+      "fold_diff": 0.0,
+      "archive_error_diff": 0.0,
+      "archive_route_equal": true,
+      "archive_candidates_equal": true
+    }
+  ]
+}

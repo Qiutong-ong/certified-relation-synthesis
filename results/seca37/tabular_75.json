@@ -1,0 +1,3406 @@
+[
+  {
+    "name": "digits_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 154,
+    "outputs": 16,
+    "nrmse": [
+      0.9970946319195338,
+      2.1769259786966306,
+      0.9970946319195338,
+      0.9966824715381526,
+      0.9981380826704753,
+      0.9970946319195338,
+      0.8948169958823913,
+      0.8916249325092486,
+      0.9340513400104028,
+      0.8947151551791586
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05079203700006474,
+    "seconds": 0.022010317999956897
+  },
+  {
+    "name": "digits_0",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 130,
+    "outputs": 16,
+    "nrmse": [
+      0.8753566194513378,
+      2.155801221681274,
+      0.8747098994720178,
+      0.8753566194513378,
+      0.8753566194513378,
+      0.8747098994720178,
+      0.8937334754341216,
+      0.8921374089571045,
+      0.8603607597240243,
+      0.8937334754341216
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 8.051131151128107e-05,
+      "worst_group_gain": 8.051131151128105e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05079203700006474,
+    "seconds": 0.020130087000325148
+  },
+  {
+    "name": "digits_0",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 82,
+    "outputs": 16,
+    "nrmse": [
+      0.8389329712885636,
+      2.133753210750268,
+      0.8396922859535744,
+      0.8386816931900536,
+      0.8389329712885636,
+      0.8389329712885636,
+      0.8243864006007736,
+      0.8241429632339812,
+      0.8348507194986029,
+      0.8244520526740495
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05079203700006474,
+    "seconds": 0.032315604999894276
+  },
+  {
+    "name": "digits_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 158,
+    "outputs": 16,
+    "nrmse": [
+      0.7065871409174247,
+      1.17388651830728,
+      0.6882838257353274,
+      0.6962319001686907,
+      0.7049882216296168,
+      0.6882838257353274,
+      0.6880261826381706,
+      0.6795045705170145,
+      0.7242709981259516,
+      0.6834276216486688
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0044560395997980135,
+      "worst_group_gain": 0.0044560395997980135,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04847407699980977,
+    "seconds": 0.023409653999806324
+  },
+  {
+    "name": "digits_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 134,
+    "outputs": 16,
+    "nrmse": [
+      0.6298932981935348,
+      1.1654592861583677,
+      0.6146492835313393,
+      0.6148560669875693,
+      0.6252879985629747,
+      0.6252879985629747,
+      0.5996026872236905,
+      0.589514862712614,
+      0.5859430429008978,
+      0.5972441235318411
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.0004379715099721217,
+      "worst_group_gain": 0.00043797150997212177,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04847407699980977,
+    "seconds": 0.02779689699946175
+  },
+  {
+    "name": "digits_1",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 86,
+    "outputs": 16,
+    "nrmse": [
+      0.5516368731361364,
+      1.1924491809427644,
+      0.5491918152993327,
+      0.54992782765271,
+      0.5511764544208825,
+      0.5491918152993327,
+      0.5232372586287624,
+      0.5230883753724824,
+      0.5240359952620647,
+      0.5231350554723047
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0011504971845858578,
+      "worst_group_gain": 0.001150497184585858,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04847407699980977,
+    "seconds": 0.038603805000093416
+  },
+  {
+    "name": "digits_2",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 153,
+    "outputs": 16,
+    "nrmse": [
+      0.8925555717024743,
+      1.3381736933529527,
+      0.9241132183926737,
+      0.9185498562465167,
+      0.886224994073092,
+      0.8962007948490983,
+      0.8806384087990525,
+      0.8779754864208679,
+      0.9022261082071019,
+      0.8778002149476621
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.5,
+      "empirical_gain": 0.000694590702024073,
+      "worst_group_gain": 0.000694590702024073,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.051826187999722606,
+    "seconds": 0.018332747000386007
+  },
+  {
+    "name": "digits_2",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 129,
+    "outputs": 16,
+    "nrmse": [
+      0.7350029648638216,
+      1.3363511743790675,
+      0.729756277565212,
+      0.7344115954004701,
+      0.7350140192001762,
+      0.729756277565212,
+      0.6882775908735242,
+      0.6858705147672279,
+      0.712258678648738,
+      0.6873332688848718
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.001243502150084766,
+      "worst_group_gain": 0.001243502150084766,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.051826187999722606,
+    "seconds": 0.02295057699939207
+  },
+  {
+    "name": "digits_2",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 81,
+    "outputs": 16,
+    "nrmse": [
+      0.6390755911179489,
+      1.3501601936248226,
+      0.636363504304303,
+      0.6358565370653639,
+      0.6382397843249884,
+      0.6358565370653639,
+      0.6191838041974758,
+      0.6158845307541296,
+      0.6169196539609052,
+      0.6183836756885102
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0004082933672163473,
+      "worst_group_gain": 0.0004082933672163473,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.051826187999722606,
+    "seconds": 0.03487198899983923
+  },
+  {
+    "name": "digits_3",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 159,
+    "outputs": 16,
+    "nrmse": [
+      0.9611247095851834,
+      1.4179228024614536,
+      0.9330491877335414,
+      0.9334212951438895,
+      0.9520938962998126,
+      0.9520938962998126,
+      0.9449345515659239,
+      0.9345848700307234,
+      0.9282956578718888,
+      0.9426014593584474
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.0022163541572771165,
+      "worst_group_gain": 0.0022163541572771165,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04979600099977688,
+    "seconds": 0.01832003000072291
+  },
+  {
+    "name": "digits_3",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 135,
+    "outputs": 16,
+    "nrmse": [
+      0.8969468660112346,
+      1.414240606857558,
+      0.8703895159404872,
+      0.8939832884085327,
+      0.8943646635776855,
+      0.8703895159404872,
+      0.849857706305984,
+      0.8497893186700439,
+      0.8374793964590224,
+      0.8492000393178786
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.001775983974470107,
+      "worst_group_gain": 0.001775983974470107,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04979600099977688,
+    "seconds": 0.02720274100011011
+  },
+  {
+    "name": "digits_3",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 87,
+    "outputs": 16,
+    "nrmse": [
+      0.801596372099245,
+      1.39911388453815,
+      0.7925098926178501,
+      0.7963070189587158,
+      0.8004417861763258,
+      0.7925098926178501,
+      0.7852092406271541,
+      0.7852092406271541,
+      0.7723502678283366,
+      0.7851282680353604
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0008008639056685294,
+      "worst_group_gain": 0.0008008639056685294,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04979600099977688,
+    "seconds": 0.03494336200037651
+  },
+  {
+    "name": "digits_4",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 157,
+    "outputs": 16,
+    "nrmse": [
+      0.8322757777090027,
+      1.319779889087748,
+      0.8147669501609992,
+      0.8194180951595338,
+      0.829516294750618,
+      0.8147669501609992,
+      0.824458106121071,
+      0.8227226778897704,
+      0.8087968563337092,
+      0.8223346613188169
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.002424251356726697,
+      "worst_group_gain": 0.002424251356726697,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04967150300035428,
+    "seconds": 0.022715679000612
+  },
+  {
+    "name": "digits_4",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 133,
+    "outputs": 16,
+    "nrmse": [
+      0.7644622333802003,
+      1.3098574941371262,
+      0.7556441994474615,
+      0.7545188470005053,
+      0.7608088353837597,
+      0.7568990132129713,
+      0.7370395112273033,
+      0.7298217030050467,
+      0.7115376767838482,
+      0.7343180237857982
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.5,
+      "empirical_gain": 0.0014700632088216585,
+      "worst_group_gain": 0.0014700632088216585,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04967150300035428,
+    "seconds": 0.022068116000809823
+  },
+  {
+    "name": "digits_4",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 85,
+    "outputs": 16,
+    "nrmse": [
+      0.7449893677320031,
+      1.3101896139280254,
+      0.7352809318762276,
+      0.7344072200275514,
+      0.7418381607763985,
+      0.7418381607763985,
+      0.7259931403411504,
+      0.7129880192150994,
+      0.7013144785537688,
+      0.7232990313592019
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.00019695077669572197,
+      "worst_group_gain": 0.00019695077669572205,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04967150300035428,
+    "seconds": 0.035259014000075695
+  },
+  {
+    "name": "digits_5",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 158,
+    "outputs": 16,
+    "nrmse": [
+      0.8968137601020069,
+      1.2563247987723507,
+      0.8860666509378755,
+      0.8860666509378755,
+      0.8944030680697953,
+      0.8860666509378755,
+      0.8565129591453405,
+      0.8506714585291675,
+      0.8472248417842421,
+      0.8559326884042676
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0028302232431529697,
+      "worst_group_gain": 0.0028302232431529697,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07236136000028637,
+    "seconds": 0.032339043999854766
+  },
+  {
+    "name": "digits_5",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 134,
+    "outputs": 16,
+    "nrmse": [
+      0.8451522760720814,
+      1.263431650171425,
+      0.8386266890227978,
+      0.8390909535441538,
+      0.8442177776409294,
+      0.8386266890227978,
+      0.8308787535771952,
+      0.8307313593575649,
+      0.8254903320342577,
+      0.8312125623999124
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.00025517157092360207,
+      "worst_group_gain": 0.00025517157092360223,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07236136000028637,
+    "seconds": 0.03758053599995037
+  },
+  {
+    "name": "digits_5",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 86,
+    "outputs": 16,
+    "nrmse": [
+      0.7933658123385602,
+      1.2712634680352404,
+      0.7875399780900164,
+      0.7883374887375113,
+      0.792345879034492,
+      0.7875399780900164,
+      0.759452057491357,
+      0.7550576497779531,
+      0.7555229765770489,
+      0.7585876075723941
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.000777944045306691,
+      "worst_group_gain": 0.000777944045306691,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07236136000028637,
+    "seconds": 0.06590851399960229
+  },
+  {
+    "name": "digits_6",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 157,
+    "outputs": 16,
+    "nrmse": [
+      0.8315377600795132,
+      1.6026666465326025,
+      0.8191543461619493,
+      0.8231509886553385,
+      0.8296328119750448,
+      0.8267354574521336,
+      0.8733132633945894,
+      0.8611419805038611,
+      0.8583730594241871,
+      0.8704049077698688
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.5,
+      "empirical_gain": 5.867610883237319e-05,
+      "worst_group_gain": 5.867610883237319e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07641196900021896,
+    "seconds": 0.03006567800002813
+  },
+  {
+    "name": "digits_6",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 133,
+    "outputs": 16,
+    "nrmse": [
+      0.8308573461343968,
+      1.5863701299337434,
+      0.8249031605796533,
+      0.8250527229916207,
+      0.8294160773688638,
+      0.8250527229916207,
+      0.8417568800748423,
+      0.8384521631170306,
+      0.8368984736171119,
+      0.8412344130410638
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0005149812550582857,
+      "worst_group_gain": 0.0005149812550582857,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07641196900021896,
+    "seconds": 0.024500735999936296
+  },
+  {
+    "name": "digits_6",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 85,
+    "outputs": 16,
+    "nrmse": [
+      0.7910660575386299,
+      1.5466660974878295,
+      0.7861534652788914,
+      0.7894725407645193,
+      0.7908354238695037,
+      0.7861534652788914,
+      0.7506403033073709,
+      0.747206934457949,
+      0.7587354935264471,
+      0.7495640417686477
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.000965356602042913,
+      "worst_group_gain": 0.000965356602042913,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07641196900021896,
+    "seconds": 0.03490979299931496
+  },
+  {
+    "name": "digits_7",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 155,
+    "outputs": 16,
+    "nrmse": [
+      0.818800482107418,
+      1.2894202480220978,
+      0.8229614730863607,
+      0.8146614946544938,
+      0.8109105097191048,
+      0.8109105097191048,
+      0.8331556206208891,
+      0.8095863962926918,
+      0.8396536764220558,
+      0.8232872893906522
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.0017267342307805897,
+      "worst_group_gain": 0.0017267342307805897,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04778068399991753,
+    "seconds": 0.018449400999998034
+  },
+  {
+    "name": "digits_7",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 131,
+    "outputs": 16,
+    "nrmse": [
+      0.8004281733767749,
+      1.2946397582497287,
+      0.7828203176622133,
+      0.7824099455542382,
+      0.7934062953271697,
+      0.7824099455542382,
+      0.6985500575957201,
+      0.6903529846120001,
+      0.7315852851795198,
+      0.6964994325267562
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.002817791535992738,
+      "worst_group_gain": 0.002817791535992737,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04778068399991753,
+    "seconds": 0.02326358100071957
+  },
+  {
+    "name": "digits_7",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 83,
+    "outputs": 16,
+    "nrmse": [
+      0.6400771361766054,
+      1.2420481732581734,
+      0.6386098455481598,
+      0.6385538175416521,
+      0.6383007849395191,
+      0.6377466500991273,
+      0.6275063972267256,
+      0.6232655926463663,
+      0.6074413038927162,
+      0.6271531758638851
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.25,
+      "empirical_gain": 2.384492207665484e-06,
+      "worst_group_gain": 2.384492207665484e-06,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04778068399991753,
+    "seconds": 0.03608849800002645
+  },
+  {
+    "name": "digits_8",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 150,
+    "outputs": 16,
+    "nrmse": [
+      0.9401395404291806,
+      1.2278900825108638,
+      0.9267913952491468,
+      0.9396364219790778,
+      0.9392928115097519,
+      0.9267913952491468,
+      0.9944210118703789,
+      0.9769109952008309,
+      0.9374151329189707,
+      0.9930358903203529
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.004722046513281751,
+      "worst_group_gain": 0.004722046513281751,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07024695000018255,
+    "seconds": 0.03172999999969761
+  },
+  {
+    "name": "digits_8",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 126,
+    "outputs": 16,
+    "nrmse": [
+      0.8175503569840935,
+      1.2380734555344632,
+      0.8154216519239936,
+      0.8152081001715674,
+      0.8154419035433925,
+      0.8154419035433925,
+      0.7850441888932719,
+      0.7831872295505794,
+      0.7822075947279226,
+      0.7842041516491435
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.0003056543135207582,
+      "worst_group_gain": 0.0003056543135207582,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07024695000018255,
+    "seconds": 0.040911094999501074
+  },
+  {
+    "name": "digits_8",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 78,
+    "outputs": 16,
+    "nrmse": [
+      0.7820534023246406,
+      1.2401194200690153,
+      0.7813306121901843,
+      0.7813069441768117,
+      0.7816112130261585,
+      0.7813069441768117,
+      0.7572933237635147,
+      0.7559100787212631,
+      0.7397250830983335,
+      0.7567338139950108
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.00022819584675701674,
+      "worst_group_gain": 0.00022819584675701676,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.07024695000018255,
+    "seconds": 0.03848687299978337
+  },
+  {
+    "name": "digits_9",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 156,
+    "outputs": 16,
+    "nrmse": [
+      1.0930917877990367,
+      1.7306169549462447,
+      1.0725017474026706,
+      1.092581206140039,
+      1.0927783007855385,
+      1.0725017474026706,
+      0.977020623124609,
+      0.9499859490251563,
+      0.9489280016671018,
+      0.9698398934241095
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0025711414375556934,
+      "worst_group_gain": 0.0025711414375556934,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.08014237799943658,
+    "seconds": 0.029567660999418877
+  },
+  {
+    "name": "digits_9",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 132,
+    "outputs": 16,
+    "nrmse": [
+      0.9416085742228422,
+      1.7245142329593393,
+      0.9207058494906056,
+      0.9261965249391025,
+      0.9380194323186183,
+      0.9207058494906056,
+      0.8733826741797297,
+      0.8723804160892218,
+      0.865721320416056,
+      0.8731175312804813
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0019746325608425157,
+      "worst_group_gain": 0.0019746325608425157,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.08014237799943658,
+    "seconds": 0.04009453500020754
+  },
+  {
+    "name": "digits_9",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 84,
+    "outputs": 16,
+    "nrmse": [
+      0.8312210139732085,
+      1.7341596589936215,
+      0.8240485093321419,
+      0.82561856223345,
+      0.8302678113880887,
+      0.8302678113880887,
+      0.806515159196782,
+      0.806429688700986,
+      0.8543018766828845,
+      0.8060841613460604
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 6.188402728463795e-05,
+      "worst_group_gain": 6.188402728463797e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.08014237799943658,
+    "seconds": 0.06196435199944972
+  },
+  {
+    "name": "wine_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 35,
+    "outputs": 4,
+    "nrmse": [
+      0.9465936375371061,
+      3.1065354791040876,
+      0.9605875925073063,
+      0.9465936375371061,
+      0.9465936375371061,
+      0.9465936375371061,
+      0.931056168078346,
+      0.9311947593140817,
+      0.931056168078346,
+      0.931056168078346
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_0/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005560199999308679,
+    "seconds": 0.02392605499971978
+  },
+  {
+    "name": "wine_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 47,
+    "outputs": 4,
+    "nrmse": [
+      0.9844643198093167,
+      1.9574012154086178,
+      0.9844643198093167,
+      0.9844643198093167,
+      0.9844643198093167,
+      0.9844643198093167,
+      0.9742157880890895,
+      0.9742157880890895,
+      0.9456209473575534,
+      0.9742157880890895
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_1/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.007282735999979195,
+    "seconds": 0.025698647000353958
+  },
+  {
+    "name": "wine_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 23,
+    "outputs": 4,
+    "nrmse": [
+      0.9762856007316726,
+      2.00263871613707,
+      0.9742581290835154,
+      0.9762856007316726,
+      0.9762856007316726,
+      0.9750684178533687,
+      0.9898791344974452,
+      0.9914123361639238,
+      1.0019091254200378,
+      0.9898147642098687
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.5,
+      "empirical_gain": 0.00037839312180824766,
+      "worst_group_gain": 0.00037839312180824766,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wine_1/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.007282735999979195,
+    "seconds": 0.030859639000482275
+  },
+  {
+    "name": "wine_2",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 24,
+    "outputs": 4,
+    "nrmse": [
+      1.1910587871340717,
+      3.3912661982354497,
+      1.1910587871340717,
+      1.1910587871340717,
+      1.1910587871340717,
+      1.1910587871340717,
+      1.0475011489463706,
+      1.0475011489463706,
+      1.0515469245350002,
+      1.0475011489463706
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_2/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005956237999271252,
+    "seconds": 0.02205447300002561
+  },
+  {
+    "name": "wdbc_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 188,
+    "outputs": 4,
+    "nrmse": [
+      0.5402787968694912,
+      0.4907094352891504,
+      0.47768193243467383,
+      0.47715569050118317,
+      0.47977658901049236,
+      0.47715569050118317,
+      0.4835902882741033,
+      0.47863788650372546,
+      0.4319941383121583,
+      0.47897238919067053
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.09179787752888298,
+      "worst_group_gain": 0.09179787752888298,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wdbc_0/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.018728230000306212,
+    "seconds": 0.02611827100008668
+  },
+  {
+    "name": "wdbc_0",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 164,
+    "outputs": 4,
+    "nrmse": [
+      0.420620801988841,
+      0.4931217882384253,
+      0.39902529082477817,
+      0.40298698322746124,
+      0.4062077870454523,
+      0.39902529082477817,
+      0.3813752265457176,
+      0.36594415457867074,
+      0.36594415457867074,
+      0.3667476914802024
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0598183982853395,
+      "worst_group_gain": 0.0598183982853395,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wdbc_0/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.018728230000306212,
+    "seconds": 0.0346699539995825
+  },
+  {
+    "name": "wdbc_0",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 116,
+    "outputs": 4,
+    "nrmse": [
+      0.3321584171204567,
+      0.5033197047331675,
+      0.32932543763519967,
+      0.3321584171204567,
+      0.33217732403824024,
+      0.32932543763519967,
+      0.32004338113086267,
+      0.31490118704579484,
+      0.31490118704579484,
+      0.3150336185620243
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.002588050820710667,
+      "worst_group_gain": 0.002588050820710668,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "wdbc_0/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.018728230000306212,
+    "seconds": 0.04496814600042853
+  },
+  {
+    "name": "wdbc_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 333,
+    "outputs": 4,
+    "nrmse": [
+      0.6734663309321045,
+      0.6084438673635841,
+      0.4658663339585632,
+      0.4634727022991846,
+      0.4803164937360298,
+      0.4658663339585632,
+      0.552703356432062,
+      0.468886672711136,
+      0.4576284316694455,
+      0.4727377445546244
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.374515167707752,
+      "worst_group_gain": 0.374515167707752,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wdbc_1/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00799255199945037,
+    "seconds": 0.01969981500042195
+  },
+  {
+    "name": "wdbc_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 309,
+    "outputs": 4,
+    "nrmse": [
+      0.4073730708829235,
+      0.6226836941129571,
+      0.42675214552948454,
+      0.43190819630288485,
+      0.42188963624571296,
+      0.4089562591619438,
+      0.4071612988002203,
+      0.4274169299901213,
+      0.4158115794311224,
+      0.42087347188667157
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.5,
+      "empirical_gain": 0.0007256721033762429,
+      "worst_group_gain": 0.0007256721033762429,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wdbc_1/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00799255199945037,
+    "seconds": 0.024010950999581837
+  },
+  {
+    "name": "wdbc_1",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 261,
+    "outputs": 4,
+    "nrmse": [
+      0.4130144501036844,
+      0.6398892020642737,
+      0.4414481976855097,
+      0.4439716380448856,
+      0.43628740086846196,
+      0.4439716380448856,
+      0.39774333302629344,
+      0.41051475951507593,
+      0.4199196023769659,
+      0.40849014478999385
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0019459308976606086,
+      "worst_group_gain": 0.001945930897660609,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "wdbc_1/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00799255199945037,
+    "seconds": 0.04419418199995562
+  },
+  {
+    "name": "diabetes_False",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 211,
+    "outputs": 4,
+    "nrmse": [
+      1.0395068835616081,
+      0.8548875011391234,
+      1.0000208594377773,
+      1.0294476203700933,
+      1.0307386638492744,
+      1.0000208594377773,
+      0.9233990474473311,
+      0.8863584380809564,
+      0.7709212076496018,
+      0.8912696336133314
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.00019759783153940028,
+      "worst_group_gain": 0.00019759783153940028,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "diabetes_False/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005906086999857507,
+    "seconds": 0.015988058999937493
+  },
+  {
+    "name": "diabetes_False",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 187,
+    "outputs": 4,
+    "nrmse": [
+      0.8816785258805062,
+      0.859100856340344,
+      0.8746719191456774,
+      0.8807601202101837,
+      0.8816785258805062,
+      0.8746719191456774,
+      0.8352215260025804,
+      0.830917731447965,
+      0.8112780612687158,
+      0.8283357230543482
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.00011017415515985512,
+      "worst_group_gain": 0.00011017415515985512,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "diabetes_False/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005906086999857507,
+    "seconds": 0.02757453300000634
+  },
+  {
+    "name": "diabetes_False",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 139,
+    "outputs": 4,
+    "nrmse": [
+      0.8174056698854394,
+      0.8513817928728874,
+      0.8187126784010331,
+      0.8187126784010331,
+      0.8146150311718215,
+      0.8187126784010331,
+      0.8065633088184222,
+      0.8072568927603735,
+      0.7993624766498604,
+      0.8036838242891782
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 2.6516477132496888e-05,
+      "worst_group_gain": 2.6516477132496888e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "diabetes_False/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005906086999857507,
+    "seconds": 0.04208284099968296
+  },
+  {
+    "name": "diabetes_True",
+    "n": 24,
+    "fit": 18,
+    "seed": 3703,
+    "test": 183,
+    "outputs": 4,
+    "nrmse": [
+      0.9782839820455184,
+      0.9040464084036813,
+      0.8962671601591344,
+      0.9355129043759716,
+      0.9465115767041876,
+      0.8962671601591344,
+      0.9270236661025679,
+      0.8457131467183105,
+      0.7972861258645896,
+      0.8565920940389213
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0002717122435572818,
+      "worst_group_gain": 0.0002717122435572818,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "diabetes_True/3703/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.009329135999905702,
+    "seconds": 0.01677083600043261
+  },
+  {
+    "name": "diabetes_True",
+    "n": 48,
+    "fit": 36,
+    "seed": 3703,
+    "test": 159,
+    "outputs": 4,
+    "nrmse": [
+      0.8468221826142789,
+      0.8893829727622012,
+      0.784390430163583,
+      0.7873606607339521,
+      0.8013471482666092,
+      0.7873606607339521,
+      0.866975608264166,
+      0.7923371884621132,
+      0.7921725493287298,
+      0.8044816906839277
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.00015375050289618696,
+      "worst_group_gain": 0.00015375050289618696,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "diabetes_True/3703/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.009329135999905702,
+    "seconds": 0.019883121000020765
+  },
+  {
+    "name": "diabetes_True",
+    "n": 96,
+    "fit": 72,
+    "seed": 3703,
+    "test": 111,
+    "outputs": 4,
+    "nrmse": [
+      0.8069688146402223,
+      0.9173678447155209,
+      0.7950353155587986,
+      0.7950353155587986,
+      0.7973315308613771,
+      0.7950353155587986,
+      0.8092937272101695,
+      0.8010219219052931,
+      0.7989977988998875,
+      0.8023198336622838
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 5.694754171304121e-05,
+      "worst_group_gain": 5.694754171304121e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "diabetes_True/3703/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.009329135999905702,
+    "seconds": 0.03840127900002699
+  },
+  {
+    "name": "digits_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 154,
+    "outputs": 16,
+    "nrmse": [
+      0.9486501060570003,
+      1.8900567822148246,
+      0.9486467410153713,
+      0.9480877209558082,
+      0.9486245887458097,
+      0.9486467410153713,
+      0.9429332294008238,
+      0.9430439607605193,
+      0.9437950910971873,
+      0.9429409507122474
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.00028445179214268144,
+      "worst_group_gain": 0.00028445179214268144,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_0/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.052203662000465556,
+    "seconds": 0.01833432800049195
+  },
+  {
+    "name": "digits_0",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 130,
+    "outputs": 16,
+    "nrmse": [
+      0.886514721831356,
+      1.8860701382375105,
+      0.8864997743889845,
+      0.8864543982715966,
+      0.886514721831356,
+      0.8864543982715966,
+      0.8632178746155358,
+      0.8632178746155358,
+      0.86225732349594,
+      0.8632178746155358
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 2.3555380900688253e-05,
+      "worst_group_gain": 2.355538090068826e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_0/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.052203662000465556,
+    "seconds": 0.023858939000092505
+  },
+  {
+    "name": "digits_0",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 82,
+    "outputs": 16,
+    "nrmse": [
+      0.8517080995999103,
+      1.8673589339324057,
+      0.851646265480285,
+      0.8517080995999103,
+      0.8517080995999103,
+      0.8517080995999103,
+      0.8207372428788484,
+      0.821147620656308,
+      0.8309503529190003,
+      0.8207372428788484
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_0/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.052203662000465556,
+    "seconds": 0.03319801300040126
+  },
+  {
+    "name": "digits_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 158,
+    "outputs": 16,
+    "nrmse": [
+      0.7737767243944914,
+      1.1584153052900275,
+      0.76448230551895,
+      0.7644676998249067,
+      0.7677712672181063,
+      0.7570690801000521,
+      0.7785739655977781,
+      0.7644588099841482,
+      0.751833924633456,
+      0.776204600556594
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.5,
+      "empirical_gain": 0.0015978633292200546,
+      "worst_group_gain": 0.0015978633292200546,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_1/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04854916800013598,
+    "seconds": 0.019803141000011237
+  },
+  {
+    "name": "digits_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 134,
+    "outputs": 16,
+    "nrmse": [
+      0.7370044885377082,
+      1.178082777502944,
+      0.7097945797019453,
+      0.7138176840358207,
+      0.7306345044923849,
+      0.7097945797019453,
+      0.6072842237781962,
+      0.6024712120295179,
+      0.5999800863315097,
+      0.6056277801096042
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.011314595520157912,
+      "worst_group_gain": 0.011314595520157912,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_1/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04854916800013598,
+    "seconds": 0.02865125199969043
+  },
+  {
+    "name": "digits_1",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 86,
+    "outputs": 16,
+    "nrmse": [
+      0.5435919045073626,
+      1.1621580701478624,
+      0.536851823271906,
+      0.5402880251561535,
+      0.5427610332767688,
+      0.536851823271906,
+      0.5275694002240972,
+      0.5274065410920097,
+      0.5241130058380807,
+      0.5275119999727835
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0005891055767829246,
+      "worst_group_gain": 0.0005891055767829248,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_1/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04854916800013598,
+    "seconds": 0.03833084000052622
+  },
+  {
+    "name": "digits_2",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 153,
+    "outputs": 16,
+    "nrmse": [
+      0.8617848217593582,
+      1.4019927400581311,
+      0.8607200604630595,
+      0.8608111742341784,
+      0.8614294329719049,
+      0.8607200604630595,
+      0.7637048174506776,
+      0.763148147137064,
+      0.7628295002425385,
+      0.7637048174506776
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.000287845052263916,
+      "worst_group_gain": 0.000287845052263916,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_2/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05353151799954503,
+    "seconds": 0.019659802000205673
+  },
+  {
+    "name": "digits_2",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 129,
+    "outputs": 16,
+    "nrmse": [
+      0.7010658166207187,
+      1.4189773224758195,
+      0.7016090250465794,
+      0.7003276255401288,
+      0.7005651413495176,
+      0.7005651413495176,
+      0.6679352254728834,
+      0.6655847932545619,
+      0.6660258066451358,
+      0.6672400969389852
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.00018263123694909735,
+      "worst_group_gain": 0.00018263123694909735,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_2/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05353151799954503,
+    "seconds": 0.025388347999978578
+  },
+  {
+    "name": "digits_2",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 81,
+    "outputs": 16,
+    "nrmse": [
+      0.6486384130622668,
+      1.4127739254375415,
+      0.6477762095532554,
+      0.6477447415891991,
+      0.6479782105015149,
+      0.6477447415891991,
+      0.6321992274915643,
+      0.6285944000549633,
+      0.6269112195302913,
+      0.6306539418644701
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 8.749645515137195e-05,
+      "worst_group_gain": 8.749645515137196e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_2/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05353151799954503,
+    "seconds": 0.03673093099951075
+  },
+  {
+    "name": "digits_3",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 159,
+    "outputs": 16,
+    "nrmse": [
+      0.9638604064928209,
+      1.5073937458602176,
+      0.948493633002401,
+      0.9633581017062389,
+      0.9634530400062343,
+      0.948493633002401,
+      1.0035920583795723,
+      1.0035435658482559,
+      0.9947926417395295,
+      1.0035920583795723
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0026052587397481907,
+      "worst_group_gain": 0.0026052587397481907,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_3/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.050929961999827356,
+    "seconds": 0.017538058000354795
+  },
+  {
+    "name": "digits_3",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 135,
+    "outputs": 16,
+    "nrmse": [
+      0.9019997673455403,
+      1.4888121336880946,
+      0.9006034798387773,
+      0.8986655140517499,
+      0.9011648749409897,
+      0.8986655140517499,
+      0.8877747069351845,
+      0.8814300979149755,
+      0.8814300979149756,
+      0.8853514505447951
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.00017640543940427696,
+      "worst_group_gain": 0.00017640543940427702,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_3/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.050929961999827356,
+    "seconds": 0.03207102899978054
+  },
+  {
+    "name": "digits_3",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 87,
+    "outputs": 16,
+    "nrmse": [
+      0.8761175354893269,
+      1.4728988078457472,
+      0.8560289832180286,
+      0.8648496900249845,
+      0.8726730248485022,
+      0.8560289832180286,
+      0.8682415345131649,
+      0.8472115103505022,
+      0.8060674382521437,
+      0.8631232981784467
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0006681001107763291,
+      "worst_group_gain": 0.0006681001107763292,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_3/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.050929961999827356,
+    "seconds": 0.03713742699983413
+  },
+  {
+    "name": "digits_4",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 157,
+    "outputs": 16,
+    "nrmse": [
+      0.9602571369517815,
+      1.4028267769263694,
+      0.9620674283836188,
+      0.9505534605686184,
+      0.9577990839376654,
+      0.9504857391977992,
+      0.8049388608601188,
+      0.7931780912936394,
+      0.7917517316764795,
+      0.8013233475551779
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.5,
+      "empirical_gain": 0.0007908303087284337,
+      "worst_group_gain": 0.0007908303087284337,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_4/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05045513099958043,
+    "seconds": 0.021658594000655285
+  },
+  {
+    "name": "digits_4",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 133,
+    "outputs": 16,
+    "nrmse": [
+      0.799076773019261,
+      1.399137973938828,
+      0.787724519993512,
+      0.7928706088904244,
+      0.7975532264370223,
+      0.7928706088904244,
+      0.7775876788572784,
+      0.7667926744609512,
+      0.7653933187034468,
+      0.7754478155412676
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.00036331364826849106,
+      "worst_group_gain": 0.00036331364826849106,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_4/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05045513099958043,
+    "seconds": 0.022129773999949975
+  },
+  {
+    "name": "digits_4",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 85,
+    "outputs": 16,
+    "nrmse": [
+      0.7131408908034917,
+      1.381132971675452,
+      0.7059526593422288,
+      0.7055921538299438,
+      0.7109412189523079,
+      0.7055921538299438,
+      0.6926381353486913,
+      0.686043435313632,
+      0.6760244901972966,
+      0.6912230057407814
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0010270035359235075,
+      "worst_group_gain": 0.0010270035359235075,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_4/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.05045513099958043,
+    "seconds": 0.03624572399985482
+  },
+  {
+    "name": "digits_5",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 158,
+    "outputs": 16,
+    "nrmse": [
+      0.8717277025586162,
+      1.267407930920192,
+      0.8589828143638164,
+      0.8681207056450431,
+      0.8714686289159838,
+      0.8681207056450431,
+      0.844856836746482,
+      0.8421527316282893,
+      0.8332897088559241,
+      0.8443514792866211
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.000961514750461427,
+      "worst_group_gain": 0.000961514750461427,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_5/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.06271060099970782,
+    "seconds": 0.024828243000229122
+  },
+  {
+    "name": "digits_5",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 134,
+    "outputs": 16,
+    "nrmse": [
+      0.8222798647451002,
+      1.2654664774032198,
+      0.8128911415974764,
+      0.8126998355869807,
+      0.8197702767208719,
+      0.8178672317029415,
+      0.8136786143368783,
+      0.8125288725552909,
+      0.8063457872984515,
+      0.8133779825426211
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.25,
+      "empirical_gain": 0.00018551567164065856,
+      "worst_group_gain": 0.00018551567164065848,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_5/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.06271060099970782,
+    "seconds": 0.02764603699961299
+  },
+  {
+    "name": "digits_5",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 86,
+    "outputs": 16,
+    "nrmse": [
+      0.7810374234156725,
+      1.2538446053491583,
+      0.7739300082063479,
+      0.7739709314061779,
+      0.779101710645644,
+      0.7739300082063479,
+      0.7639432525381477,
+      0.7611904499993783,
+      0.7594443581262431,
+      0.7627273519115726
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0009306146833139307,
+      "worst_group_gain": 0.0009306146833139307,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_5/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.06271060099970782,
+    "seconds": 0.04760926200015092
+  },
+  {
+    "name": "digits_6",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 157,
+    "outputs": 16,
+    "nrmse": [
+      0.9322659096130447,
+      1.6319895000589184,
+      0.9151161374947536,
+      0.9225310247493013,
+      0.9288277003106797,
+      0.9151161374947536,
+      0.9109387005904254,
+      0.8961512585099778,
+      0.8969006014889481,
+      0.9042024413199046
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0013208282886137473,
+      "worst_group_gain": 0.0013208282886137473,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_6/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.061209180999867385,
+    "seconds": 0.028038234000632656
+  },
+  {
+    "name": "digits_6",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 133,
+    "outputs": 16,
+    "nrmse": [
+      0.8727576918883032,
+      1.6248200739425107,
+      0.8610487158300412,
+      0.8600298891196424,
+      0.8689253941790478,
+      0.8600298891196424,
+      0.7803967934485571,
+      0.7710140387319537,
+      0.7963387664538144,
+      0.7775012201346532
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0015472885784943464,
+      "worst_group_gain": 0.0015472885784943464,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_6/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.061209180999867385,
+    "seconds": 0.025105583000367915
+  },
+  {
+    "name": "digits_6",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 85,
+    "outputs": 16,
+    "nrmse": [
+      0.7506968059243018,
+      1.658386295867321,
+      0.7475387383694916,
+      0.7472285744351729,
+      0.749261827081021,
+      0.7472285744351729,
+      0.7571294062645054,
+      0.7542273680111464,
+      0.7478418993323681,
+      0.7560220644347575
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0007948255322697417,
+      "worst_group_gain": 0.0007948255322697416,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_6/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.061209180999867385,
+    "seconds": 0.03773493100015912
+  },
+  {
+    "name": "digits_7",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 155,
+    "outputs": 16,
+    "nrmse": [
+      0.8201804500042742,
+      1.3236223025118785,
+      0.8066038570033277,
+      0.8072600310203406,
+      0.8151211312958132,
+      0.8066038570033277,
+      0.7627135939115596,
+      0.76230716463158,
+      0.7676881723470836,
+      0.7610377026034015
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0025305268049781353,
+      "worst_group_gain": 0.0025305268049781353,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_7/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.045315243999539234,
+    "seconds": 0.019428863000030105
+  },
+  {
+    "name": "digits_7",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 131,
+    "outputs": 16,
+    "nrmse": [
+      0.7248579565857981,
+      1.3141460461835865,
+      0.7206410042870672,
+      0.7236467091529621,
+      0.7246123016763552,
+      0.7206410042870672,
+      0.6932561204838371,
+      0.6888439967446218,
+      0.7309625027221364,
+      0.6899093095007612
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.002864676839205124,
+      "worst_group_gain": 0.002864676839205124,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_7/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.045315243999539234,
+    "seconds": 0.07290511399969546
+  },
+  {
+    "name": "digits_7",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 83,
+    "outputs": 16,
+    "nrmse": [
+      0.6507462323342634,
+      1.3031375273334536,
+      0.6488779420782772,
+      0.6502826854223207,
+      0.6505080770724547,
+      0.6488779420782772,
+      0.6184132574071686,
+      0.6151808228673037,
+      0.6249996445854614,
+      0.6170616659070052
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0002584303130139238,
+      "worst_group_gain": 0.0002584303130139238,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_7/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.045315243999539234,
+    "seconds": 0.03888047199961875
+  },
+  {
+    "name": "digits_8",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 150,
+    "outputs": 16,
+    "nrmse": [
+      0.925172713521433,
+      1.1049433356317298,
+      0.9163934436218183,
+      0.9215689971302503,
+      0.9124274201488957,
+      0.9124274201488957,
+      0.9119181690613373,
+      0.9015090657840709,
+      0.8993778396814172,
+      0.9015545073879558
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 0.0020097155432941597,
+      "worst_group_gain": 0.0020097155432941597,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_8/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04894809799952782,
+    "seconds": 0.019149148999531462
+  },
+  {
+    "name": "digits_8",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 126,
+    "outputs": 16,
+    "nrmse": [
+      0.8117587956097518,
+      1.098559616806138,
+      0.8033858347345278,
+      0.8062781503675085,
+      0.8095225988616235,
+      0.8033858347345278,
+      0.7966143694900453,
+      0.7911876729441668,
+      0.7896883672938545,
+      0.7949291078157996
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0012391237100166516,
+      "worst_group_gain": 0.0012391237100166516,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_8/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04894809799952782,
+    "seconds": 0.02775357799964695
+  },
+  {
+    "name": "digits_8",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 78,
+    "outputs": 16,
+    "nrmse": [
+      0.8022289605261745,
+      1.1088969877869355,
+      0.7942140978633601,
+      0.8022289605261745,
+      0.802122571111279,
+      0.7942140978633601,
+      0.7572062873854901,
+      0.7572062873854901,
+      0.7419526523737981,
+      0.7550718022948333
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0005044605181824371,
+      "worst_group_gain": 0.0005044605181824371,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_8/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.04894809799952782,
+    "seconds": 0.03162726099981228
+  },
+  {
+    "name": "digits_9",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 156,
+    "outputs": 16,
+    "nrmse": [
+      0.9329681926796933,
+      1.3468655304108654,
+      0.9151328605324344,
+      0.9326453747286446,
+      0.9330321812200507,
+      0.9177561792969948,
+      0.9369561051504177,
+      0.9205242018629423,
+      0.9188615679758557,
+      0.9321005412050546
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 0.5,
+      "empirical_gain": 0.0013254047796063238,
+      "worst_group_gain": 0.0013254047796063238,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "digits_9/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.0458125810000638,
+    "seconds": 0.020002514999760024
+  },
+  {
+    "name": "digits_9",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 132,
+    "outputs": 16,
+    "nrmse": [
+      0.9170254128459278,
+      1.3389117202321452,
+      0.8976232862151676,
+      0.8972585032791942,
+      0.9091628778281795,
+      0.8976232862151676,
+      0.9066890653362832,
+      0.8887803256403035,
+      0.87937141787912,
+      0.8992027327156952
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.0019717466292646603,
+      "worst_group_gain": 0.0019717466292646603,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "digits_9/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.0458125810000638,
+    "seconds": 0.025277918999563553
+  },
+  {
+    "name": "digits_9",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 84,
+    "outputs": 16,
+    "nrmse": [
+      1.0591649728760981,
+      1.3068092482852942,
+      1.0901134016765852,
+      1.0694592960715268,
+      1.060320595930902,
+      1.0901134016765852,
+      0.8266417645009306,
+      0.8215663363809614,
+      0.8353621821509951,
+      0.8245760472375467
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.00038752021011155595,
+      "worst_group_gain": 0.00038752021011155595,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "digits_9/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.0458125810000638,
+    "seconds": 0.041267026999776135
+  },
+  {
+    "name": "wine_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 35,
+    "outputs": 4,
+    "nrmse": [
+      0.9236023555506916,
+      3.2884990422523535,
+      0.9236023555506916,
+      0.9236023555506916,
+      0.9236023555506916,
+      0.9236023555506916,
+      0.9563585577474696,
+      0.9554651945082552,
+      0.9563585577474696,
+      0.9563585577474696
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_0/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005468614999699639,
+    "seconds": 0.025673353999991377
+  },
+  {
+    "name": "wine_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 47,
+    "outputs": 4,
+    "nrmse": [
+      0.9673766013398221,
+      2.1859781139837082,
+      0.96659964267923,
+      0.96659964267923,
+      0.9550631571571551,
+      0.9630279306040119,
+      0.9696780857615453,
+      0.9696780857615453,
+      0.9240468432180982,
+      0.9696780857615453
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 0.25,
+      "empirical_gain": 0.0004654224854847965,
+      "worst_group_gain": 0.0004654224854847965,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_1/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.006178254999213095,
+    "seconds": 0.02247106899994833
+  },
+  {
+    "name": "wine_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 23,
+    "outputs": 4,
+    "nrmse": [
+      1.0284031076864373,
+      2.437864992647722,
+      1.0255158974126988,
+      1.0238610254242715,
+      1.0284031076864373,
+      1.0238610254242715,
+      0.9345776925857078,
+      0.9299472167019192,
+      0.921274682716881,
+      0.9299330739243757
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.0037158515530323322,
+      "worst_group_gain": 0.0037158515530323322,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wine_1/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.006178254999213095,
+    "seconds": 0.03583912100020825
+  },
+  {
+    "name": "wine_2",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 24,
+    "outputs": 4,
+    "nrmse": [
+      0.9407481769812853,
+      2.8065431992598815,
+      0.9627561789046034,
+      0.9521166978446973,
+      0.9418310695275951,
+      0.9627561789046034,
+      0.9133246828848454,
+      0.9271859891491081,
+      0.9944485299345748,
+      0.9178522507106268
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.022793594298270464,
+      "worst_group_gain": 0.022793594298270464,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wine_2/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.0070785930001875386,
+    "seconds": 0.030568676000257256
+  },
+  {
+    "name": "wdbc_0",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 188,
+    "outputs": 4,
+    "nrmse": [
+      0.6064001664592578,
+      0.5781565171714519,
+      0.507745869014968,
+      0.4971815545049243,
+      0.49025415660019034,
+      0.5288214066221899,
+      0.5292560196680517,
+      0.4513413444213805,
+      0.4605321011382223,
+      0.4542034036228902
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.25,
+      "empirical_gain": 0.09531746482393864,
+      "worst_group_gain": 0.09531746482393864,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wdbc_0/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.016291176999402524,
+    "seconds": 0.020183516000543023
+  },
+  {
+    "name": "wdbc_0",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 164,
+    "outputs": 4,
+    "nrmse": [
+      0.4499568146023858,
+      0.5989249936638485,
+      0.42944388080395113,
+      0.42944388080395113,
+      0.42809008809044286,
+      0.42944388080395113,
+      0.39087434025614576,
+      0.37746980215411935,
+      0.38087548408325206,
+      0.37777420574110054
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.07946437966696218,
+      "worst_group_gain": 0.07946437966696218,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wdbc_0/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.016291176999402524,
+    "seconds": 0.02988986400032445
+  },
+  {
+    "name": "wdbc_0",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 116,
+    "outputs": 4,
+    "nrmse": [
+      0.33985899288824867,
+      0.498965281734481,
+      0.33227944769766615,
+      0.3326635559654036,
+      0.33285547433469825,
+      0.33985899288824867,
+      0.32325727470796484,
+      0.31889609123541784,
+      0.31889609123541784,
+      0.3190130963120005
+    ],
+    "audit": {
+      "selected": -1,
+      "scale": 0.0,
+      "empirical_gain": 0.0,
+      "worst_group_gain": 0.0,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "wdbc_0/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.016291176999402524,
+    "seconds": 0.057586719999562774
+  },
+  {
+    "name": "wdbc_1",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 333,
+    "outputs": 4,
+    "nrmse": [
+      0.4977715677363798,
+      0.48683390015766453,
+      0.46894618561468476,
+      0.46894618561468476,
+      0.448174379894395,
+      0.41734969760453766,
+      0.4401818350503443,
+      0.44997754547582774,
+      0.41965776422047774,
+      0.43430786463625365
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 0.5,
+      "empirical_gain": 0.06829434490877669,
+      "worst_group_gain": 0.06829434490877669,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "wdbc_1/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.01203688300029171,
+    "seconds": 0.02846585200040863
+  },
+  {
+    "name": "wdbc_1",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 309,
+    "outputs": 4,
+    "nrmse": [
+      0.3780619814177214,
+      0.49242881154672,
+      0.43819868121794736,
+      0.3925094364610378,
+      0.38746303440251045,
+      0.43819868121794736,
+      0.3460099263981726,
+      0.4221337245477672,
+      0.40973882038194104,
+      0.40299978671103703
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 0.03744711811547532,
+      "worst_group_gain": 0.037447118115475325,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "wdbc_1/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.01203688300029171,
+    "seconds": 0.02491342800021812
+  },
+  {
+    "name": "wdbc_1",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 261,
+    "outputs": 4,
+    "nrmse": [
+      0.3318208356767053,
+      0.5123800446681147,
+      0.36882864201435445,
+      0.36882864201435445,
+      0.3583929448360104,
+      0.33842032618918444,
+      0.31847932521382505,
+      0.32416342702458945,
+      0.3285292283145017,
+      0.3218874229691582
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 0.5,
+      "empirical_gain": 0.0007576981179135533,
+      "worst_group_gain": 0.0007576981179135533,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "wdbc_1/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.01203688300029171,
+    "seconds": 0.03769850000026054
+  },
+  {
+    "name": "diabetes_False",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 211,
+    "outputs": 4,
+    "nrmse": [
+      0.9127068616255675,
+      0.8913810071628266,
+      0.9074347227512357,
+      0.9127068616255675,
+      0.9134784014029154,
+      0.9134784014029154,
+      0.9998630356623002,
+      0.99940718647402,
+      0.9976907664003659,
+      0.9998702107347271
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 3.919521657651344e-05,
+      "worst_group_gain": 3.919521657651344e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "diabetes_False/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005022733999794582,
+    "seconds": 0.016744201000619796
+  },
+  {
+    "name": "diabetes_False",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 187,
+    "outputs": 4,
+    "nrmse": [
+      0.9064467301534876,
+      0.9057990660342781,
+      0.8916962578157296,
+      0.8916962578157296,
+      0.896488634477758,
+      0.8916962578157296,
+      0.8443261761342552,
+      0.8400141154235434,
+      0.8099228541068646,
+      0.841520198699967
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 7.614727835275332e-05,
+      "worst_group_gain": 7.614727835275332e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "diabetes_False/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005022733999794582,
+    "seconds": 0.021382027000072412
+  },
+  {
+    "name": "diabetes_False",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 139,
+    "outputs": 4,
+    "nrmse": [
+      0.8610913994095252,
+      0.9168734294933263,
+      0.8477304754751253,
+      0.8529881378096212,
+      0.8572409483845514,
+      0.8477304754751253,
+      0.8545149848355468,
+      0.8385807733054873,
+      0.7935881564872532,
+      0.8433476162854551
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 4.125835984825731e-05,
+      "worst_group_gain": 4.12583598482573e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "diabetes_False/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.005022733999794582,
+    "seconds": 0.03395763399930729
+  },
+  {
+    "name": "diabetes_True",
+    "n": 24,
+    "fit": 18,
+    "seed": 3704,
+    "test": 183,
+    "outputs": 4,
+    "nrmse": [
+      0.8873602368922984,
+      0.9404843640901872,
+      0.8182359253435996,
+      0.8182359253435996,
+      0.8272041088857298,
+      0.8272041088857298,
+      0.8904860454922179,
+      0.8249534646558289,
+      0.8021374971335673,
+      0.832234484449247
+    ],
+    "audit": {
+      "selected": 0,
+      "scale": 1.0,
+      "empirical_gain": 8.506279748211648e-05,
+      "worst_group_gain": 8.506279748211648e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 6,
+      "candidates": 9,
+      "scope": "diabetes_True/3704/24",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00541569199958758,
+    "seconds": 0.015911551000499458
+  },
+  {
+    "name": "diabetes_True",
+    "n": 48,
+    "fit": 36,
+    "seed": 3704,
+    "test": 159,
+    "outputs": 4,
+    "nrmse": [
+      0.8634989505817039,
+      0.9269075371774578,
+      0.8040156420757311,
+      0.8040156420757311,
+      0.8104124736357697,
+      0.8040156420757311,
+      0.8762028345745553,
+      0.8709159095991633,
+      0.7920451794498342,
+      0.8719548492097654
+    ],
+    "audit": {
+      "selected": 1,
+      "scale": 1.0,
+      "empirical_gain": 0.000378890920988378,
+      "worst_group_gain": 0.000378890920988378,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 12,
+      "candidates": 9,
+      "scope": "diabetes_True/3704/48",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00541569199958758,
+    "seconds": 0.018250530000841536
+  },
+  {
+    "name": "diabetes_True",
+    "n": 96,
+    "fit": 72,
+    "seed": 3704,
+    "test": 111,
+    "outputs": 4,
+    "nrmse": [
+      0.842117122745509,
+      0.8958488122198031,
+      0.8275756759456133,
+      0.842117122745509,
+      0.842117122745509,
+      0.8275756759456133,
+      0.8042631304806908,
+      0.8042631304806908,
+      0.7706122422372282,
+      0.8042631304806908
+    ],
+    "audit": {
+      "selected": 2,
+      "scale": 1.0,
+      "empirical_gain": 3.571619038833781e-05,
+      "worst_group_gain": 3.57161903883378e-05,
+      "lower_bound": null,
+      "alpha": null,
+      "n": 24,
+      "candidates": 9,
+      "scope": "diabetes_True/3704/96",
+      "kind": "empirical",
+      "assumptions": [
+        "frozen calibration predictions; empirical group mixtures only"
+      ]
+    },
+    "prep": 0.00541569199958758,
+    "seconds": 0.0336294460003046
+  }
+]

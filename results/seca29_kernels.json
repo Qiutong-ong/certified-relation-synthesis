@@ -1,0 +1,373 @@
+[
+  {
+    "kind": "law_eval",
+    "name": "digits",
+    "n": 1797,
+    "p": 64,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0023116130000744306,
+    "new": 0.0006698480001432472,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "digits",
+    "n": 1797,
+    "p": 64,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.008950386999913462,
+    "new": 0.0014101140000093437,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "digits",
+    "n": 1797,
+    "p": 64,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.019063909000124113,
+    "new": 0.0035406659999352996,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "digits",
+    "n": 16,
+    "p": 64,
+    "queries": 1781,
+    "old": 0.0004088200003025122,
+    "new": 0.0005337160000635777,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "digits",
+    "n": 64,
+    "p": 64,
+    "queries": 1733,
+    "old": 0.0011352540000189038,
+    "new": 0.0011766650000026857,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wdbc",
+    "n": 569,
+    "p": 30,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0006345159999909811,
+    "new": 0.00034875299979830743,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wdbc",
+    "n": 569,
+    "p": 30,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.0034918080000352347,
+    "new": 0.0009312380002484133,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wdbc",
+    "n": 569,
+    "p": 30,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.0089606870001262,
+    "new": 0.002631762999953935,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "wdbc",
+    "n": 16,
+    "p": 30,
+    "queries": 553,
+    "old": 9.604500019122497e-05,
+    "new": 8.80120001056639e-05,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "wdbc",
+    "n": 64,
+    "p": 30,
+    "queries": 505,
+    "old": 0.0002979389996653481,
+    "new": 0.0003388479999557603,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wine",
+    "n": 178,
+    "p": 13,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0003563509999366943,
+    "new": 0.00030072199979258585,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wine",
+    "n": 178,
+    "p": 13,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.0017392629997630138,
+    "new": 0.0010036700000455312,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "wine",
+    "n": 178,
+    "p": 13,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.005621082999823557,
+    "new": 0.0027226600000176404,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "wine",
+    "n": 16,
+    "p": 13,
+    "queries": 162,
+    "old": 4.4721999984176364e-05,
+    "new": 3.712299985636491e-05,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "wine",
+    "n": 64,
+    "p": 13,
+    "queries": 114,
+    "old": 8.361400023204624e-05,
+    "new": 7.288799997695605e-05,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0009093480002775323,
+    "new": 0.000546836000012263,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.0038930709997657686,
+    "new": 0.0010898489999817684,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.011859384000217688,
+    "new": 0.002999282000018866,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo0_16_cross",
+    "n": 16,
+    "p": 240,
+    "queries": 1024,
+    "old": 0.001183807999950659,
+    "new": 0.0011811780000243743,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo0_16_cross",
+    "n": 64,
+    "p": 240,
+    "queries": 976,
+    "old": 0.001923220000207948,
+    "new": 0.0019022910000785487,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0006247689998417627,
+    "new": 0.00033893499994519516,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.0029030499999862514,
+    "new": 0.0009878830001071037,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo0_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.010870860000068205,
+    "new": 0.003302131000054942,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo0_24_cross",
+    "n": 16,
+    "p": 560,
+    "queries": 426,
+    "old": 0.0017741720002959482,
+    "new": 0.002012899999954243,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo0_24_cross",
+    "n": 64,
+    "p": 560,
+    "queries": 378,
+    "old": 0.0021895459999541345,
+    "new": 0.002369140000155312,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.0010796699998536496,
+    "new": 0.0005833330001223658,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.004363351999927545,
+    "new": 0.0011306480000712327,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_16_cross",
+    "n": 1040,
+    "p": 240,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.011064352999710536,
+    "new": 0.003385597000033158,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo1_16_cross",
+    "n": 16,
+    "p": 240,
+    "queries": 1024,
+    "old": 0.0011956229996030743,
+    "new": 0.0011054930000682361,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo1_16_cross",
+    "n": 64,
+    "p": 240,
+    "queries": 976,
+    "old": 0.0025482400001237693,
+    "new": 0.002662031999989267,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 2,
+    "unique_shared_expressions": 24,
+    "old": 0.000690071999997599,
+    "new": 0.00037111100027686916,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 8,
+    "unique_shared_expressions": 24,
+    "old": 0.001904448000004777,
+    "new": 0.0008644879999337718,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "law_eval",
+    "name": "photo1_24_cross",
+    "n": 442,
+    "p": 560,
+    "laws": 24,
+    "unique_shared_expressions": 24,
+    "old": 0.006575151999641093,
+    "new": 0.00243538599988824,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo1_24_cross",
+    "n": 16,
+    "p": 560,
+    "queries": 426,
+    "old": 0.0011214000001018576,
+    "new": 0.0010937340002783458,
+    "maxdiff": 0.0
+  },
+  {
+    "kind": "paired_parts",
+    "name": "photo1_24_cross",
+    "n": 64,
+    "p": 560,
+    "queries": 378,
+    "old": 0.0021359029997256584,
+    "new": 0.0020187860000078217,
+    "maxdiff": 0.0
+  }
+]

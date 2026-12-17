@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the version used."
-title: "Certified Relation Synthesis (CRS): Recursive Certification and Tabular Synthesis"
+title: "CRS v0.8 Find — Certified Relation Synthesis"
 type: software
-version: "0.8"
+version: "0.8 Find"
 license: Apache-2.0
 authors:
   - family-names: "Meng"

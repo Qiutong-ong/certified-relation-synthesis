@@ -1,0 +1,53 @@
+test_all_paths (crs_v05.test_relationir.TestRelationIR.test_all_paths) ... ok
+test_method_validation_and_single (crs_v05.test_relationir.TestRelationIR.test_method_validation_and_single) ... ok
+test_task_scope_and_independence (crs_v05.test_relationir.TestRelationIR.test_task_scope_and_independence) ... ok
+test_direct_dual (crs_v05.test_metricspace.TestMetricSpace.test_direct_dual) ... ok
+test_empty_bank_and_repeat (crs_v05.test_metricspace.TestMetricSpace.test_empty_bank_and_repeat) ... ok
+test_history_frozen (crs_v05.test_metricspace.TestMetricSpace.test_history_frozen) ... ok
+test_invalid_law_row_fallback (crs_v05.test_metricspace.TestMetricSpace.test_invalid_law_row_fallback) ... ok
+test_model_replay (crs_v05.test_metricspace.TestMetricSpace.test_model_replay) ... ok
+test_dual_direct_and_replay (crs_v05.test_placedkernel.TestPlacedKernel.test_dual_direct_and_replay) ... ok
+test_legacy_and_frozen (crs_v05.test_placedkernel.TestPlacedKernel.test_legacy_and_frozen) ... ok
+test_local_metric_derivative (crs_v05.test_placedkernel.TestPlacedKernel.test_local_metric_derivative) ... ok
+test_nonfinite_row (crs_v05.test_placedkernel.TestPlacedKernel.test_nonfinite_row) ... ok
+test_psd_and_explicit_tensor (crs_v05.test_placedkernel.TestPlacedKernel.test_psd_and_explicit_tensor) ... ok
+test_shared_paths (crs_v05.test_placedkernel.TestPlacedKernel.test_shared_paths) ... ok
+test_entropy_update (crs_v05.test_conditionedkernel.TestConditionedKernel.test_entropy_update) ... ok
+test_legacy_without_history (crs_v05.test_conditionedkernel.TestConditionedKernel.test_legacy_without_history) ... ok
+test_placed_cache_and_radius (crs_v05.test_conditionedkernel.TestConditionedKernel.test_placed_cache_and_radius) ... ok
+test_psd_and_unit_diagonal (crs_v05.test_conditionedkernel.TestConditionedKernel.test_psd_and_unit_diagonal) ... ok
+test_replay_and_query_isolation (crs_v05.test_conditionedkernel.TestConditionedKernel.test_replay_and_query_isolation) ... ok
+test_chronological_scaling (crs_v05.test_positiongeometry.TestPositionGeometry.test_chronological_scaling) ... ok
+test_closed_form (crs_v05.test_positiongeometry.TestPositionGeometry.test_closed_form) ... ok
+test_empty_bank_and_determinism (crs_v05.test_positiongeometry.TestPositionGeometry.test_empty_bank_and_determinism) ... ok
+test_exclusion (crs_v05.test_positiongeometry.TestPositionGeometry.test_exclusion) ... ok
+test_guarded_replay (crs_v05.test_positiongeometry.TestPositionGeometry.test_guarded_replay) ... ok
+test_replay_and_domain (crs_v05.test_positiongeometry.TestPositionGeometry.test_replay_and_domain) ... ok
+test_shared_prediction (crs_v05.test_positiongeometry.TestPositionGeometry.test_shared_prediction) ... ok
+test_two_regimes (crs_v05.test_positiongeometry.TestPositionGeometry.test_two_regimes) ... ok
+test_generator_and_raw_only (crs_v05.test_geometryexec.TestGeometryExec.test_generator_and_raw_only) ... ok
+test_paired_parts (crs_v05.test_geometryexec.TestGeometryExec.test_paired_parts) ... ok
+test_shared_expressions_and_typed_nodes (crs_v05.test_geometryexec.TestGeometryExec.test_shared_expressions_and_typed_nodes) ... ok
+test_shared_law_domain_and_empty_queries (crs_v05.test_geometryexec.TestGeometryExec.test_shared_law_domain_and_empty_queries) ... ok
+test_dual_coefficient_reconstruction (crs_v05.test_anchoroptimization.TestAnchorOptimization.test_dual_coefficient_reconstruction) ... ok
+test_large_compiled_reuse (crs_v05.test_anchoroptimization.TestAnchorOptimization.test_large_compiled_reuse) ... ok
+test_raw_infinite_penalty (crs_v05.test_anchoroptimization.TestAnchorOptimization.test_raw_infinite_penalty) ... ok
+test_batched_predictions (crs_v05.test_invariantspace.TestConditionalInvariance.test_batched_predictions) ... ok
+test_contraction_objective (crs_v05.test_invariantspace.TestConditionalInvariance.test_contraction_objective) ... ok
+test_evidence_monotonic_shrinkage (crs_v05.test_invariantspace.TestConditionalInvariance.test_evidence_monotonic_shrinkage) ... ok
+test_frozen_library_and_transfer (crs_v05.test_invariantspace.TestConditionalInvariance.test_frozen_library_and_transfer) ... ok
+test_group_integrity (crs_v05.test_invariantspace.TestConditionalInvariance.test_group_integrity) ... ok
+test_nonfinite_evidence (crs_v05.test_invariantspace.TestConditionalInvariance.test_nonfinite_evidence) ... ok
+test_source_audit_independent (crs_v05.test_invariantspace.TestConditionalInvariance.test_source_audit_independent) ... ok
+test_time_integrity (crs_v05.test_invariantspace.TestConditionalInvariance.test_time_integrity) ... ok
+test_all_paths (crs_v05.test_splitspace.TestRelationSplit.test_all_paths) ... ok
+test_bad_ports (crs_v05.test_splitspace.TestRelationSplit.test_bad_ports) ... ok
+test_direct_objective_and_replay (crs_v05.test_splitspace.TestRelationSplit.test_direct_objective_and_replay) ... ok
+test_dispatch (crs_v05.test_splitspace.TestRelationSplit.test_dispatch) ... ok
+test_legacy_low_dim (crs_v05.test_splitspace.TestRelationSplit.test_legacy_low_dim) ... ok
+test_wide_port_and_persistence (crs_v05.test_splitspace.TestRelationSplit.test_wide_port_and_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.495s
+
+OK

@@ -1,0 +1,1877 @@
+[
+  {
+    "seed": 31501,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.37930455900004745,
+    "old": 0.11310213638937788,
+    "same_budget": 0.11310213638937788,
+    "new": 0.11310213638937788,
+    "old_s": 0.08105336199969315,
+    "same_budget_s": 0.05364322399964294,
+    "new_s": 0.05560396200053219,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31501,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.37930455900004745,
+    "old": 0.07428504040236314,
+    "same_budget": 0.07428504040236314,
+    "new": 0.07428504040236314,
+    "old_s": 0.09515178500078036,
+    "same_budget_s": 0.0589481919996615,
+    "new_s": 0.05357989000003727,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31501,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.37930455900004745,
+    "old": 0.09210436999268568,
+    "same_budget": 0.09210436999268568,
+    "new": 0.09210436999268568,
+    "old_s": 0.0936695159998635,
+    "same_budget_s": 0.049812461999863444,
+    "new_s": 0.05694257999948604,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31501,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.37930455900004745,
+    "old": 0.08664045830252058,
+    "same_budget": 0.08664045830252058,
+    "new": 0.08664045830252058,
+    "old_s": 0.0885315850000552,
+    "same_budget_s": 0.058439194000129646,
+    "new_s": 0.04618905899951642,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31501,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.37930455900004745,
+    "old": 0.03434661907404825,
+    "same_budget": 0.03434661907404825,
+    "new": 0.03434661907404825,
+    "old_s": 0.07551978900028189,
+    "same_budget_s": 0.050088601000425115,
+    "new_s": 0.05283542300003319,
+    "old_route": "baseline",
+    "same_route": "baseline",
+    "new_route": "baseline",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31502,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.3821115419996204,
+    "old": 0.05820115932584571,
+    "same_budget": 0.05820115932584571,
+    "new": 0.05820115932584571,
+    "old_s": 0.08709697899939783,
+    "same_budget_s": 0.05153957000038645,
+    "new_s": 0.056675062000067555,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31502,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.3821115419996204,
+    "old": 0.10935136159996384,
+    "same_budget": 0.10935136159996384,
+    "new": 0.10935136159996384,
+    "old_s": 0.08188092699947447,
+    "same_budget_s": 0.045940186000734684,
+    "new_s": 0.05099132899977121,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31502,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.3821115419996204,
+    "old": 0.05869253355085898,
+    "same_budget": 0.05869253355085898,
+    "new": 0.05869253355085898,
+    "old_s": 0.0820934009998382,
+    "same_budget_s": 0.05595224500029872,
+    "new_s": 0.0509167250002065,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31502,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.3821115419996204,
+    "old": 0.10104372469199883,
+    "same_budget": 0.10104372469199883,
+    "new": 0.10104372469199883,
+    "old_s": 0.09197316600057093,
+    "same_budget_s": 0.050793342999895685,
+    "new_s": 0.0505748229998062,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31502,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.3821115419996204,
+    "old": 0.04966583298065209,
+    "same_budget": 0.04966583298065209,
+    "new": 0.04966583298065209,
+    "old_s": 0.07829813800071861,
+    "same_budget_s": 0.0455530400004136,
+    "new_s": 0.05257321800036152,
+    "old_route": "baseline",
+    "same_route": "baseline",
+    "new_route": "baseline",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31503,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.6707198370004335,
+    "old": 0.10278706141407874,
+    "same_budget": 0.10278706141407874,
+    "new": 0.10278706141407874,
+    "old_s": 0.09234716399987519,
+    "same_budget_s": 0.05278645300040807,
+    "new_s": 0.05601500299962936,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31503,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.6707198370004335,
+    "old": 0.08455665343807336,
+    "same_budget": 0.08455665343807336,
+    "new": 0.08455665343807336,
+    "old_s": 0.08707344300000841,
+    "same_budget_s": 0.04665998100063007,
+    "new_s": 0.05627333299980819,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31503,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.6707198370004335,
+    "old": 0.09481650151929955,
+    "same_budget": 0.09481650151929955,
+    "new": 0.09481650151929955,
+    "old_s": 0.0822653099994568,
+    "same_budget_s": 0.052045851000002585,
+    "new_s": 0.05582943500030524,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31503,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.6707198370004335,
+    "old": 0.10998221109675985,
+    "same_budget": 0.10998221109675985,
+    "new": 0.10998221109675985,
+    "old_s": 0.08190754899987951,
+    "same_budget_s": 0.05640856700028962,
+    "new_s": 0.05113669399997889,
+    "old_route": "abstract",
+    "same_route": "abstract",
+    "new_route": "abstract",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  },
+  {
+    "seed": 31503,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "prep_seconds": 0.6707198370004335,
+    "old": 0.0279573715195622,
+    "same_budget": 0.0279573715195622,
+    "new": 0.0279573715195622,
+    "old_s": 0.08707734299969161,
+    "same_budget_s": 0.046365264000087336,
+    "new_s": 0.04786759299986443,
+    "old_route": "baseline",
+    "same_route": "baseline",
+    "new_route": "baseline",
+    "old_n": 99,
+    "new_n": 99,
+    "max_delta": 0.0,
+    "same_config": true,
+    "raw_bindings": 171,
+    "orbits": 99,
+    "skipped": 0,
+    "signed_replays": 0,
+    "fold_diff": 0.0
+  }
+]

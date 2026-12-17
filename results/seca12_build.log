@@ -1,0 +1,15 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/crs_dev4/CRS
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: certified-relation-synthesis
+  Building wheel for certified-relation-synthesis (pyproject.toml): started
+  Building wheel for certified-relation-synthesis (pyproject.toml): finished with status 'done'
+  Created wheel for certified-relation-synthesis: filename=certified_relation_synthesis-0.8.1.dev4+seca.12-py3-none-any.whl size=283167 sha256=aa420da04f833e812f6d403dec9cabcde94e87a74cb783cf7e899f7bcccca7eb
+  Stored in directory: /tmp/pip-ephem-wheel-cache-rk21jehs/wheels/4d/13/7d/d04eec39d8a2a3a9056326e96c370cc85d5e5b3c4c0f85e533
+Successfully built certified-relation-synthesis
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/crs_dev4/wheels/certified_relation_synthesis-0.8.1.dev4+seca.12-py3-none-any.whl
+Installing collected packages: certified-relation-synthesis
+Successfully installed certified-relation-synthesis-0.8.1.dev4+seca.12
+installed 0.8.1.dev4+seca.12 route joint error 0.01468831767515362 python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0] numpy 2.3.5 scipy 1.17.0

@@ -1,0 +1,236 @@
+[
+  {
+    "name": "controlled-8",
+    "seed": 19301,
+    "n_train": 240,
+    "d": 8,
+    "initial_seconds": 0.0,
+    "old": 0.18607762904662967,
+    "new": 0.18607762904663208,
+    "old_seconds": 0.08165158499923564,
+    "new_seconds": 0.048635879999892495,
+    "same_config": true,
+    "max_pred_diff": 7.283063041541027e-14,
+    "max_loss_diff": 5.9969806898152456e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-8",
+    "seed": 19302,
+    "n_train": 240,
+    "d": 8,
+    "initial_seconds": 0.0,
+    "old": 0.15068236637939514,
+    "new": 0.15068236637939486,
+    "old_seconds": 0.058521830000245245,
+    "new_seconds": 0.043126271999426535,
+    "same_config": true,
+    "max_pred_diff": 2.842170943040401e-14,
+    "max_loss_diff": 3.0041746867937036e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      0.01
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      0.01
+    ]
+  },
+  {
+    "name": "controlled-8",
+    "seed": 19303,
+    "n_train": 240,
+    "d": 8,
+    "initial_seconds": 0.0,
+    "old": 0.17613674022778567,
+    "new": 0.17613674022778575,
+    "old_seconds": 0.06683498700022028,
+    "new_seconds": 0.03779111399944668,
+    "same_config": true,
+    "max_pred_diff": 4.3520742565306136e-14,
+    "max_loss_diff": 1.7053025658242404e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-16",
+    "seed": 19301,
+    "n_train": 240,
+    "d": 16,
+    "initial_seconds": 0.0,
+    "old": 0.15782072595132365,
+    "new": 0.15782072595132343,
+    "old_seconds": 0.14571326799978124,
+    "new_seconds": 0.049929200999940804,
+    "same_config": true,
+    "max_pred_diff": 9.769962616701378e-14,
+    "max_loss_diff": 4.462208380573429e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-16",
+    "seed": 19302,
+    "n_train": 240,
+    "d": 16,
+    "initial_seconds": 0.0,
+    "old": 0.19774500139806134,
+    "new": 0.1977450013980615,
+    "old_seconds": 0.11611820699999953,
+    "new_seconds": 0.047794803000215325,
+    "same_config": true,
+    "max_pred_diff": 1.27675647831893e-14,
+    "max_loss_diff": 6.934897101018578e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-16",
+    "seed": 19303,
+    "n_train": 240,
+    "d": 16,
+    "initial_seconds": 0.0,
+    "old": 0.1784842118484515,
+    "new": 0.17848421184845148,
+    "old_seconds": 0.13289402500049619,
+    "new_seconds": 0.05549391700060369,
+    "same_config": true,
+    "max_pred_diff": 2.7533531010703882e-14,
+    "max_loss_diff": 2.2168933355715126e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-32",
+    "seed": 19301,
+    "n_train": 240,
+    "d": 32,
+    "initial_seconds": 0.0,
+    "old": 0.17603075349189062,
+    "new": 0.17603075349189112,
+    "old_seconds": 0.32675696600017545,
+    "new_seconds": 0.08946594300050492,
+    "same_config": true,
+    "max_pred_diff": 4.973799150320701e-14,
+    "max_loss_diff": 4.1097791836364195e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-32",
+    "seed": 19302,
+    "n_train": 240,
+    "d": 32,
+    "initial_seconds": 0.0,
+    "old": 0.15520550855926862,
+    "new": 0.15520550855926862,
+    "old_seconds": 0.5403946710002856,
+    "new_seconds": 0.16887909599972772,
+    "same_config": true,
+    "max_pred_diff": 4.574118861455645e-14,
+    "max_loss_diff": 5.7980287238024175e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ]
+  },
+  {
+    "name": "controlled-32",
+    "seed": 19303,
+    "n_train": 240,
+    "d": 32,
+    "initial_seconds": 0.0,
+    "old": 0.1485643440870782,
+    "new": 0.1485643440870782,
+    "old_seconds": 0.5164849349994256,
+    "new_seconds": 0.15902965300028882,
+    "same_config": true,
+    "max_pred_diff": 2.220446049250313e-14,
+    "max_loss_diff": 1.0629719326971099e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      0.001
+    ]
+  }
+]

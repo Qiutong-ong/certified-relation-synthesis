@@ -128,7 +128,9 @@ def search(s):
     if verify([]):
         return
     nodes = list(atoms(s.d))
-    A = np.array([value(n, X) for n in nodes])
+    from .stable import feature_matrix
+
+    A = feature_matrix(nodes, X)
     valid = np.flatnonzero(np.isfinite(A).all(1) & (A != 0).all(1))
     L = np.log(abs(A[valid]))
     R = L - (L @ H.T) @ B.T

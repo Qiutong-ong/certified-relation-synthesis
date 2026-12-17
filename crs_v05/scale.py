@@ -1,8 +1,30 @@
 """Recover unknown coefficients by joining projected response-weighted factors."""
 
-from itertools import combinations_with_replacement
+from itertools import combinations, product
+from functools import lru_cache
 import numpy as np
 from .growth import monomial
+
+
+@lru_cache(maxsize=16)
+def exponent_lattice(d, budget, maximum):
+    """Enumerate signed nonzero support directly, avoiding cancelled terms.
+
+    This is exactly the old L1-bounded integer lattice, in the same sorted
+    order. Cached objects are immutable; they do not depend on training data.
+    """
+    result = []
+    for k in range(1, min(d, budget) + 1):
+        for support in combinations(range(d), k):
+            for mag in product(range(1, maximum + 1), repeat=k):
+                if sum(mag) > budget:
+                    continue
+                for signs in product((-1, 1), repeat=k):
+                    e = [0] * d
+                    for i, v, sign in zip(support, mag, signs):
+                        e[i] = v * sign
+                    result.append(tuple(e))
+    return tuple(sorted(result))
 
 
 def search(s):
@@ -10,16 +32,7 @@ def search(s):
 
     if s.d > 9 or s.n < 24:
         return
-    E = set()
-    for k in range(1, 6):
-        for terms in combinations_with_replacement(range(2 * s.d), k):
-            if s.d > 6 and k > 3:
-                break
-            q = np.bincount(terms, minlength=2 * s.d)
-            e = q[: s.d] - q[s.d :]
-            if abs(e).sum() == k and abs(e).max() <= 3:
-                E.add(tuple(e))
-    nodes = [monomial(e) for e in sorted(E)]
+    nodes = [monomial(e) for e in exponent_lattice(s.d, 3 if s.d > 6 else 5, 3)]
     nodes += [
         (op, i) for i in range(s.d) for op in ("sin", "cos", "sqrt", "exp", "log")
     ]

@@ -1,0 +1,852 @@
+[
+  {
+    "name": "fair",
+    "seed": 19231,
+    "n_train": 795,
+    "d": 8,
+    "initial_seconds": 0.011908939999557333,
+    "old": 0.9930735630433052,
+    "new": 0.993073563043305,
+    "old_seconds": 0.07905616400057625,
+    "new_seconds": 0.048010936000537185,
+    "same_config": true,
+    "max_pred_diff": 3.147482274812319e-14,
+    "max_loss_diff": 9.663381206337363e-12,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 19232,
+    "n_train": 795,
+    "d": 8,
+    "initial_seconds": 0.004895529999885184,
+    "old": 0.9816733859568615,
+    "new": 0.9816733859568615,
+    "old_seconds": 0.0883710889993381,
+    "new_seconds": 0.04431513300005463,
+    "same_config": true,
+    "max_pred_diff": 9.631184738623233e-15,
+    "max_loss_diff": 1.6825651982799172e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 19233,
+    "n_train": 795,
+    "d": 8,
+    "initial_seconds": 0.004964155000379833,
+    "old": 0.9898189381336951,
+    "new": 0.9898189381336948,
+    "old_seconds": 0.08169637999981205,
+    "new_seconds": 0.04338605799966899,
+    "same_config": true,
+    "max_pred_diff": 4.574118861455645e-14,
+    "max_loss_diff": 1.6143530956469476e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 19234,
+    "n_train": 795,
+    "d": 8,
+    "initial_seconds": 0.006603754000025219,
+    "old": 0.9806161682548676,
+    "new": 0.9806161682548676,
+    "old_seconds": 0.07226633699974627,
+    "new_seconds": 0.03524136200030625,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.2050804798491299e-11,
+    "old_config": [
+      "raw",
+      1.0,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      1.0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 19235,
+    "n_train": 795,
+    "d": 8,
+    "initial_seconds": 0.012068988000464742,
+    "old": 0.9854792542376994,
+    "new": 0.9854792542376994,
+    "old_seconds": 0.08650761099943338,
+    "new_seconds": 0.03912347599998611,
+    "same_config": true,
+    "max_pred_diff": 1.1102230246251565e-14,
+    "max_loss_diff": 2.8194335754960775e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19231,
+    "n_train": 2523,
+    "d": 9,
+    "initial_seconds": 0.012452766000023985,
+    "old": 0.9706973790784628,
+    "new": 0.9706973790784628,
+    "old_seconds": 0.1559060560002763,
+    "new_seconds": 0.08947763800006214,
+    "same_config": true,
+    "max_pred_diff": 1.4832579608992091e-13,
+    "max_loss_diff": 1.2732925824820995e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19232,
+    "n_train": 2523,
+    "d": 9,
+    "initial_seconds": 0.011737255999832996,
+    "old": 0.967859643179269,
+    "new": 0.9678596431792682,
+    "old_seconds": 0.14904586600005132,
+    "new_seconds": 0.08012369600055536,
+    "same_config": true,
+    "max_pred_diff": 3.644862189844389e-13,
+    "max_loss_diff": 3.2741809263825417e-11,
+    "old_config": [
+      "smooth",
+      0.01,
+      32,
+      0.01
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      32,
+      0.01
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19233,
+    "n_train": 2523,
+    "d": 9,
+    "initial_seconds": 0.011839714999950957,
+    "old": 0.9745600903083877,
+    "new": 0.9745600903083876,
+    "old_seconds": 0.1738208160004433,
+    "new_seconds": 0.07603034999920055,
+    "same_config": true,
+    "max_pred_diff": 4.884981308350689e-14,
+    "max_loss_diff": 6.548361852765083e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      8,
+      1.0
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19234,
+    "n_train": 2523,
+    "d": 9,
+    "initial_seconds": 0.03009391600062372,
+    "old": 0.9697993930673106,
+    "new": 0.9697993930673108,
+    "old_seconds": 0.15911802099981287,
+    "new_seconds": 0.08102455799962627,
+    "same_config": true,
+    "max_pred_diff": 2.9265478929119126e-13,
+    "max_loss_diff": 1.0913936421275139e-10,
+    "old_config": [
+      "smooth",
+      0.01,
+      8,
+      0.01
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      8,
+      0.01
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 19235,
+    "n_train": 2523,
+    "d": 9,
+    "initial_seconds": 0.011462976999609964,
+    "old": 0.9670882477357072,
+    "new": 0.9670882477357066,
+    "old_seconds": 0.1422570029999406,
+    "new_seconds": 0.08198166600050172,
+    "same_config": true,
+    "max_pred_diff": 5.160316618457728e-13,
+    "max_loss_diff": 1.2732925824820995e-10,
+    "old_config": [
+      "smooth",
+      0.01,
+      8,
+      0.001
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      8,
+      0.001
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19231,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.007854347999455058,
+    "old": 0.8071245738940501,
+    "new": 0.8071245738940502,
+    "old_seconds": 0.11797551000017847,
+    "new_seconds": 0.06685800400009612,
+    "same_config": true,
+    "max_pred_diff": 4.263256414560601e-14,
+    "max_loss_diff": 1.2823875294998288e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19232,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.007748353000351926,
+    "old": 0.7743722892476863,
+    "new": 0.7743722892476863,
+    "old_seconds": 0.10319355299998278,
+    "new_seconds": 0.0536629959997299,
+    "same_config": true,
+    "max_pred_diff": 2.220446049250313e-14,
+    "max_loss_diff": 1.9736035028472543e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19233,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.005854418000126316,
+    "old": 0.7910239446551983,
+    "new": 0.7910239446551983,
+    "old_seconds": 0.10227091700016899,
+    "new_seconds": 0.05376701100067294,
+    "same_config": true,
+    "max_pred_diff": 1.9539925233402755e-14,
+    "max_loss_diff": 1.532498572487384e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      32,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      32,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19234,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.0075178900005994365,
+    "old": 0.7595492518023179,
+    "new": 0.7595492518023182,
+    "old_seconds": 0.10641480600042996,
+    "new_seconds": 0.06251205799981108,
+    "same_config": true,
+    "max_pred_diff": 4.085620730620576e-14,
+    "max_loss_diff": 1.0527401173021644e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 19235,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.00884373200005939,
+    "old": 0.8818297937103163,
+    "new": 0.8818297937103161,
+    "old_seconds": 0.1126505480006017,
+    "new_seconds": 0.059329816999706964,
+    "same_config": true,
+    "max_pred_diff": 5.062616992290714e-14,
+    "max_loss_diff": 6.912159733474255e-11,
+    "old_config": [
+      "smooth",
+      0.01,
+      8,
+      0.1
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      8,
+      0.1
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19231,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.011430444999859901,
+    "old": 0.6593647702384607,
+    "new": 0.659364770238461,
+    "old_seconds": 0.10132009200060565,
+    "new_seconds": 0.06678309099970647,
+    "same_config": true,
+    "max_pred_diff": 4.618527782440651e-14,
+    "max_loss_diff": 1.609805622138083e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19232,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.011345351000272785,
+    "old": 0.626687265713816,
+    "new": 0.626687265713816,
+    "old_seconds": 0.10532633899947541,
+    "new_seconds": 0.062057265000476036,
+    "same_config": true,
+    "max_pred_diff": 3.019806626980426e-14,
+    "max_loss_diff": 1.382431946694851e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19233,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.008074440000200411,
+    "old": 0.6861159851354149,
+    "new": 0.686115985135415,
+    "old_seconds": 0.1007830879998437,
+    "new_seconds": 0.06329352500051755,
+    "same_config": true,
+    "max_pred_diff": 3.197442310920451e-14,
+    "max_loss_diff": 6.093614501878619e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19234,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.006750308999471599,
+    "old": 0.6928921398189742,
+    "new": 0.6928921398189741,
+    "old_seconds": 0.1135290949996488,
+    "new_seconds": 0.06764177800050675,
+    "same_config": true,
+    "max_pred_diff": 3.2862601528904634e-14,
+    "max_loss_diff": 1.4915713109076023e-10,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 19235,
+    "n_train": 224,
+    "d": 16,
+    "initial_seconds": 0.012391512999784027,
+    "old": 0.6947567086608045,
+    "new": 0.694756708660805,
+    "old_seconds": 0.12409060600020894,
+    "new_seconds": 0.06542120799986151,
+    "same_config": true,
+    "max_pred_diff": 3.4638958368304884e-14,
+    "max_loss_diff": 8.822098607197404e-11,
+    "old_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ],
+    "new_config": [
+      "joint",
+      0.01,
+      96,
+      1.0
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19231,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.011471941000309016,
+    "old": 0.6021220028784344,
+    "new": 0.6021220028784331,
+    "old_seconds": 0.07372041199960222,
+    "new_seconds": 0.04712856400055898,
+    "same_config": true,
+    "max_pred_diff": 4.440892098500626e-16,
+    "max_loss_diff": 3.75324771262342e-14,
+    "old_config": [
+      "smooth",
+      0.01,
+      32,
+      1.0
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      32,
+      1.0
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19232,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.010964118000629242,
+    "old": 0.5773177003797982,
+    "new": 0.5773177003797982,
+    "old_seconds": 0.0540102350005327,
+    "new_seconds": 0.024058469999545196,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.5409895581797173e-13,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19233,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.005772292000074231,
+    "old": 0.6036069046831875,
+    "new": 0.6036069046831875,
+    "old_seconds": 0.054324765000274056,
+    "new_seconds": 0.026675881999835838,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 5.4137250238284196e-14,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19234,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.004884285000116506,
+    "old": 0.6256396285208129,
+    "new": 0.6256396285208129,
+    "old_seconds": 0.05156237500068528,
+    "new_seconds": 0.02648609000061697,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 3.978067875110014e-14,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 19235,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.00673745299991424,
+    "old": 0.6659004987655996,
+    "new": 0.6659004987655996,
+    "old_seconds": 0.06702399700043316,
+    "new_seconds": 0.03258878599990567,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 5.71209746169643e-13,
+    "old_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19231,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.003987226000390365,
+    "old": 0.6021220028784344,
+    "new": 0.6021220028784331,
+    "old_seconds": 0.05402521100040758,
+    "new_seconds": 0.026296259999980975,
+    "same_config": true,
+    "max_pred_diff": 4.440892098500626e-16,
+    "max_loss_diff": 3.75324771262342e-14,
+    "old_config": [
+      "smooth",
+      0.01,
+      32,
+      1.0
+    ],
+    "new_config": [
+      "smooth",
+      0.01,
+      32,
+      1.0
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19232,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.005819255999995221,
+    "old": 0.5773177003797982,
+    "new": 0.5773177003797982,
+    "old_seconds": 0.05168727599993872,
+    "new_seconds": 0.03453094799988321,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.5409895581797173e-13,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19233,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.0056464179997419706,
+    "old": 0.6036069046831875,
+    "new": 0.6036069046831875,
+    "old_seconds": 0.05831672600015736,
+    "new_seconds": 0.026202375000139,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 5.4137250238284196e-14,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19234,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.0068430470000748755,
+    "old": 0.6256396285208129,
+    "new": 0.6256396285208129,
+    "old_seconds": 0.04902384500019252,
+    "new_seconds": 0.0267020279998178,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 3.978067875110014e-14,
+    "old_config": [],
+    "new_config": []
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 19235,
+    "n_train": 71,
+    "d": 10,
+    "initial_seconds": 0.00450642899977538,
+    "old": 0.6659004987655996,
+    "new": 0.6659004987655996,
+    "old_seconds": 0.052472596000370686,
+    "new_seconds": 0.02568611999959103,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.3426759704060487e-14,
+    "old_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19231,
+    "n_train": 54,
+    "d": 10,
+    "initial_seconds": 0.005370515000322484,
+    "old": 0.6772843597619225,
+    "new": 0.6772843597619225,
+    "old_seconds": 0.052685165999719175,
+    "new_seconds": 0.04166393200011953,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 2.864107955247164e-07,
+    "old_config": [
+      "raw",
+      0.001,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.001,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19232,
+    "n_train": 54,
+    "d": 10,
+    "initial_seconds": 0.021188689999689814,
+    "old": 0.7428577987784183,
+    "new": 0.7428577987784183,
+    "old_seconds": 0.05654460799996741,
+    "new_seconds": 0.033821233999333344,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.0695657692849636e-07,
+    "old_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19233,
+    "n_train": 54,
+    "d": 10,
+    "initial_seconds": 0.0051619729993035435,
+    "old": 0.7616435572036641,
+    "new": 0.7616435572036641,
+    "old_seconds": 0.055230214000403066,
+    "new_seconds": 0.026433539999743516,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 1.0421499609947205e-06,
+    "old_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19234,
+    "n_train": 54,
+    "d": 10,
+    "initial_seconds": 0.0048084519994517905,
+    "old": 0.7884706069070112,
+    "new": 0.7884706069070112,
+    "old_seconds": 0.05256752700006473,
+    "new_seconds": 0.029019798999797786,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 3.133900463581085e-07,
+    "old_config": [
+      "raw",
+      1.0,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      1.0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 19235,
+    "n_train": 54,
+    "d": 10,
+    "initial_seconds": 0.004986230000213254,
+    "old": 0.7549824993123406,
+    "new": 0.7549824993123406,
+    "old_seconds": 0.05950306199974875,
+    "new_seconds": 0.02831653799967171,
+    "same_config": true,
+    "max_pred_diff": 0.0,
+    "max_loss_diff": 3.285822458565235e-07,
+    "old_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ],
+    "new_config": [
+      "raw",
+      0.1,
+      0,
+      0.0
+    ]
+  }
+]

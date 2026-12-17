@@ -1,0 +1,6503 @@
+[
+  {
+    "name": "fair",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      false
+    ],
+    "prep_seconds": 0.16353529200000594,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1563,
+        "compiled": {
+          "nrmse": 1.0404381351842469,
+          "seconds": 0.0011933000000681204,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0404381351842469,
+          "seconds": 0.0016204549999656592,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0404381351842469,
+          "seconds": 0.00107794600012312,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1547,
+        "compiled": {
+          "nrmse": 1.0292215064775767,
+          "seconds": 0.0012181179999970482,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0292215064775767,
+          "seconds": 0.001753635999875769,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0292215064775767,
+          "seconds": 0.0014383210000232793,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1515,
+        "guarded": {
+          "nrmse": 1.0284598647737662,
+          "seconds": 0.000992979000102423,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0284598647737662,
+          "seconds": 0.001753616000087277,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0284598647737662,
+          "seconds": 0.0011463099999673432,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1563,
+        "compiled": {
+          "nrmse": 1.1112591082064258,
+          "seconds": 0.0016044110000166256,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.1112591082064258,
+          "seconds": 0.0026189729999259725,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.1112591082064258,
+          "seconds": 0.0015014460000202234,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1547,
+        "dev10": {
+          "nrmse": 0.995811129038632,
+          "seconds": 0.0026898189998973976,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.995811129038632,
+          "seconds": 0.0016943260000061855,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.995811129038632,
+          "seconds": 0.0016451720000532077,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1515,
+        "guarded": {
+          "nrmse": 0.9977037637406806,
+          "seconds": 0.0017355089999000484,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9977037637406806,
+          "seconds": 0.0017554799999288662,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9977037637406806,
+          "seconds": 0.0027716419999705977,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "fair",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      false,
+      false
+    ],
+    "prep_seconds": 0.19175411599985637,
+    "rows": [
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1563,
+        "compiled": {
+          "nrmse": 1.0338528446501891,
+          "seconds": 0.0008312350000778679,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0338528446501891,
+          "seconds": 0.0007523550000314572,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0338528446501891,
+          "seconds": 0.0010034140000243497,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1547,
+        "guarded": {
+          "nrmse": 1.026607897051026,
+          "seconds": 0.0007498509999095404,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.026607897051026,
+          "seconds": 0.0010280110000167042,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.026607897051026,
+          "seconds": 0.0007665260000067065,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1515,
+        "dev10": {
+          "nrmse": 1.0113878227366493,
+          "seconds": 0.0016853930001161643,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0113878227366493,
+          "seconds": 0.0012602210001659842,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0113878227366493,
+          "seconds": 0.0012471620000269468,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 1563,
+        "compiled": {
+          "nrmse": 1.018913389382498,
+          "seconds": 0.0012598009998328052,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.018913389382498,
+          "seconds": 0.0011760950001189485,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.018913389382498,
+          "seconds": 0.0015849920000619022,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 1547,
+        "dev10": {
+          "nrmse": 1.0064140400265846,
+          "seconds": 0.0016608260000339214,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0064140400265846,
+          "seconds": 0.001251057999979821,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0064140400265846,
+          "seconds": 0.0012121789998218446,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "fair",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 1515,
+        "dev10": {
+          "nrmse": 0.9993084819489365,
+          "seconds": 0.0017090890000872605,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9993084819489365,
+          "seconds": 0.001327262999893719,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9993084819489365,
+          "seconds": 0.0012523899999905552,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      false
+    ],
+    "prep_seconds": 0.1306717889999618,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5019,
+        "guarded": {
+          "nrmse": 1.2583374428455136,
+          "seconds": 0.0016005460001906613,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.2583374428455136,
+          "seconds": 0.0021771149999949557,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.2583374428455136,
+          "seconds": 0.0014667839998310228,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5003,
+        "dev10": {
+          "nrmse": 1.1240939192411863,
+          "seconds": 0.0020994289998270688,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.1240939192411863,
+          "seconds": 0.0016106909999962227,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.1240939192411863,
+          "seconds": 0.001457369000036124,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4971,
+        "guarded": {
+          "nrmse": 0.9801593153801484,
+          "seconds": 0.004778872000088086,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9801593153801484,
+          "seconds": 0.005556735000027402,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9801593153801484,
+          "seconds": 0.004557466999813187,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5019,
+        "compiled": {
+          "nrmse": 1.4281778826758718,
+          "seconds": 0.0043697240000710735,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.4281778826758718,
+          "seconds": 0.005357023999977173,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.4281778826758718,
+          "seconds": 0.004563196000162861,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5003,
+        "guarded": {
+          "nrmse": 1.1914109747379849,
+          "seconds": 0.002575336000063544,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.1914109747379849,
+          "seconds": 0.0024746950000462675,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.1914109747379849,
+          "seconds": 0.003439650000018446,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4971,
+        "guarded": {
+          "nrmse": 1.0703810059416887,
+          "seconds": 0.0025032880000708246,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0703810059416887,
+          "seconds": 0.0035821349999878294,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0703810059416887,
+          "seconds": 0.0025639589998718293,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "randhie",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.13263512300000002,
+    "rows": [
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5019,
+        "compiled": {
+          "nrmse": 1.0072561619028118,
+          "seconds": 0.0021019719999912923,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0072561619028118,
+          "seconds": 0.0023989699998310243,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0072561619028118,
+          "seconds": 0.0031456770000204415,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5003,
+        "compiled": {
+          "nrmse": 1.0238827592686446,
+          "seconds": 0.0019442630000412464,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0238827592686446,
+          "seconds": 0.0027546970000003057,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0238827592686446,
+          "seconds": 0.0017815789999531262,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4971,
+        "dev10": {
+          "nrmse": 1.0180756506168487,
+          "seconds": 0.0030705639999268897,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0180756506168487,
+          "seconds": 0.0019829919999665435,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0180756506168487,
+          "seconds": 0.001986797999961709,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 5019,
+        "compiled": {
+          "nrmse": 1.2743472658097332,
+          "seconds": 0.001783260999900449,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.2743472658097332,
+          "seconds": 0.001829871999916577,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.2743472658097332,
+          "seconds": 0.0026116510000520066,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 5003,
+        "guarded": {
+          "nrmse": 1.0206487536137736,
+          "seconds": 0.0013986110000132612,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0206487536137736,
+          "seconds": 0.0013812540000799345,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0206487536137736,
+          "seconds": 0.0018960309998874436,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "randhie",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 4971,
+        "guarded": {
+          "nrmse": 1.382204464649771,
+          "seconds": 0.0014909300000454095,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.382204464649771,
+          "seconds": 0.002180941000005987,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.382204464649771,
+          "seconds": 0.0016463050001220836,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.22112229399999705,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "guarded": {
+          "nrmse": 0.9177663561179313,
+          "seconds": 0.0030383050000182266,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9177663561179313,
+          "seconds": 0.0032006799999635405,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9177663561179313,
+          "seconds": 0.0034882039999502013,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.9425374237902648,
+          "seconds": 0.0027007549999780167,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9425374237902648,
+          "seconds": 0.0033029139999598556,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9425374237902648,
+          "seconds": 0.0028740069999457774,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "compiled": {
+          "nrmse": 0.9195394517084172,
+          "seconds": 0.0028255140000510437,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9195394517084172,
+          "seconds": 0.0033865099999275117,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9195394517084172,
+          "seconds": 0.003035309999859237,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "compiled": {
+          "nrmse": 0.901982351535313,
+          "seconds": 0.002670840999826396,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.901982351535313,
+          "seconds": 0.003308132000029218,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.901982351535313,
+          "seconds": 0.0029212980000465905,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.8939502581453918,
+          "seconds": 0.0033502759999919363,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8939502581453918,
+          "seconds": 0.003141841000115164,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8939502581453918,
+          "seconds": 0.0033657590001894278,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "compiled": {
+          "nrmse": 0.8353058930357223,
+          "seconds": 0.002666044000079637,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8353058930357223,
+          "seconds": 0.003306980000161275,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8353058930357223,
+          "seconds": 0.0028247930001725763,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_same",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.16393149500004256,
+    "rows": [
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "compiled": {
+          "nrmse": 0.8891780328000448,
+          "seconds": 0.004790468999999575,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8891780328000448,
+          "seconds": 0.0059843000001365,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8891780328000448,
+          "seconds": 0.005127105999918058,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "dev10": {
+          "nrmse": 0.9122963876597823,
+          "seconds": 0.005714684000167836,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9122963876597823,
+          "seconds": 0.005153807999931814,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9122963876597823,
+          "seconds": 0.004725110999970639,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "dev10": {
+          "nrmse": 0.8881481205231821,
+          "seconds": 0.005847965000157274,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8881481205231821,
+          "seconds": 0.004815646999986711,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8881481205231821,
+          "seconds": 0.005098913999972865,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "dev10": {
+          "nrmse": 0.9856482360672055,
+          "seconds": 0.005955888000016785,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9856482360672055,
+          "seconds": 0.004764149000038742,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9856482360672055,
+          "seconds": 0.005283842999915578,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.9793129767215382,
+          "seconds": 0.0048661539999557135,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9793129767215382,
+          "seconds": 0.005429318000096828,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9793129767215382,
+          "seconds": 0.0058314399998380395,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "guarded": {
+          "nrmse": 0.9074434345239182,
+          "seconds": 0.0033330199998999888,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9074434345239182,
+          "seconds": 0.0038396939999074675,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9074434345239182,
+          "seconds": 0.002908308000087345,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.19933252199984963,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "guarded": {
+          "nrmse": 1.0367164115982264,
+          "seconds": 0.003176573000018834,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0367164115982264,
+          "seconds": 0.003058955999904356,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0367164115982264,
+          "seconds": 0.0035052399998676265,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.8869251033580907,
+          "seconds": 0.0020944309999322286,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8869251033580907,
+          "seconds": 0.0024423160000424105,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8869251033580907,
+          "seconds": 0.0018347889999859035,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "compiled": {
+          "nrmse": 0.8177992972571053,
+          "seconds": 0.0021730700000262004,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8177992972571053,
+          "seconds": 0.002488714999799413,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8177992972571053,
+          "seconds": 0.002042222000000038,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "compiled": {
+          "nrmse": 1.0691578377778117,
+          "seconds": 0.0026566889998775878,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0691578377778117,
+          "seconds": 0.003214080000134345,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0691578377778117,
+          "seconds": 0.0028697899999770016,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.8633846045047757,
+          "seconds": 0.0020816210001157742,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8633846045047757,
+          "seconds": 0.0021865200001229823,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8633846045047757,
+          "seconds": 0.002525160999994114,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "compiled": {
+          "nrmse": 0.8397299669529397,
+          "seconds": 0.002814216000160741,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8397299669529397,
+          "seconds": 0.003464166999947338,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8397299669529397,
+          "seconds": 0.00287341600005675,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits_cross",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.22107940900014,
+    "rows": [
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "compiled": {
+          "nrmse": 0.8442338424301709,
+          "seconds": 0.0019383149999612215,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8442338424301709,
+          "seconds": 0.002245018000166965,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8442338424301709,
+          "seconds": 0.001743011000144179,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "dev10": {
+          "nrmse": 0.8359447996980965,
+          "seconds": 0.002253781000035815,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8359447996980965,
+          "seconds": 0.0017736959998728707,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8359447996980965,
+          "seconds": 0.0017567709999184444,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "dev10": {
+          "nrmse": 0.755780870277544,
+          "seconds": 0.002348333000099956,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.755780870277544,
+          "seconds": 0.0017821100000219303,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.755780870277544,
+          "seconds": 0.0017687989998194098,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 421,
+        "dev10": {
+          "nrmse": 0.9009023855704077,
+          "seconds": 0.0022615729999415635,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9009023855704077,
+          "seconds": 0.001699034000012034,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9009023855704077,
+          "seconds": 0.0017397350000010192,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 405,
+        "compiled": {
+          "nrmse": 0.8098430319630789,
+          "seconds": 0.001914439000074708,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8098430319630789,
+          "seconds": 0.0017879780000384926,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8098430319630789,
+          "seconds": 0.002648026000088066,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "digits_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 373,
+        "guarded": {
+          "nrmse": 0.8284107181715457,
+          "seconds": 0.0018817589998434414,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8284107181715457,
+          "seconds": 0.002751571999851876,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8284107181715457,
+          "seconds": 0.0019607990000167774,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.014436455000122805,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.8269524229132438,
+          "seconds": 0.0015346459999818762,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8269524229132438,
+          "seconds": 0.0011650779999854421,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8269524229132438,
+          "seconds": 0.00181778299997859,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.6761560823841671,
+          "seconds": 0.0017322940000212839,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6761560823841671,
+          "seconds": 0.0011559950000901154,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6761560823841671,
+          "seconds": 0.001335825999831286,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "dev10": {
+          "nrmse": 0.6667528657278522,
+          "seconds": 0.0017631509999773698,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6667528657278522,
+          "seconds": 0.0014471239999238605,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6667528657278522,
+          "seconds": 0.001208093000059307,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "dev10": {
+          "nrmse": 0.714424318975347,
+          "seconds": 0.001630239999940386,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.714424318975347,
+          "seconds": 0.0011974470000950532,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.714424318975347,
+          "seconds": 0.001331428999947093,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.0015675150000333815,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.0011220029998639802,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.0010611920001792896,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.5173282746101858,
+          "seconds": 0.002098727000202416,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5173282746101858,
+          "seconds": 0.001775799999904848,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5173282746101858,
+          "seconds": 0.002297837000014624,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.016939962999913405,
+    "rows": [
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.7371715516565173,
+          "seconds": 0.0011826339998606272,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7371715516565173,
+          "seconds": 0.001696340000080454,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7371715516565173,
+          "seconds": 0.0012436869999419287,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.7497646018930366,
+          "seconds": 0.0013224059998719895,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7497646018930366,
+          "seconds": 0.002008149999937814,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7497646018930366,
+          "seconds": 0.0013853909999852476,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "guarded": {
+          "nrmse": 0.5465971859579632,
+          "seconds": 0.0017761910000899661,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5465971859579632,
+          "seconds": 0.0014784909999434603,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5465971859579632,
+          "seconds": 0.002029012000093644,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "compiled": {
+          "nrmse": 0.5817661069706104,
+          "seconds": 0.0015849220001200592,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5817661069706104,
+          "seconds": 0.0022096239999882528,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5817661069706104,
+          "seconds": 0.0016506810000009864,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.5054631892585137,
+          "seconds": 0.0023214840000491677,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5054631892585137,
+          "seconds": 0.0033547129999078606,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5054631892585137,
+          "seconds": 0.002639502999954857,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_same",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.5640531990332348,
+          "seconds": 0.002386521000062203,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5640531990332348,
+          "seconds": 0.0033110870001564763,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5640531990332348,
+          "seconds": 0.0026903499999662017,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.028531646000146793,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.8688056687912575,
+          "seconds": 0.0019511739999416022,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8688056687912575,
+          "seconds": 0.0019910139999410603,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8688056687912575,
+          "seconds": 0.002949681000018245,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.7027477341904028,
+          "seconds": 0.003317035999998552,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7027477341904028,
+          "seconds": 0.002321473000165497,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7027477341904028,
+          "seconds": 0.0026496079999560607,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "dev10": {
+          "nrmse": 0.7155858351825797,
+          "seconds": 0.0022088339999299933,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7155858351825797,
+          "seconds": 0.0014209040000423556,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7155858351825797,
+          "seconds": 0.0015793539998867345,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "dev10": {
+          "nrmse": 0.7132008841118814,
+          "seconds": 0.0019475389999570325,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7132008841118814,
+          "seconds": 0.0013581089999661344,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7132008841118814,
+          "seconds": 0.0014899679999871296,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.0020145099999808735,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.001305110000203058,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8456305502303532,
+          "seconds": 0.0012182279999706225,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.554775235782971,
+          "seconds": 0.0015504499999678956,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.554775235782971,
+          "seconds": 0.001428414999963934,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.554775235782971,
+          "seconds": 0.0019906939999145834,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.01994035100005931,
+    "rows": [
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.7395956565219952,
+          "seconds": 0.0018358100001023558,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7395956565219952,
+          "seconds": 0.002252258999988044,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7395956565219952,
+          "seconds": 0.0014726720000908244,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.7533361872431197,
+          "seconds": 0.0018627209999522165,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7533361872431197,
+          "seconds": 0.0021610510000300565,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7533361872431197,
+          "seconds": 0.0026661730000796524,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "guarded": {
+          "nrmse": 0.5788069811700057,
+          "seconds": 0.0028190030000132538,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5788069811700057,
+          "seconds": 0.002425410000114425,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5788069811700057,
+          "seconds": 0.0033107859999290667,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "compiled": {
+          "nrmse": 0.6814002941290982,
+          "seconds": 0.0020699840001725534,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6814002941290982,
+          "seconds": 0.0030609890000050655,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6814002941290982,
+          "seconds": 0.002025926999976946,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.6472530355320707,
+          "seconds": 0.002019918000087273,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6472530355320707,
+          "seconds": 0.003122351999991224,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6472530355320707,
+          "seconds": 0.0020593579999967915,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_cross",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.5656512259034687,
+          "seconds": 0.0013534419999814418,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5656512259034687,
+          "seconds": 0.0018154599999888887,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5656512259034687,
+          "seconds": 0.0013898380000227917,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.014808766999976797,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 82,
+        "dev10": {
+          "nrmse": 0.7284998422043232,
+          "seconds": 0.0017970119999972667,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7284998422043232,
+          "seconds": 0.0012021840000215889,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7284998422043232,
+          "seconds": 0.0013123609999183827,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.7367657215005927,
+          "seconds": 0.0013492460000179562,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7367657215005927,
+          "seconds": 0.0017393250000168337,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7367657215005927,
+          "seconds": 0.001146279000067807,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 35,
+        "dev10": {
+          "nrmse": 0.7015573812039113,
+          "seconds": 0.0018237120000321738,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7015573812039113,
+          "seconds": 0.00130914499982282,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7015573812039113,
+          "seconds": 0.0013783599999896978,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 82,
+        "compiled": {
+          "nrmse": 0.8572288135184186,
+          "seconds": 0.0015766899998652661,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8572288135184186,
+          "seconds": 0.002397887999904924,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8572288135184186,
+          "seconds": 0.001566244000059669,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 66,
+        "guarded": {
+          "nrmse": 0.6850970049671995,
+          "seconds": 0.0023068390000844374,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6850970049671995,
+          "seconds": 0.002946196000038981,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6850970049671995,
+          "seconds": 0.001938854999934847,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 35,
+        "guarded": {
+          "nrmse": 0.6965925178052588,
+          "seconds": 0.0023210350000226754,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6965925178052588,
+          "seconds": 0.0019625449999693956,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6965925178052588,
+          "seconds": 0.002966315999856306,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      false
+    ],
+    "prep_seconds": 0.02238257799990606,
+    "rows": [
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 82,
+        "dev10": {
+          "nrmse": 0.9516346474837275,
+          "seconds": 0.0028486389999216044,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9516346474837275,
+          "seconds": 0.0018955040000037116,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9516346474837275,
+          "seconds": 0.002243707999923572,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.8657408698374879,
+          "seconds": 0.0017557539999870642,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8657408698374879,
+          "seconds": 0.0028105710000545514,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8657408698374879,
+          "seconds": 0.0021183490000566962,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 35,
+        "guarded": {
+          "nrmse": 0.747993746881856,
+          "seconds": 0.0021574580000560672,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.747993746881856,
+          "seconds": 0.0026810469998963526,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.747993746881856,
+          "seconds": 0.0017743719999998575,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 82,
+        "compiled": {
+          "nrmse": 0.8087858119663964,
+          "seconds": 0.0013755109998783155,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8087858119663964,
+          "seconds": 0.002323498000123436,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8087858119663964,
+          "seconds": 0.0023905389998617466,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 66,
+        "dev10": {
+          "nrmse": 0.7648895325524991,
+          "seconds": 0.0028124640000442014,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7648895325524991,
+          "seconds": 0.0017831249999744614,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7648895325524991,
+          "seconds": 0.0017562440000347124,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "diabetes",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 35,
+        "compiled": {
+          "nrmse": 0.8239429924208532,
+          "seconds": 0.0018270610000854504,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8239429924208532,
+          "seconds": 0.001787962000207699,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8239429924208532,
+          "seconds": 0.0027837720001571142,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      false,
+      false
+    ],
+    "prep_seconds": 0.019617166999978508,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 208,
+        "guarded": {
+          "nrmse": 0.9856838086829367,
+          "seconds": 0.0011667369999486255,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9856838086829367,
+          "seconds": 0.0016316369999458402,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9856838086829367,
+          "seconds": 0.0011595060000217927,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 192,
+        "dev10": {
+          "nrmse": 0.8740539665197277,
+          "seconds": 0.0015697829999226087,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8740539665197277,
+          "seconds": 0.0011858559998927376,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8740539665197277,
+          "seconds": 0.0011191759999746864,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 160,
+        "guarded": {
+          "nrmse": 0.8079425886153592,
+          "seconds": 0.0011734970000816247,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8079425886153592,
+          "seconds": 0.0011831409999558673,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8079425886153592,
+          "seconds": 0.0015890129998297198,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 208,
+        "guarded": {
+          "nrmse": 0.912930051221145,
+          "seconds": 0.000655427000083364,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.912930051221145,
+          "seconds": 0.0006709300000693474,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.912930051221145,
+          "seconds": 0.0008842919999096921,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 192,
+        "guarded": {
+          "nrmse": 0.8724099606945809,
+          "seconds": 0.0006764089998796408,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8724099606945809,
+          "seconds": 0.0008719420000034006,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8724099606945809,
+          "seconds": 0.0006897079999816924,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 160,
+        "dev10": {
+          "nrmse": 0.8229752093340219,
+          "seconds": 0.0009073960000023362,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8229752093340219,
+          "seconds": 0.0006650409998201212,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8229752093340219,
+          "seconds": 0.00068409999994401,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "anes96",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      false,
+      false
+    ],
+    "prep_seconds": 0.012427230999946914,
+    "rows": [
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 208,
+        "compiled": {
+          "nrmse": 0.951977839686782,
+          "seconds": 0.0007705800001076568,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.951977839686782,
+          "seconds": 0.0009936470000866393,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.951977839686782,
+          "seconds": 0.0007477359999938926,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 192,
+        "compiled": {
+          "nrmse": 0.8810899144297127,
+          "seconds": 0.0008153169999332022,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8810899144297127,
+          "seconds": 0.0011416590000408178,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8810899144297127,
+          "seconds": 0.0009689890000572632,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 160,
+        "compiled": {
+          "nrmse": 0.7949984936669838,
+          "seconds": 0.0007510709999678511,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.7949984936669838,
+          "seconds": 0.0008740660000512435,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7949984936669838,
+          "seconds": 0.0016263090001302771,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 208,
+        "compiled": {
+          "nrmse": 0.8763862056777316,
+          "seconds": 0.0007287070000074891,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8763862056777316,
+          "seconds": 0.0006879159998334217,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8763862056777316,
+          "seconds": 0.0008509409999533091,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 192,
+        "guarded": {
+          "nrmse": 0.8433134929774218,
+          "seconds": 0.0007283269999334152,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8433134929774218,
+          "seconds": 0.0007495790000575653,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8433134929774218,
+          "seconds": 0.0008770910001203447,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "anes96",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 160,
+        "compiled": {
+          "nrmse": 0.801552279025593,
+          "seconds": 0.0008816179999939777,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.801552279025593,
+          "seconds": 0.0008061739999902784,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.801552279025593,
+          "seconds": 0.00102946900005918,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "engel",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.004918486000178746,
+    "rows": [
+      {
+        "name": "engel",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 33,
+        "guarded": {
+          "nrmse": 0.47902194728958186,
+          "seconds": 0.0015341800001351658,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.47902194728958186,
+          "seconds": 0.0020420739999735815,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.47902194728958186,
+          "seconds": 0.0011474679999992077,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 21,
+        "compiled": {
+          "nrmse": 0.969562841761379,
+          "seconds": 0.0016033940000852454,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.969562841761379,
+          "seconds": 0.002659903999983726,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.969562841761379,
+          "seconds": 0.0016786969999884604,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 32,
+        "guarded": {
+          "nrmse": 0.30866260682525104,
+          "seconds": 0.0016097139998692,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.30866260682525104,
+          "seconds": 0.002562879000151952,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.30866260682525104,
+          "seconds": 0.0015004499998667598,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 20,
+        "dev10": {
+          "nrmse": 0.3255871831052177,
+          "seconds": 0.002710161000095468,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.01
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.3255871831052177,
+          "seconds": 0.0017405309999958263,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.3255871831052177,
+          "seconds": 0.0018646829998942849,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "engel",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.005974326000114161,
+    "rows": [
+      {
+        "name": "engel",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 33,
+        "dev10": {
+          "nrmse": 0.2880912038074997,
+          "seconds": 0.004183508999858532,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.2880912038074997,
+          "seconds": 0.0010203970000475238,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.2880912038074997,
+          "seconds": 0.0013597879999451834,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 21,
+        "guarded": {
+          "nrmse": 0.24970119084336423,
+          "seconds": 0.0012710840001091128,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.24970119084336423,
+          "seconds": 0.0012537980001070537,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.24970119084336423,
+          "seconds": 0.0016887829999632231,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 32,
+        "compiled": {
+          "nrmse": 0.5787957501706676,
+          "seconds": 0.0010713930000747496,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5787957501706676,
+          "seconds": 0.0012700320000931242,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5787957501706676,
+          "seconds": 0.002113972000188369,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "engel",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 20,
+        "compiled": {
+          "nrmse": 0.35035110284199267,
+          "seconds": 0.0014475899999979447,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.35035110284199267,
+          "seconds": 0.002074834000040937,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.35035110284199267,
+          "seconds": 0.0014530980001836724,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_diagnosis",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.02253476100008811,
+    "rows": [
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.7750197136555187,
+          "seconds": 0.0033550719999766443,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7750197136555187,
+          "seconds": 0.0016953920001014922,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7750197136555187,
+          "seconds": 0.0023052510000525217,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.6192189908701184,
+          "seconds": 0.0030033020000246324,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6192189908701184,
+          "seconds": 0.0020070319999376807,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6192189908701184,
+          "seconds": 0.0023618059999535035,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "dev10": {
+          "nrmse": 0.6178195066146015,
+          "seconds": 0.002963792999935322,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6178195066146015,
+          "seconds": 0.001893331000019316,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6178195066146015,
+          "seconds": 0.001929164000102901,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "dev10": {
+          "nrmse": 0.6558110965826149,
+          "seconds": 0.002813335999917399,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6558110965826149,
+          "seconds": 0.0018205210001269734,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6558110965826149,
+          "seconds": 0.0017978359999233362,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "dev10": {
+          "nrmse": 0.6362177425939639,
+          "seconds": 0.0016086319999430998,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6362177425939639,
+          "seconds": 0.0011868569999933243,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6362177425939639,
+          "seconds": 0.001104492999957074,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.632104200162464,
+          "seconds": 0.0012263559999610152,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.632104200162464,
+          "seconds": 0.0014085010000144393,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.632104200162464,
+          "seconds": 0.0020886150000478665,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc_diagnosis",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.0282178559998556,
+    "rows": [
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "guarded": {
+          "nrmse": 0.6559541943644113,
+          "seconds": 0.0029523860000608693,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6559541943644113,
+          "seconds": 0.0035105859999475797,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6559541943644113,
+          "seconds": 0.0026424689999657858,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.6302903475356599,
+          "seconds": 0.001566398000022673,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6302903475356599,
+          "seconds": 0.0020303969999986293,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6302903475356599,
+          "seconds": 0.001729113999999754,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "guarded": {
+          "nrmse": 0.5720858469343417,
+          "seconds": 0.0017646260000674374,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5720858469343417,
+          "seconds": 0.0015697130002081394,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5720858469343417,
+          "seconds": 0.0020917399999689223,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 114,
+        "compiled": {
+          "nrmse": 0.9954634680439183,
+          "seconds": 0.0015376260000721231,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9954634680439183,
+          "seconds": 0.0020190899999761314,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9954634680439183,
+          "seconds": 0.0016961940000328468,
+          "route": "prior",
+          "config": [
+            1.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 98,
+        "compiled": {
+          "nrmse": 0.5979899998127874,
+          "seconds": 0.0015570949999528239,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.5979899998127874,
+          "seconds": 0.002122967000104836,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5979899998127874,
+          "seconds": 0.001941803999898184,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "wdbc_diagnosis",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 66,
+        "compiled": {
+          "nrmse": 0.574231360721029,
+          "seconds": 0.002823591999913333,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.574231360721029,
+          "seconds": 0.003791397999975743,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.574231360721029,
+          "seconds": 0.0030474680002043897,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "star98_math",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      false
+    ],
+    "prep_seconds": 0.02245978699988882,
+    "rows": [
+      {
+        "name": "star98_math",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 48,
+        "dev10": {
+          "nrmse": 1.0052624989073586,
+          "seconds": 0.0027871869999671617,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0052624989073586,
+          "seconds": 0.0017401799998424394,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0052624989073586,
+          "seconds": 0.0020481839999320073,
+          "route": "prior",
+          "config": [
+            0.01,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 33,
+        "dev10": {
+          "nrmse": 0.5868851597917372,
+          "seconds": 0.002759364999974423,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5868851597917372,
+          "seconds": 0.0016988879999644269,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5868851597917372,
+          "seconds": 0.001661570999885953,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 47,
+        "guarded": {
+          "nrmse": 0.6367223673791356,
+          "seconds": 0.0019195999998373736,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6367223673791356,
+          "seconds": 0.0025290879998465243,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6367223673791356,
+          "seconds": 0.0016046159998950316,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 33,
+        "dev10": {
+          "nrmse": 0.6041021039275163,
+          "seconds": 0.0017544419999921956,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.6041021039275163,
+          "seconds": 0.0012066570000115462,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6041021039275163,
+          "seconds": 0.0011711039999227069,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "star98_math",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": false,
+    "source": [
+      true,
+      false
+    ],
+    "prep_seconds": 0.011760987999878125,
+    "rows": [
+      {
+        "name": "star98_math",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 48,
+        "compiled": {
+          "nrmse": 0.8101881609539158,
+          "seconds": 0.001375831999894217,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8101881609539158,
+          "seconds": 0.0013193669999509439,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8101881609539158,
+          "seconds": 0.0016146910002134973,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 33,
+        "guarded": {
+          "nrmse": 0.7024495868860979,
+          "seconds": 0.001371114999983547,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.7024495868860979,
+          "seconds": 0.0011539570000422827,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.7024495868860979,
+          "seconds": 0.0018109470001945738,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 47,
+        "guarded": {
+          "nrmse": 0.6391918846022152,
+          "seconds": 0.001077852999969764,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.6391918846022152,
+          "seconds": 0.0011464560000149504,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.6391918846022152,
+          "seconds": 0.0017319680000582593,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "star98_math",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 33,
+        "guarded": {
+          "nrmse": 0.639993730427667,
+          "seconds": 0.0013379240001540893,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.639993730427667,
+          "seconds": 0.0012713139999505074,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.639993730427667,
+          "seconds": 0.0020163450001291494,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "modechoice_group",
+    "seed": 29101,
+    "chronological": false,
+    "grouped": true,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.014991101999839884,
+    "rows": [
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 180,
+        "compiled": {
+          "nrmse": 1.03886965660181,
+          "seconds": 0.0014383850000285747,
+          "route": "prior",
+          "config": [
+            1.0,
+            10.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.03886965660181,
+          "seconds": 0.0019034659999306314,
+          "route": "prior",
+          "config": [
+            1.0,
+            10.0
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.03886965660181,
+          "seconds": 0.001553169000089838,
+          "route": "prior",
+          "config": [
+            1.0,
+            10.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 164,
+        "guarded": {
+          "nrmse": 0.8731336667654281,
+          "seconds": 0.0016291730000830285,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8731336667654281,
+          "seconds": 0.0018736919998900703,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8731336667654281,
+          "seconds": 0.0014040539999768953,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 132,
+        "compiled": {
+          "nrmse": 0.9160332987709782,
+          "seconds": 0.0015854260000196518,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9160332987709782,
+          "seconds": 0.0016783470000518719,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9160332987709782,
+          "seconds": 0.0023207550000279298,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 180,
+        "guarded": {
+          "nrmse": 0.881951628922704,
+          "seconds": 0.0015122070001325483,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.881951628922704,
+          "seconds": 0.0014520459999403101,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.881951628922704,
+          "seconds": 0.001894973000162281,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.001
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 164,
+        "guarded": {
+          "nrmse": 0.8802933811111217,
+          "seconds": 0.0015968250002060813,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.8802933811111217,
+          "seconds": 0.0014376350000020466,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8802933811111217,
+          "seconds": 0.0019330110001192224,
+          "route": "prior",
+          "config": [
+            10.0,
+            1.0
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 132,
+        "dev10": {
+          "nrmse": 0.9510647512976204,
+          "seconds": 0.0018844769999759592,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9510647512976204,
+          "seconds": 0.0015954519999468175,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9510647512976204,
+          "seconds": 0.0013730069999837724,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "modechoice_group",
+    "seed": 29102,
+    "chronological": false,
+    "grouped": true,
+    "source": [
+      false,
+      false
+    ],
+    "prep_seconds": 0.011653304999981628,
+    "rows": [
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 180,
+        "guarded": {
+          "nrmse": 1.4672551400752707,
+          "seconds": 0.000985453999874153,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.4672551400752707,
+          "seconds": 0.000926715000105105,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.4672551400752707,
+          "seconds": 0.0012282090001463075,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 164,
+        "compiled": {
+          "nrmse": 0.9842230204138396,
+          "seconds": 0.0009129049999501149,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9842230204138396,
+          "seconds": 0.0009128149999924062,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9842230204138396,
+          "seconds": 0.001215419999880396,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 132,
+        "compiled": {
+          "nrmse": 0.8679248968857429,
+          "seconds": 0.0008927639999001258,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.8679248968857429,
+          "seconds": 0.0012029309998524695,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.8679248968857429,
+          "seconds": 0.0008915319999687199,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 180,
+        "compiled": {
+          "nrmse": 0.9891527037710112,
+          "seconds": 0.0008765700001731602,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9891527037710112,
+          "seconds": 0.0008714820000932377,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.9891527037710112,
+          "seconds": 0.0011942979999730596,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 164,
+        "dev10": {
+          "nrmse": 0.9917885698647171,
+          "seconds": 0.001201659000116706,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.9917885698647171,
+          "seconds": 0.0009124929999870801,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.9917885698647171,
+          "seconds": 0.0009389940000801289,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "modechoice_group",
+        "seed": 29102,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 132,
+        "compiled": {
+          "nrmse": 1.0064425355785502,
+          "seconds": 0.0008794550001312018,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0064425355785502,
+          "seconds": 0.0008593740001288097,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0064425355785502,
+          "seconds": 0.001194528000041828,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "macro_forecast",
+    "seed": 29101,
+    "chronological": true,
+    "grouped": false,
+    "source": [
+      false,
+      false
+    ],
+    "prep_seconds": 0.01486308900007316,
+    "rows": [
+      {
+        "name": "macro_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 26,
+        "dev10": {
+          "nrmse": 1.0720364644072675,
+          "seconds": 0.0009536259999549657,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.0720364644072675,
+          "seconds": 0.0008309709999139159,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0720364644072675,
+          "seconds": 0.0007967500000631844,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 14,
+        "compiled": {
+          "nrmse": 1.0645183404858487,
+          "seconds": 0.0007540049998624454,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.0645183404858487,
+          "seconds": 0.0007784020001508907,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.0645183404858487,
+          "seconds": 0.0009763299999576702,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 26,
+        "compiled": {
+          "nrmse": 1.2289206687225789,
+          "seconds": 0.000740334000056464,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.2289206687225789,
+          "seconds": 0.0009536059999391,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.2289206687225789,
+          "seconds": 0.000752223000063168,
+          "route": "raw",
+          "config": [
+            10.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "macro_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 14,
+        "dev10": {
+          "nrmse": 1.1996543694316186,
+          "seconds": 0.00110290099996746,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.1996543694316186,
+          "seconds": 0.0007506800000101066,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.1996543694316186,
+          "seconds": 0.0007619579998845438,
+          "route": "raw",
+          "config": [
+            1.0,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "co2_forecast",
+    "seed": 29101,
+    "chronological": true,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.1124337490000471,
+    "rows": [
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 476,
+        "dev10": {
+          "nrmse": 0.45758050687482216,
+          "seconds": 0.0020707680000668915,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.45758050687482216,
+          "seconds": 0.0012846649999573856,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.45758050687482216,
+          "seconds": 0.0016272699999717588,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 460,
+        "compiled": {
+          "nrmse": 0.4477906171088138,
+          "seconds": 0.0011502920001476014,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.4477906171088138,
+          "seconds": 0.001279887000009694,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.4477906171088138,
+          "seconds": 0.0017590479999398667,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.01
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 428,
+        "compiled": {
+          "nrmse": 0.30249832336771304,
+          "seconds": 0.0010356400000546273,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.30249832336771304,
+          "seconds": 0.0015578249999634863,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.30249832336771304,
+          "seconds": 0.001074598000059268,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 476,
+        "dev10": {
+          "nrmse": 1.700075934837871,
+          "seconds": 0.0016857279999840102,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 1.700075934837871,
+          "seconds": 0.0012401480000789888,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.700075934837871,
+          "seconds": 0.0010130649998245644,
+          "route": "raw",
+          "config": [
+            0.01,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 460,
+        "guarded": {
+          "nrmse": 1.1592518606368136,
+          "seconds": 0.0009980729998915194,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 1.1592518606368136,
+          "seconds": 0.0010297400001491042,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "dev10": {
+          "nrmse": 1.1592518606368136,
+          "seconds": 0.0016301739999562415,
+          "route": "raw",
+          "config": [
+            0.1,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "co2_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 64,
+        "n_train": 64,
+        "n_test": 428,
+        "dev10": {
+          "nrmse": 0.5544812743878447,
+          "seconds": 0.0017674409998562624,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5544812743878447,
+          "seconds": 0.0011162509999849135,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5544812743878447,
+          "seconds": 0.0011311729999761155,
+          "route": "raw",
+          "config": [
+            0.001,
+            null
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "sunspot_forecast",
+    "seed": 29101,
+    "chronological": true,
+    "grouped": false,
+    "source": [
+      true,
+      true
+    ],
+    "prep_seconds": 0.011115787000107957,
+    "rows": [
+      {
+        "name": "sunspot_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 46,
+        "dev10": {
+          "nrmse": 0.5692967146535378,
+          "seconds": 0.002095935999932408,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.5692967146535378,
+          "seconds": 0.001374188999989201,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.5692967146535378,
+          "seconds": 0.0014907649999713612,
+          "route": "prior",
+          "config": [
+            1.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 29101,
+        "task": 0,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 32,
+        "compiled": {
+          "nrmse": 0.43252413498412884,
+          "seconds": 0.0012911139999687293,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.43252413498412884,
+          "seconds": 0.0015774550001879106,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.43252413498412884,
+          "seconds": 0.0018007809999289748,
+          "route": "prior",
+          "config": [
+            10.0,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 16,
+        "n_train": 16,
+        "n_test": 46,
+        "compiled": {
+          "nrmse": 0.45276989590529765,
+          "seconds": 0.0013428219999696012,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "dev10": {
+          "nrmse": 0.45276989590529765,
+          "seconds": 0.0019413429999985965,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.45276989590529765,
+          "seconds": 0.001551346000042031,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      },
+      {
+        "name": "sunspot_forecast",
+        "seed": 29101,
+        "task": 1,
+        "labels": 32,
+        "n_train": 32,
+        "n_test": 32,
+        "dev10": {
+          "nrmse": 0.32324322569385866,
+          "seconds": 0.0019679929998801526,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "guarded": {
+          "nrmse": 0.32324322569385866,
+          "seconds": 0.0015917869998247625,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "compiled": {
+          "nrmse": 0.32324322569385866,
+          "seconds": 0.0022725520000221877,
+          "route": "prior",
+          "config": [
+            0.1,
+            0.1
+          ]
+        },
+        "max_abs_diff": 0.0,
+        "nonfinite_rows": {
+          "dev10": 0,
+          "compiled": 0,
+          "guarded": 0
+        }
+      }
+    ]
+  }
+]

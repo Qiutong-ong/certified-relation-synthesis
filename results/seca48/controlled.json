@@ -1,0 +1,38 @@
+{
+  "n_fit": 12,
+  "n_audit": 2000,
+  "n_test": 796,
+  "weights": [
+    0.0,
+    0.0,
+    0.5908947747417039,
+    0.4091052252582962,
+    0.0,
+    0.0
+  ],
+  "audit": {
+    "selected": 0,
+    "scale": 1.0,
+    "empirical_gain": 0.04629792697461906,
+    "worst_group_gain": 0.04629792697461906,
+    "lower_bound": 0.04098345733495905,
+    "alpha": 0.05,
+    "n": 2000,
+    "candidates": 3,
+    "scope": "bounded",
+    "kind": "statistical",
+    "assumptions": [
+      "candidate family frozen before independent audit",
+      "iid representative calibration rows from deployment population",
+      "bounded outcomes and predictions; row-average squared loss",
+      "simultaneous fixed-mixture bounded-mean e-test inversion; nominal floating-point arithmetic"
+    ]
+  },
+  "mse": {
+    "cold": 0.04603184526490857,
+    "affine": 0.04603184526490857,
+    "meta": 2.835762662167585e-05,
+    "directional": 2.835762662167585e-05
+  },
+  "certified_mse": 2.8357626621675836e-05
+}

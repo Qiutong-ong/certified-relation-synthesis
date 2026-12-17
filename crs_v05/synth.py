@@ -70,7 +70,7 @@ class Model:
 
 def solve(X, y, V, v, *, mode="auto", refinement=False):
     with np.errstate(all="ignore"):
-        if mode not in ("auto", "stable", "symbolic", "symbolic_guarded"):
+        if mode not in ("auto", "stable", "symbolic", "symbolic_guarded", "adaptive", "structural", "compact"):
             raise ValueError("invalid search mode")
         if type(refinement) is not bool:
             raise ValueError("refinement must be boolean")
@@ -90,14 +90,30 @@ def solve(X, y, V, v, *, mode="auto", refinement=False):
             # Small partitions cannot support three-way slope transfer.
             for j in range(s.d):
                 s.pick([j], s.X[:, j][None])
+            if mode in ("adaptive", "structural", "compact"):
+                from .learning import adapt_linear
+
+                adapt_linear(s)
             return s.best[1]
         from .stable import refine
 
-        refine(s)
+        refine(s, regularize=mode in ("adaptive", "structural", "compact"))
         from .regions import fit_regions, repeated
 
         fit_regions(s)
         repeated(s)
+        if mode in ("adaptive", "structural", "compact"):
+            from .learning import adapt_linear
+
+            adapt_linear(s)
+        if mode == "structural":
+            from .structure import evolve
+
+            evolve(s)
+        if mode == "compact":
+            from .compact import evolve_compact
+
+            evolve_compact(s)
         if mode == "auto":
             from .tolerant import refine as noisy
 
@@ -132,8 +148,11 @@ class Search:
             and np.isfinite(v).all()
         ):
             raise ValueError("invalid data")
-        self.scale = max(float(np.std(y)), 1e-15)
-        self.Y = (y - np.mean(y)) / self.scale
+        with np.errstate(all="ignore"):
+            self.scale = max(float(np.std(y)), 1e-15)
+            self.Y = (self.y - np.mean(self.y)) / self.scale
+        if not np.isfinite(self.scale) or not np.isfinite(self.Y).all():
+            raise ValueError("training target exceeds supported floating-point scale")
         self.nodes = []
         self.val = []
         self.seen = set()
@@ -146,8 +165,12 @@ class Search:
         self.best = None
         self.guarded = guarded
         self.shortlist = {}
+        self._grouped_fit = None
+        self._grouped_checked = False
         self.shallow_aliases = None
         self.pick([], np.empty((0, len(self.X))))
+        if self.best is None:
+            raise ValueError("initial validation error exceeds supported floating-point scale")
 
     def add(self, n):
         z = value(n, self.X)
@@ -184,8 +207,31 @@ class Search:
         a = z[:, : self.n]
         m = a.mean(1)
         if len(nodes):
-            centered = (a - m[:, None]).T
-            w = np.linalg.lstsq(centered, self.y - self.y.mean(), rcond=1e-11)[0]
+            # Repeated input rows induce identical feature rows. Compress the
+            # least-squares objective exactly using their multiplicities and
+            # target means. The singular values of the centered design are
+            # preserved in exact arithmetic; keep the original cutoff.
+            if not self._grouped_checked and self.n >= 192 and len(nodes) >= 8:
+                self._grouped_checked = True
+                _, first, inv, counts = np.unique(self.X[:self.n], axis=0,
+                    return_index=True, return_inverse=True, return_counts=True)
+                if len(first) <= .65*self.n:
+                    root = np.sqrt(counts)
+                    target = np.bincount(inv, weights=self.y-self.y.mean()) / root
+                    self._grouped_fit = (first, inv, root, target)
+            grouped = self._grouped_fit
+            if grouped is not None and len(nodes)>=8:
+                first, inv, root, target = grouped
+                # pick() is also public to internal callers. Do not assume
+                # supplied features are functions of X if they differ on a group.
+                if np.array_equal(a, a[:, first][:, inv]):
+                    centered = (a[:, first]-m[:,None]).T*root[:,None]
+                    w = np.linalg.lstsq(centered, target, rcond=1e-11)[0]
+                else:
+                    w = np.linalg.lstsq((a-m[:,None]).T,self.y-self.y.mean(),rcond=1e-11)[0]
+            else:
+                centered = (a - m[:, None]).T
+                w = np.linalg.lstsq(centered, self.y - self.y.mean(), rcond=1e-11)[0]
         else:
             w = np.array([])
         bias = float(self.y.mean() - w @ m)

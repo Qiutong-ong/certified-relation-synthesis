@@ -1,0 +1,770 @@
+[
+  {
+    "name": "fair",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.9992074030007064,
+    "seconds": 0.0025658609999936743,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 1.007104560969955,
+    "seconds": 0.002398589999984324,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 1.0013991798980795,
+    "seconds": 0.0025854299999537034,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.983159953332125,
+    "seconds": 0.0026610639999944397,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 1.0332757225213065,
+    "seconds": 0.002545410000038828,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 1.0089109912789598,
+    "seconds": 0.0023915489999808415,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 1.0194181344483155,
+    "seconds": 0.00250139400009175,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 1.0055805104624111,
+    "seconds": 0.002382225000019389,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 1.0108721654408956,
+    "seconds": 0.0012046870000403942,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.9932093646446538,
+    "seconds": 0.0014536019999695782,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 1.0138934326748057,
+    "seconds": 0.00120803300001171,
+    "route": "source_only"
+  },
+  {
+    "name": "fair",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 1.010465013026961,
+    "seconds": 0.0010592899999437577,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 1.020318942912956,
+    "seconds": 0.002437168000028578,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 1.0054133276295008,
+    "seconds": 0.0022214240000266727,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 1.0196906393517589,
+    "seconds": 0.002236345999904188,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 1.2676453517114101,
+    "seconds": 0.002004748999979711,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 1.0322597362874462,
+    "seconds": 0.003957879999916258,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 0.9901753623758688,
+    "seconds": 0.003946251999991546,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 1.0007929891671419,
+    "seconds": 0.003289666999990004,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 0.9845112512153206,
+    "seconds": 0.003056066999988616,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 1.0000689846284658,
+    "seconds": 0.0018450490000532227,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 1.0186913266507767,
+    "seconds": 0.0019441480000068623,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 1.0220081346594148,
+    "seconds": 0.0018318190000172763,
+    "route": "source_only"
+  },
+  {
+    "name": "randhie",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 1.0952426683600411,
+    "seconds": 0.0020010530000718063,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.9632481803311657,
+    "seconds": 0.0021791909999819836,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 1.0379788662335354,
+    "seconds": 0.0021643389999326246,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.9798475358974769,
+    "seconds": 0.0022013939999396825,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.9105629504012872,
+    "seconds": 0.0023919290000549154,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 0.787984712676811,
+    "seconds": 0.00224670199997945,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 0.8320927529641386,
+    "seconds": 0.0023857209999960105,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 0.850954940029288,
+    "seconds": 0.002262305000044762,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 0.8290679246342474,
+    "seconds": 0.0020600720000629735,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 0.7584111677588459,
+    "seconds": 0.0020855200000369223,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.8641840702098509,
+    "seconds": 0.001986129999977493,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 0.7570713182475708,
+    "seconds": 0.0015631259999508984,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_same",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 0.6745920007877073,
+    "seconds": 0.001898940000046423,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.9749696838216676,
+    "seconds": 0.002306121000060557,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 0.9681490494995857,
+    "seconds": 0.001884628999960114,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.9538381529766321,
+    "seconds": 0.0018344839999144824,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.9896636231218827,
+    "seconds": 0.0019178680000777604,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 0.9962247468007217,
+    "seconds": 0.0021946130000287667,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 1.0007017904690585,
+    "seconds": 0.002227162999929533,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 1.0416970037779343,
+    "seconds": 0.003523096999970221,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 1.0089478609034244,
+    "seconds": 0.0024144829999386275,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 1.0626586987975637,
+    "seconds": 0.0015450590000227749,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.8735384209704925,
+    "seconds": 0.00138333600000351,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 1.069996654978292,
+    "seconds": 0.0016368969999120964,
+    "route": "source_only"
+  },
+  {
+    "name": "digits_cross",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 0.9386656250489682,
+    "seconds": 0.0015469020000864475,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.666419781623307,
+    "seconds": 0.001232540000046356,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 0.7320159169603746,
+    "seconds": 0.0012283540000908033,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.5582026731831985,
+    "seconds": 0.0011959749999732594,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.6917741400978206,
+    "seconds": 0.001371959000039169,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 0.5907306097460451,
+    "seconds": 0.0014783990000069025,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 0.8045724777356289,
+    "seconds": 0.0012464310000268597,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 0.6985113554795988,
+    "seconds": 0.001418377999925724,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 0.65367996080162,
+    "seconds": 0.0012496949999558638,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 0.7133720152506292,
+    "seconds": 0.0015052190000233168,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.5844403152709865,
+    "seconds": 0.0013102270000899807,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 0.6515422890151273,
+    "seconds": 0.0012625250000155575,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_same",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 0.6689503514272476,
+    "seconds": 0.001205798999990293,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 1.0192860158845674,
+    "seconds": 0.0013338320000002568,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 1.0546834672266672,
+    "seconds": 0.0012592799999993076,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.9767707085622964,
+    "seconds": 0.0011177570000882042,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 1.0931565731799908,
+    "seconds": 0.0014386190000550414,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 1.0533870553680644,
+    "seconds": 0.0015541820000635198,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 1.1560443585483355,
+    "seconds": 0.0014353650000202833,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 1.037417248099442,
+    "seconds": 0.0014514490000010483,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 1.0276227531059619,
+    "seconds": 0.0013708679999808737,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 1.0630475966577189,
+    "seconds": 0.0016614229999731833,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 1.0220431977482864,
+    "seconds": 0.00210046200004399,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 1.0549386129945355,
+    "seconds": 0.0017074919999231497,
+    "route": "source_only"
+  },
+  {
+    "name": "wdbc_cross",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 1.1281282350772301,
+    "seconds": 0.001743247000035808,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.7080084977349582,
+    "seconds": 0.0014792599999964295,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 1.0045899402859557,
+    "seconds": 0.0016670019999764918,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.8419388645349706,
+    "seconds": 0.0022558050000043295,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.88409810880708,
+    "seconds": 0.001294541999982357,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 0.8597147420511845,
+    "seconds": 0.0028338409999832948,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 0.5991971486240355,
+    "seconds": 0.002386449000027824,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 0.9065847534390011,
+    "seconds": 0.0015483479999147676,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 0.788103615612275,
+    "seconds": 0.0015706320000390406,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 1.1335687385258975,
+    "seconds": 0.0013021580000440736,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.615954715696503,
+    "seconds": 0.0014478770000323493,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 0.6789028984156139,
+    "seconds": 0.0012188229999310352,
+    "route": "source_only"
+  },
+  {
+    "name": "diabetes",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 0.8785954736513767,
+    "seconds": 0.001387136000062128,
+    "route": "source_only"
+  },
+  {
+    "name": "anes96",
+    "seed": 82411,
+    "task": 0,
+    "nrmse": 0.8251586821302679,
+    "seconds": 0.0010366290000547451,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82411,
+    "task": 1,
+    "nrmse": 0.9356710602042523,
+    "seconds": 0.0013433190000569084,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82411,
+    "task": 2,
+    "nrmse": 0.7973981768930438,
+    "seconds": 0.001191780999988623,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82411,
+    "task": 3,
+    "nrmse": 0.9146443999797301,
+    "seconds": 0.0009374190000244198,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82412,
+    "task": 0,
+    "nrmse": 0.9313131753525783,
+    "seconds": 0.001082658000086667,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82412,
+    "task": 1,
+    "nrmse": 0.8339981481015085,
+    "seconds": 0.0017453939999541035,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82412,
+    "task": 2,
+    "nrmse": 0.8451753990780695,
+    "seconds": 0.0010226780000266444,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82412,
+    "task": 3,
+    "nrmse": 0.87249676362747,
+    "seconds": 0.0008850899999970352,
+    "route": "raw"
+  },
+  {
+    "name": "anes96",
+    "seed": 82413,
+    "task": 0,
+    "nrmse": 0.9952383715970041,
+    "seconds": 0.0014179309999917677,
+    "route": "source_only"
+  },
+  {
+    "name": "anes96",
+    "seed": 82413,
+    "task": 1,
+    "nrmse": 0.9311840382634388,
+    "seconds": 0.0022187260000237075,
+    "route": "source_only"
+  },
+  {
+    "name": "anes96",
+    "seed": 82413,
+    "task": 2,
+    "nrmse": 1.0580317826559047,
+    "seconds": 0.0027652080000279966,
+    "route": "source_only"
+  },
+  {
+    "name": "anes96",
+    "seed": 82413,
+    "task": 3,
+    "nrmse": 1.034014718401784,
+    "seconds": 0.0026263479999215633,
+    "route": "source_only"
+  }
+]

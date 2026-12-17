@@ -1,0 +1,194 @@
+[
+  {
+    "n": 8,
+    "scenario": "null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 8,
+    "scenario": "moderate",
+    "mean": 0.3999999999999999,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 8,
+    "scenario": "strong",
+    "mean": 0.7,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 8,
+    "scenario": "low_variance",
+    "mean": 0.15,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 16,
+    "scenario": "null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 2,
+    "betting": 2
+  },
+  {
+    "n": 16,
+    "scenario": "moderate",
+    "mean": 0.3999999999999999,
+    "reps": 10000,
+    "hoeffding": 223,
+    "betting": 223
+  },
+  {
+    "n": 16,
+    "scenario": "strong",
+    "mean": 0.7,
+    "reps": 10000,
+    "hoeffding": 2917,
+    "betting": 2917
+  },
+  {
+    "n": 16,
+    "scenario": "low_variance",
+    "mean": 0.15,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 32,
+    "scenario": "null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 3,
+    "betting": 3
+  },
+  {
+    "n": 32,
+    "scenario": "moderate",
+    "mean": 0.3999999999999999,
+    "reps": 10000,
+    "hoeffding": 1166,
+    "betting": 1166
+  },
+  {
+    "n": 32,
+    "scenario": "strong",
+    "mean": 0.7,
+    "reps": 10000,
+    "hoeffding": 8092,
+    "betting": 8092
+  },
+  {
+    "n": 32,
+    "scenario": "low_variance",
+    "mean": 0.15,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 0
+  },
+  {
+    "n": 64,
+    "scenario": "null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 12,
+    "betting": 2
+  },
+  {
+    "n": 64,
+    "scenario": "moderate",
+    "mean": 0.3999999999999999,
+    "reps": 10000,
+    "hoeffding": 5397,
+    "betting": 3247
+  },
+  {
+    "n": 64,
+    "scenario": "strong",
+    "mean": 0.7,
+    "reps": 10000,
+    "hoeffding": 9994,
+    "betting": 9953
+  },
+  {
+    "n": 64,
+    "scenario": "low_variance",
+    "mean": 0.15,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 9998
+  },
+  {
+    "n": 128,
+    "scenario": "null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 2,
+    "betting": 1
+  },
+  {
+    "n": 128,
+    "scenario": "moderate",
+    "mean": 0.3999999999999999,
+    "reps": 10000,
+    "hoeffding": 9115,
+    "betting": 8379
+  },
+  {
+    "n": 128,
+    "scenario": "strong",
+    "mean": 0.7,
+    "reps": 10000,
+    "hoeffding": 10000,
+    "betting": 10000
+  },
+  {
+    "n": 128,
+    "scenario": "low_variance",
+    "mean": 0.15,
+    "reps": 10000,
+    "hoeffding": 0,
+    "betting": 10000
+  },
+  {
+    "n": 16,
+    "scenario": "family_null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 18,
+    "betting": 18
+  },
+  {
+    "n": 32,
+    "scenario": "family_null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 31,
+    "betting": 31
+  },
+  {
+    "n": 64,
+    "scenario": "family_null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 54,
+    "betting": 4
+  },
+  {
+    "n": 128,
+    "scenario": "family_null",
+    "mean": 0.0,
+    "reps": 10000,
+    "hoeffding": 41,
+    "betting": 13
+  }
+]

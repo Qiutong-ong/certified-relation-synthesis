@@ -3,6 +3,7 @@
 import numpy as np
 from itertools import combinations
 from .synth import Model, value
+from .stable import feature_matrix
 
 
 def gates(x):
@@ -28,6 +29,25 @@ def gates(x):
     return axes
 
 
+def interaction_moments(raw, residual, reg):
+    """All pairwise gate scores from second/fourth moments, no pair tensor.
+
+    For feature r_i*r_j, its global center is (R R^T)_ij/n.
+    Fold energy uses the Gram of squared gates; fold residual correlation
+    uses a residual-weighted Gram. This is the old objective algebraically,
+    with different floating-point reductions.
+    """
+    center=(raw@raw.T)/raw.shape[1]
+    slopes=[]
+    for h in (0,1):
+        a=raw[:,h::2]; r=residual[h::2]; square=a*a
+        pair=a@a.T
+        energy=square@square.T-2*center*pair+len(r)*center*center
+        dot=(a*r)@a.T-center*r.sum()
+        slopes.append(dot/np.sqrt(np.maximum(energy,0.)+reg))
+    return slopes[0]*slopes[1]
+
+
 def fit_regions(s):
     if s.n < 192 or s.d > 16 or s.best[1].validation < 1e-8:
         return
@@ -38,32 +58,52 @@ def fit_regions(s):
     take = np.random.default_rng(501).permutation(s.n)[:2048]
     X = s.X[take]
     y = s.y[take] - s.y[take].mean()
-    base = np.stack([value(q, X) for group in groups for q in group], axis=1)
+    singles = [q for group in groups for q in group]
+    raw = feature_matrix(singles, X)
+    base = raw.T.copy()
     base -= base.mean(0)
     reg = 0.002 * len(y)
     coef = np.linalg.solve(base.T @ base + reg * np.eye(base.shape[1]), base.T @ y)
     res = y - base @ coef
     pool = []
-    singles = [q for group in groups for q in group]
-    for a, b in combinations(groups, 2):
+    offsets = np.cumsum([0]+[len(g) for g in groups])
+    strength = interaction_moments(raw, res, reg)
+    for i, j in combinations(range(len(groups)), 2):
+        a, b = groups[i], groups[j]
         terms = [("*", p, q) for p in a for q in b]
-        z = np.stack([value(q, X) for q in terms])
-        z -= z.mean(1, keepdims=True)
-        slopes = []
-        for h in (0, 1):
-            part = z[:, h::2]
-            slopes.append((part @ res[h::2]) / np.sqrt((part**2).sum(1) + reg))
-        strength = slopes[0] * slopes[1]
-        for rank, j in enumerate(np.argsort(-strength)):
-            # Reserve space for different pairs even when one main effect dominates.
-            pool.append((strength[j] / np.sqrt(1 + rank), terms[j]))
+        score = strength[offsets[i]:offsets[i+1],offsets[j]:offsets[j+1]].ravel()
+        # Products with nearly equal merit can be ordered differently by
+        # floating point reduction. Replay the small ambiguous pair exactly
+        # as before (including default argsort tie behavior).
+        order=np.argsort(-score)
+        close=np.diff(score[order])
+        tol=1e-10*max(1.,float(np.max(np.abs(score))))
+        if not np.isfinite(score).all() or np.any(np.abs(close)<=tol):
+            z=(raw[offsets[i]:offsets[i+1],None,:]*raw[None,offsets[j]:offsets[j+1],:]).reshape(len(terms),len(X))
+            z-=z.mean(1,keepdims=True)
+            slopes=[]
+            for h in (0,1):
+                part=z[:,h::2]
+                slopes.append((part@res[h::2])/np.sqrt((part**2).sum(1)+reg))
+            score=slopes[0]*slopes[1]; order=np.argsort(-score)
+        for rank, k in enumerate(order):
+            pool.append((score[k]/np.sqrt(1+rank),terms[k]))
     pool.sort(key=lambda p: p[0], reverse=True)
     limit = min(len(pool), 384)
     terms = singles + [p for _, p in pool[:limit]]
+    gate_ids = {id(node): i for i, node in enumerate(singles)}
+    left = np.array([gate_ids[id(p[1])] for p in terms[len(singles):]], dtype=np.intp)
+    right = np.array([gate_ids[id(p[2])] for p in terms[len(singles):]], dtype=np.intp)
 
     # Accumulate sufficient statistics in blocks for long streams.
     def design(x):
-        return np.stack([value(t, x) for t in terms], axis=1)
+        z = feature_matrix(singles, x)
+        out = np.empty((len(terms), len(x)), dtype=z.dtype)
+        out[:len(singles)] = z
+        for i in range(0, len(left), 64):
+            j = min(i+64, len(left))
+            np.multiply(z[left[i:j]], z[right[i:j]], out=out[len(singles)+i:len(singles)+j])
+        return out.T
 
     means = np.zeros(len(terms))
     gram = np.zeros((len(terms), len(terms)))
@@ -101,14 +141,15 @@ def fit_regions(s):
 def repeated(s):
     """Identify repeated settings and fit main effects across balanced repetitions."""
     x = s.X[: s.n]
-    levels = [np.unique(a) for a in x.T]
-    if not (
-        s.n >= 96
-        and s.d <= 12
-        and s.best[1].validation > 1e-8
-        and max(map(len, levels)) <= 16
-    ):
+    if not (s.n >= 96 and s.d <= 12 and s.best[1].validation > 1e-8):
         return
+    levels, codes = [], []
+    for col in x.T:
+        lev, inv = np.unique(col, return_inverse=True)
+        if len(lev) > 16:
+            return
+        levels.append(lev)
+        codes.append(inv)
     groups = []
     for i, v in enumerate(levels):
         if len(v) < 2:
@@ -127,23 +168,29 @@ def repeated(s):
     from .synth import Search
 
     trial = Search(x, s.y, s.X[s.n :], s.v, refinement=s.refinement)
+    supported = {i: np.isin(s.X[s.n:, i], levels[i]).all() for i, _ in groups}
+    balanced = {}
+    for i, j in combinations((i for i, _ in groups), 2):
+        if not (supported[i] and supported[j]):
+            continue
+        cells = np.bincount(codes[i]*len(levels[j])+codes[j], minlength=len(levels[i])*len(levels[j]))
+        balanced[i,j] = bool(cells.min() >= 3)
     for i, primary in groups:
         cols = [primary]
-        if not np.isin(s.X[s.n :, i], levels[i]).all():
+        if not supported[i]:
             continue
         for j, block in groups:
-            if not np.isin(s.X[s.n :, j], levels[j]).all():
+            if not supported[j]:
                 continue
             if i == j:
                 continue
-            cells = np.unique(x[:, [i, j]], axis=0, return_counts=True)[1]
-            if len(cells) == len(levels[i]) * len(levels[j]) and cells.min() >= 3:
+            if balanced.get(tuple(sorted((i,j))), False):
                 cols.append(block)
         nodes = sum(cols, [])
         if len(cols) < 2:
             continue
         nodes += [("*", p, q) for p in primary for block in cols[1:] for q in block]
-        trial.pick(nodes, np.array([value(q, s.X) for q in nodes]))
+        trial.pick(nodes, feature_matrix(nodes, s.X))
     if (
         trial.best[1].nodes
         and trial.best[1].validation < 0.6

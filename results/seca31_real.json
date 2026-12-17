@@ -1,0 +1,3030 @@
+[
+  {
+    "name": "digits",
+    "seed": 3101,
+    "prep": 0.019404600999990862,
+    "rows": [
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.026476379999991195,
+        "new": 0.012438467000009723,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6249845429268355,
+          "placed": 0.7125014923210965,
+          "conditioned": 0.7096550962784384,
+          "position": 0.6293721156685815
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.03202014499998995,
+        "new": 0.01517751899999098,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.49286877941305707,
+          "placed": 0.49286877941305707,
+          "conditioned": 0.49286877941305707,
+          "position": 0.48463172608566774
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.05328827400001046,
+        "new": 0.02558311300001037,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.47113202411906824,
+          "placed": 0.47113202411906824,
+          "conditioned": 0.47113202411906824,
+          "position": 0.4808968766934612
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.1180815339999981,
+        "new": 0.057504045000001724,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4921553183148598,
+          "placed": 0.4921553183148598,
+          "conditioned": 0.4921553183148598,
+          "position": 0.48031837760156487
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.021138754999981302,
+        "new": 0.008608404000000291,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8046317805274242,
+          "placed": 0.8046317805274242,
+          "conditioned": 0.8046317805274242,
+          "position": 0.8046317805274242
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.027238370999981498,
+        "new": 0.010804400000012038,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6498053193095814,
+          "placed": 0.6498053193095814,
+          "conditioned": 0.6498053193095814,
+          "position": 0.6498053193095814
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.05304366199999322,
+        "new": 0.02502761299999179,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.46735410706391134,
+          "placed": 0.46735410706391134,
+          "conditioned": 0.46735410706391134,
+          "position": 0.47041470458256773
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 48,
+        "laws": 2,
+        "old": 0.12512008899997795,
+        "new": 0.06060883900002523,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4250000850390015,
+          "placed": 0.4223575535650046,
+          "conditioned": 0.42104061701675494,
+          "position": 0.43098495208815885
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc",
+    "seed": 3101,
+    "prep": 0.018196637999977838,
+    "rows": [
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.0204024549999815,
+        "new": 0.010302365000001146,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6577416158347859,
+          "placed": 0.6577416158347859,
+          "conditioned": 0.6577416158347859,
+          "position": 0.6580287800950435
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.029474800000002688,
+        "new": 0.01513895800002274,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5774112368703848,
+          "placed": 0.5774112368703848,
+          "conditioned": 0.5774112368703848,
+          "position": 0.5726581927732525
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.04988583499999777,
+        "new": 0.023216607999984262,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.46052953444208716,
+          "placed": 0.46052953444208716,
+          "conditioned": 0.46052953444208716,
+          "position": 0.4623029236224354
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.11501709899999923,
+        "new": 0.055198087000007945,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.39684912867413763,
+          "placed": 0.39684912867413763,
+          "conditioned": 0.39684912867413763,
+          "position": 0.39684912867413763
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.020981079000023328,
+        "new": 0.010352463000003809,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6054716145125015,
+          "placed": 0.6054716145125015,
+          "conditioned": 0.6054716145125015,
+          "position": 0.5683858220006995
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.02745235100002219,
+        "new": 0.014544505000003483,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6127334288518047,
+          "placed": 0.6214348238016862,
+          "conditioned": 0.6202597924990094,
+          "position": 0.5878496502730552
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.04868358599998146,
+        "new": 0.02359333500001526,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6129463182500962,
+          "placed": 0.6129463182500962,
+          "conditioned": 0.6129463182500962,
+          "position": 0.6004109584772166
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.11249274599998671,
+        "new": 0.05219276399998307,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5501615710921869,
+          "placed": 0.5501615710921869,
+          "conditioned": 0.5501615710921869,
+          "position": 0.5510608840480892
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine",
+    "seed": 3101,
+    "prep": 0.0015850339999872176,
+    "rows": [
+      {
+        "dataset": "wine",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.017093654000007064,
+        "new": 0.007820726000005607,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7745751329202489,
+          "placed": 0.7745751329202489,
+          "conditioned": 0.7745751329202489,
+          "position": 0.7443792830192717
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.023165223999995987,
+        "new": 0.011699303000000327,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6368040957748634,
+          "placed": 0.6368040957748634,
+          "conditioned": 0.6368040957748634,
+          "position": 0.6021653916103399
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.019032133000024487,
+        "new": 0.009555681999984245,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.2414811906078604,
+          "placed": 1.254623454460503,
+          "conditioned": 1.2315946670914706,
+          "position": 1.2344748356865032
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.024402576999989378,
+        "new": 0.011886302999982945,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.2799864880080354,
+          "placed": 1.260994901194147,
+          "conditioned": 1.261586994561985,
+          "position": 1.2637776268879075
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 3101,
+    "prep": 0.011587308999992274,
+    "rows": [
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.016413442000015266,
+        "new": 0.006827191999974502,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8617618713472643,
+          "placed": 0.8617618713472643,
+          "conditioned": 0.8617618713472643,
+          "position": 0.8617618713472643
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.02224822400000903,
+        "new": 0.011288546999992377,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8145595019573162,
+          "placed": 0.8145595019573162,
+          "conditioned": 0.8145595019573162,
+          "position": 0.8042853700280381
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.04440597899997556,
+        "new": 0.02379572300000632,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7421213746840165,
+          "placed": 0.7887116510448621,
+          "conditioned": 0.7929115823167535,
+          "position": 0.7324857141637312
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.01773760500000776,
+        "new": 0.009379763000026742,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8584235249014155,
+          "placed": 0.8584235249014155,
+          "conditioned": 0.8584235249014155,
+          "position": 0.8627989349086693
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.02573207000000366,
+        "new": 0.012327204000001757,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8572042934752532,
+          "placed": 0.8572042934752532,
+          "conditioned": 0.8572042934752532,
+          "position": 0.8891721862305652
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.045443941999991466,
+        "new": 0.02198880899999267,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6959271964708809,
+          "placed": 0.6959271964708809,
+          "conditioned": 0.6959271964708809,
+          "position": 0.6965811849500912
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_cross",
+    "seed": 3101,
+    "prep": 0.0164801599999862,
+    "rows": [
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.026358899000001657,
+        "new": 0.013576464000010446,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.2351054536402247,
+          "placed": 0.2351054536402247,
+          "conditioned": 0.2351054536402247,
+          "position": 0.2366906423415953
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.033891056999976854,
+        "new": 0.018468077999983734,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.19364093474964156,
+          "placed": 0.19364093474964156,
+          "conditioned": 0.19364093474964156,
+          "position": 0.19395177557613977
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06554085499999474,
+        "new": 0.03025845700000218,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.21079738065892875,
+          "placed": 0.21079738065892875,
+          "conditioned": 0.21079738065892875,
+          "position": 0.2149096278385387
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.15361251499999184,
+        "new": 0.07132538099997987,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.15898579481728697,
+          "placed": 0.16849849378218515,
+          "conditioned": 0.16901189250864593,
+          "position": 0.15955609855427264
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.027995368000006238,
+        "new": 0.016618808999993462,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.1971610585864498,
+          "placed": 0.1971610585864498,
+          "conditioned": 0.1971610585864498,
+          "position": 0.19671427819882387
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.04076367700000105,
+        "new": 0.02073533499998348,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.19930336704686216,
+          "placed": 0.1966227497144326,
+          "conditioned": 0.1968655297925374,
+          "position": 0.19929023152376768
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06621867900000211,
+        "new": 0.03282381300002157,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.21006748655358318,
+          "placed": 0.21006748655358318,
+          "conditioned": 0.21006748655358318,
+          "position": 0.19840008841824255
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.15130741600000874,
+        "new": 0.07211436800000115,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.15695353096821738,
+          "placed": 0.16165434471402776,
+          "conditioned": 0.16175387975873937,
+          "position": 0.15615767967075314
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 3101,
+    "prep": 0.01697774400000185,
+    "rows": [
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03260061500000688,
+        "new": 0.018080187000009573,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.19585805774873938,
+          "placed": 0.19585805774873938,
+          "conditioned": 0.19585805774873938,
+          "position": 0.19074055019183203
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03878471000001582,
+        "new": 0.018942627000001266,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.21380338674028118,
+          "placed": 0.21380338674028118,
+          "conditioned": 0.21380338674028118,
+          "position": 0.19552934399690186
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.06735207899998841,
+        "new": 0.030123782000003985,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.18188733436011115,
+          "placed": 0.18188733436011115,
+          "conditioned": 0.18188733436011115,
+          "position": 0.17760799126542512
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.027609433000009176,
+        "new": 0.01478205300000468,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.28961280173421183,
+          "placed": 0.28961280173421183,
+          "conditioned": 0.28961280173421183,
+          "position": 0.2909292450720172
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03935387999999307,
+        "new": 0.01813513199999761,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.27483645381677463,
+          "placed": 0.27483645381677463,
+          "conditioned": 0.27483645381677463,
+          "position": 0.2529305849036955
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.07280669300001819,
+        "new": 0.03458792600000038,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.27172753517207715,
+          "placed": 0.27172753517207715,
+          "conditioned": 0.27172753517207715,
+          "position": 0.2715209883014128
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 3101,
+    "prep": 0.01556538800002727,
+    "rows": [
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.028008535999987316,
+        "new": 0.015561576999999716,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.3732251052182116,
+          "placed": 1.3732251052182116,
+          "conditioned": 1.3732251052182116,
+          "position": 0.7296012142311753
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.03911625099999583,
+        "new": 0.020289867999991884,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5485351814498938,
+          "placed": 0.5485351814498938,
+          "conditioned": 0.5485351814498938,
+          "position": 0.5387730748449616
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06631281899998953,
+        "new": 0.03091292700000281,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5232508148093364,
+          "placed": 0.5232508148093364,
+          "conditioned": 0.5232508148093364,
+          "position": 0.5209586203053813
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.14590262800001597,
+        "new": 0.06759504699999752,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.48868985444559637,
+          "placed": 0.48868985444559637,
+          "conditioned": 0.48868985444559637,
+          "position": 0.4771303066605254
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.02892809499999771,
+        "new": 0.016538733000004413,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5560742338132538,
+          "placed": 0.5560742338132538,
+          "conditioned": 0.5560742338132538,
+          "position": 0.5411158394241613
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.03854802899999754,
+        "new": 0.020587384999998903,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6694166601534838,
+          "placed": 0.6694166601534838,
+          "conditioned": 0.6694166601534838,
+          "position": 0.6687188268291719
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06558543600002054,
+        "new": 0.03208138399998006,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5301232057294769,
+          "placed": 0.5301232057294769,
+          "conditioned": 0.5301232057294769,
+          "position": 0.5306230738204537
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3101,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.14920706699999187,
+        "new": 0.0698841889999926,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5413112086357907,
+          "placed": 0.5413112086357907,
+          "conditioned": 0.5413112086357907,
+          "position": 0.5343683035595038
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_cross",
+    "seed": 3101,
+    "prep": 0.017421132999999145,
+    "rows": [
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03256243399999903,
+        "new": 0.017808081999987735,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.3872350335927446,
+          "placed": 1.3872350335927446,
+          "conditioned": 1.3872350335927446,
+          "position": 1.3538366883439716
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.04234613599999193,
+        "new": 0.02334968200000276,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8127531375441288,
+          "placed": 0.8127531375441288,
+          "conditioned": 0.8127531375441288,
+          "position": 0.7433762909891544
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.07494773200002669,
+        "new": 0.034773951000005354,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4767803439948177,
+          "placed": 0.4767803439948177,
+          "conditioned": 0.4767803439948177,
+          "position": 0.47328810926296
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.032348065000007864,
+        "new": 0.01815748500001746,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6660773156173837,
+          "placed": 0.6660773156173837,
+          "conditioned": 0.6660773156173837,
+          "position": 0.6586945318448305
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.042218520999995235,
+        "new": 0.023022462000000132,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7471482410468964,
+          "placed": 0.7471482410468964,
+          "conditioned": 0.8492701650257375,
+          "position": 0.7517013582021267
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3101,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.07600867000002154,
+        "new": 0.03443413599998735,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.9484487742169532,
+          "placed": 0.9484487742169532,
+          "conditioned": 0.9484487742169532,
+          "position": 0.9407105301353563
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "digits",
+    "seed": 3102,
+    "prep": 0.016388107000011587,
+    "rows": [
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.02016006400000947,
+        "new": 0.00816221599998812,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6277084920965146,
+          "placed": 0.6277084920965146,
+          "conditioned": 0.6277084920965146,
+          "position": 0.6277084920965146
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.02572179799997798,
+        "new": 0.009645990000024085,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5232835489950131,
+          "placed": 0.5232835489950131,
+          "conditioned": 0.5232835489950131,
+          "position": 0.5232835489950131
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.05186994399997502,
+        "new": 0.024694484999997712,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4056674879903717,
+          "placed": 0.4056674879903717,
+          "conditioned": 0.4056674879903717,
+          "position": 0.4140763552800272
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.10702987299998767,
+        "new": 0.04634864199999811,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.3461030742806792,
+          "placed": 0.3461030742806792,
+          "conditioned": 0.3461030742806792,
+          "position": 0.33964127106339537
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.020095659000020305,
+        "new": 0.0077690380000206005,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7142791101587976,
+          "placed": 0.7142791101587976,
+          "conditioned": 0.7142791101587976,
+          "position": 0.7142791101587976
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.028179711000007046,
+        "new": 0.0123527460000048,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5546973227670565,
+          "placed": 0.5546973227670565,
+          "conditioned": 0.5546973227670565,
+          "position": 0.5449708135152995
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.049527635999993436,
+        "new": 0.02599019600000929,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4836475124515638,
+          "placed": 0.476254280049253,
+          "conditioned": 0.4762442536508479,
+          "position": 0.47598566794151037
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "digits",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 48,
+        "laws": 1,
+        "old": 0.11709525000000554,
+        "new": 0.05654923599999506,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4155167996775193,
+          "placed": 0.4155167996775193,
+          "conditioned": 0.4155167996775193,
+          "position": 0.41469398603409063
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wdbc",
+    "seed": 3102,
+    "prep": 0.020757289999977502,
+    "rows": [
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.02579984900000909,
+        "new": 0.01294560499999875,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5551444217003086,
+          "placed": 0.5551444217003086,
+          "conditioned": 0.5551444217003086,
+          "position": 0.55159831523041
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.03304108000000383,
+        "new": 0.016566511999997147,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.508320169379103,
+          "placed": 0.508320169379103,
+          "conditioned": 0.508320169379103,
+          "position": 0.5092275271971288
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.06181232099999079,
+        "new": 0.029890168000008543,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4493979279741021,
+          "placed": 0.4540087402472751,
+          "conditioned": 0.45376196987325423,
+          "position": 0.44615346753297863
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.1278607710000017,
+        "new": 0.0644870200000014,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.20396561338270744,
+          "placed": 0.22852216090541544,
+          "conditioned": 0.23021483666283907,
+          "position": 0.23653985011940856
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.023960395000017343,
+        "new": 0.012867187000011882,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.638706659931888,
+          "placed": 0.638706659931888,
+          "conditioned": 0.638706659931888,
+          "position": 0.626479448414654
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.027145223999980317,
+        "new": 0.01362588599999981,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5202516266395698,
+          "placed": 0.5202516266395698,
+          "conditioned": 0.5202516266395698,
+          "position": 0.5200146677951182
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.050049908000005416,
+        "new": 0.024709789000013416,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4380381806577868,
+          "placed": 0.4380381806577868,
+          "conditioned": 0.4380381806577868,
+          "position": 0.43654328162918765
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wdbc",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 28,
+        "laws": 2,
+        "old": 0.11276671699999952,
+        "new": 0.05274091700002259,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6303638873297434,
+          "placed": 0.6303638873297434,
+          "conditioned": 0.6303638873297434,
+          "position": 0.5890405074049141
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wine",
+    "seed": 3102,
+    "prep": 0.0012877989999822148,
+    "rows": [
+      {
+        "dataset": "wine",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.01704365300000177,
+        "new": 0.008691325000000916,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7626238801292604,
+          "placed": 0.7626238801292604,
+          "conditioned": 0.7626238801292604,
+          "position": 0.6894532684430285
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.022356843000011395,
+        "new": 0.011194633999991765,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8240007436736164,
+          "placed": 0.8240007436736164,
+          "conditioned": 0.8240007436736164,
+          "position": 0.9065396753741438
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.016306861999993316,
+        "new": 0.00827827399999137,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.0011345176837538,
+          "placed": 1.0011345176837538,
+          "conditioned": 1.0011345176837538,
+          "position": 0.99166741865068
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "wine",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 8,
+        "laws": 1,
+        "old": 0.022801273999988325,
+        "new": 0.011227071999996951,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8538689539084369,
+          "placed": 0.8545468729800422,
+          "conditioned": 0.8551057911876083,
+          "position": 0.8269567690892768
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "diabetes",
+    "seed": 3102,
+    "prep": 0.012823523999998088,
+    "rows": [
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.017869012999994993,
+        "new": 0.008907394999994267,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 1.0585230076634151,
+          "placed": 1.0585230076634151,
+          "conditioned": 1.0585230076634151,
+          "position": 1.0840520730471142
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.02114010100001451,
+        "new": 0.009055273000001307,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8188460964258042,
+          "placed": 0.8188460964258042,
+          "conditioned": 0.8188460964258042,
+          "position": 0.8188460964258042
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "anchor"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.04494756200000438,
+        "new": 0.023314144000011083,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7616112902205182,
+          "placed": 0.7882376012890395,
+          "conditioned": 0.7843391862535949,
+          "position": 0.7622656521666376
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.017680555999987746,
+        "new": 0.009441387999999051,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7308671455087209,
+          "placed": 0.7308671455087209,
+          "conditioned": 0.7308671455087209,
+          "position": 0.7283216839543732
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.02469362299999034,
+        "new": 0.012888720000006515,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7356016960810019,
+          "placed": 0.7356016960810019,
+          "conditioned": 0.7356016960810019,
+          "position": 0.7435421638698329
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "diabetes",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 10,
+        "laws": 2,
+        "old": 0.044775806999979295,
+        "new": 0.02218371099999672,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7108224958282344,
+          "placed": 0.7108224958282344,
+          "conditioned": 0.7108224958282344,
+          "position": 0.7179301343721346
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_16_cross",
+    "seed": 3102,
+    "prep": 0.01728969199999142,
+    "rows": [
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.022980176999993773,
+        "new": 0.012534961000000067,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.2400533219729325,
+          "placed": 0.2400533219729325,
+          "conditioned": 0.2400533219729325,
+          "position": 0.24165126150480062
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.034152271000010614,
+        "new": 0.01660960000000955,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.24453551794250872,
+          "placed": 0.24453551794250872,
+          "conditioned": 0.24453551794250872,
+          "position": 0.24658768502421213
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06305292700000109,
+        "new": 0.030183713000013768,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.20902642749347447,
+          "placed": 0.21396948020939952,
+          "conditioned": 0.21404030109106503,
+          "position": 0.20790036268493614
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.15028344099999913,
+        "new": 0.06893365999999901,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.21439318916606703,
+          "placed": 0.21439318916606703,
+          "conditioned": 0.21439318916606703,
+          "position": 0.2138134942009802
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.023496324000007007,
+        "new": 0.010989282999986472,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.24354446899270057,
+          "placed": 0.24354446899270057,
+          "conditioned": 0.24354446899270057,
+          "position": 0.23032019947613977
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.03514416900000583,
+        "new": 0.017362299000012626,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.23825363731535984,
+          "placed": 0.23825363731535984,
+          "conditioned": 0.23825363731535984,
+          "position": 0.23523671279273625
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06363682200000653,
+        "new": 0.027065910000004578,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.22695241015665463,
+          "placed": 0.22695241015665463,
+          "conditioned": 0.22695241015665463,
+          "position": 0.2186745565155642
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_16_cross",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.15019006800000057,
+        "new": 0.06573454700000525,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.22558993146452705,
+          "placed": 0.22558993146452705,
+          "conditioned": 0.22558993146452705,
+          "position": 0.22714762299473584
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo0_24_cross",
+    "seed": 3102,
+    "prep": 0.015802880999984836,
+    "rows": [
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.02882362299999386,
+        "new": 0.014807272000012972,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.24100639476891988,
+          "placed": 0.24100639476891988,
+          "conditioned": 0.24100639476891988,
+          "position": 0.2126050003778049
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.04162203599997838,
+        "new": 0.024840350999994598,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.20996395565216666,
+          "placed": 0.20996395565216666,
+          "conditioned": 0.20996395565216666,
+          "position": 0.1885884063041988
+        },
+        "route": {
+          "metric": "anchor",
+          "placed": "anchor",
+          "conditioned": "anchor",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.0822155099999975,
+        "new": 0.040955179999997426,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.1661709077197682,
+          "placed": 0.1661709077197682,
+          "conditioned": 0.1661709077197682,
+          "position": 0.16782435150014077
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03423089899999354,
+        "new": 0.019610590000013417,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.2791017275538009,
+          "placed": 0.2791017275538009,
+          "conditioned": 0.2791017275538009,
+          "position": 0.27831557201442764
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.04327225700001236,
+        "new": 0.02264447100000666,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.3326704431430131,
+          "placed": 0.3326704431430131,
+          "conditioned": 0.3326704431430131,
+          "position": 0.3174451760883363
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo0_24_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.07813284499999895,
+        "new": 0.037934753999991244,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.3459869902450495,
+          "placed": 0.3459869902450495,
+          "conditioned": 0.3459869902450495,
+          "position": 0.3439634734696163
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_16_cross",
+    "seed": 3102,
+    "prep": 0.019318537000003744,
+    "rows": [
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.029517162999979973,
+        "new": 0.015466476999989709,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8670017361303946,
+          "placed": 0.8670017361303946,
+          "conditioned": 0.8670017361303946,
+          "position": 0.7753232241068644
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.03856437299998561,
+        "new": 0.022906452000000854,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7688222146257502,
+          "placed": 0.669255280781038,
+          "conditioned": 0.668130259855041,
+          "position": 0.6732518434743925
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.06679454799999007,
+        "new": 0.03467528900000616,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6037566047635468,
+          "placed": 0.6037566047635468,
+          "conditioned": 0.6037566047635468,
+          "position": 0.5994650818106628
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.1440736549999997,
+        "new": 0.07219363499999076,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5444235185564119,
+          "placed": 0.5444235185564119,
+          "conditioned": 0.5444235185564119,
+          "position": 0.5426902633697277
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.03620981500000653,
+        "new": 0.02092185000000768,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.6266190397790719,
+          "placed": 0.690673394300419,
+          "conditioned": 0.690594778871974,
+          "position": 0.6438066123120015
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "placed",
+          "conditioned": "conditioned",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.04089784800001439,
+        "new": 0.021394004999990557,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5276214536056071,
+          "placed": 0.5276214536056071,
+          "conditioned": 0.5276214536056071,
+          "position": 0.5251119199699208
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.07184033600000816,
+        "new": 0.03329706799999599,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5019324232823463,
+          "placed": 0.5019324232823463,
+          "conditioned": 0.5019324232823463,
+          "position": 0.4943380369208822
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_16_cross",
+        "seed": 3102,
+        "labels": 128,
+        "dimension": 240,
+        "laws": 2,
+        "old": 0.1534479709999914,
+        "new": 0.07272465999997735,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.4525064507993083,
+          "placed": 0.4525064507993083,
+          "conditioned": 0.4525064507993083,
+          "position": 0.4430151947237111
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  },
+  {
+    "name": "photo1_24_cross",
+    "seed": 3102,
+    "prep": 0.019644512000013492,
+    "rows": [
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03175325699999121,
+        "new": 0.01816548099998272,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7176229051220309,
+          "placed": 0.7176229051220309,
+          "conditioned": 0.7176229051220309,
+          "position": 0.7304116922233513
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.041292631000004576,
+        "new": 0.021593413999994482,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.652176426333537,
+          "placed": 0.652176426333537,
+          "conditioned": 0.652176426333537,
+          "position": 0.6600823382412938
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.07075072700001783,
+        "new": 0.03438157099998307,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.5562985928579287,
+          "placed": 0.5562985928579287,
+          "conditioned": 0.5562985928579287,
+          "position": 0.5603843869729014
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 16,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.03185085299998036,
+        "new": 0.01822708099999204,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.8216177253317799,
+          "placed": 0.8216177253317799,
+          "conditioned": 0.8216177253317799,
+          "position": 0.7782489251174965
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 32,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.044870425999988583,
+        "new": 0.024625591000017266,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7385448149095893,
+          "placed": 0.7385448149095893,
+          "conditioned": 0.7385448149095893,
+          "position": 0.7717191743853874
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "global"
+        }
+      },
+      {
+        "dataset": "photo1_24_cross",
+        "seed": 3102,
+        "labels": 64,
+        "dimension": 560,
+        "laws": 2,
+        "old": 0.08427195400000187,
+        "new": 0.03942851600001518,
+        "maxdiff": {
+          "metric": 0.0,
+          "placed": 0.0,
+          "conditioned": 0.0,
+          "position": 0.0
+        },
+        "nrmse": {
+          "metric": 0.7323596649829145,
+          "placed": 0.7323596649829145,
+          "conditioned": 0.7323596649829145,
+          "position": 0.7076636792947187
+        },
+        "route": {
+          "metric": "metric",
+          "placed": "metric",
+          "conditioned": "metric",
+          "position": "local"
+        }
+      }
+    ]
+  }
+]

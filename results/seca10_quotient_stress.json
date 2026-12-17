@@ -1,0 +1,434 @@
+[
+  {
+    "dataset": "digits",
+    "seed": 9911,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.005622428999913609,
+    "new_seconds": 0.004508851000082359,
+    "admission_old": 0.02442108799982634,
+    "admission_new": 0.02147109000020464,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 3.907985046680551e-14,
+    "max_fold_loss_diff": 1.383337888682945e-12,
+    "nrmse": [
+      0.0013095029099724478,
+      0.0013095029099708323
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9911,
+    "laws": 16,
+    "rank": 4,
+    "old_seconds": 0.006809234999991531,
+    "new_seconds": 0.004930886000011014,
+    "admission_old": 0.055780058000209465,
+    "admission_new": 0.13420177200032413,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      32,
+      20
+    ],
+    "max_prediction_diff": 3.907985046680551e-14,
+    "max_fold_loss_diff": 7.099654197872951e-12,
+    "nrmse": [
+      0.00032735088420774046,
+      0.00032735088420665366
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9911,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.010007349000034083,
+    "new_seconds": 0.004516203999855861,
+    "admission_old": 0.24894081999946138,
+    "admission_new": 0.21268635200044628,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 3.197442310920451e-14,
+    "max_fold_loss_diff": 3.7694292132073315e-12,
+    "nrmse": [
+      0.0002172926305179448,
+      0.00021729263051899623
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9912,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.004425695000009,
+    "new_seconds": 0.0035275579998597095,
+    "admission_old": 0.025960698999824672,
+    "admission_new": 0.030667377000099805,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 3.197442310920451e-14,
+    "max_fold_loss_diff": 1.737276988933445e-12,
+    "nrmse": [
+      0.0009512484226967592,
+      0.0009512484226963846
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9912,
+    "laws": 16,
+    "rank": 4,
+    "old_seconds": 0.006580660000054195,
+    "new_seconds": 0.004631172000017614,
+    "admission_old": 0.07489415400004873,
+    "admission_new": 0.15243941499988978,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      32,
+      20
+    ],
+    "max_prediction_diff": 3.907985046680551e-14,
+    "max_fold_loss_diff": 8.974154752650065e-12,
+    "nrmse": [
+      0.00037233716147209853,
+      0.0003723371614720738
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9912,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.010855052999886539,
+    "new_seconds": 0.00439322500005801,
+    "admission_old": 0.20444123099991884,
+    "admission_new": 0.22928736400103844,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 7.815970093361102e-14,
+    "max_fold_loss_diff": 3.4425795547576854e-12,
+    "nrmse": [
+      0.00019844603312243217,
+      0.00019844603312468704
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9913,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.005284876000132499,
+    "new_seconds": 0.004672626999990825,
+    "admission_old": 0.015841905000570478,
+    "admission_new": 0.018085992999886003,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 6.394884621840902e-14,
+    "max_fold_loss_diff": 5.4569682106375694e-12,
+    "nrmse": [
+      0.0022702013476304642,
+      0.0022702013476314535
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9913,
+    "laws": 16,
+    "rank": 4,
+    "old_seconds": 0.007130371000130253,
+    "new_seconds": 0.004057521000049746,
+    "admission_old": 0.09853076799981864,
+    "admission_new": 0.10086149700009628,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      32,
+      20
+    ],
+    "max_prediction_diff": 3.8191672047105385e-14,
+    "max_fold_loss_diff": 2.1884716261411086e-12,
+    "nrmse": [
+      0.0008309197426709617,
+      0.0008309197426701974
+    ]
+  },
+  {
+    "dataset": "digits",
+    "seed": 9913,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.01075623299993822,
+    "new_seconds": 0.00432032399999116,
+    "admission_old": 0.179079928000192,
+    "admission_new": 0.19978835099959724,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 5.684341886080802e-14,
+    "max_fold_loss_diff": 5.4569682106375694e-12,
+    "nrmse": [
+      0.00017086771477927787,
+      0.00017086771478048909
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9911,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.0038498320000144304,
+    "new_seconds": 0.003082708999954775,
+    "admission_old": 0.020054266999750325,
+    "admission_new": 0.021490860000085377,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 3.9257486150745535e-13,
+    "max_fold_loss_diff": 3.4656721936698887e-12,
+    "nrmse": [
+      0.003972937233404186,
+      0.003972937233412494
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9911,
+    "laws": 16,
+    "rank": 4,
+    "old_seconds": 0.005866042999969068,
+    "new_seconds": 0.002903216999811775,
+    "admission_old": 0.05397552499948688,
+    "admission_new": 0.07091111299996555,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      32,
+      20
+    ],
+    "max_prediction_diff": 2.877698079828406e-13,
+    "max_fold_loss_diff": 1.1759926366039508e-11,
+    "nrmse": [
+      0.0006524778524911541,
+      0.0006524778524910934
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9911,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.008330254999918907,
+    "new_seconds": 0.0029873260000385926,
+    "admission_old": 0.18245091099925048,
+    "admission_new": 0.18568067799969867,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 2.1316282072803006e-13,
+    "max_fold_loss_diff": 1.0913936421275139e-11,
+    "nrmse": [
+      0.00037439055246173955,
+      0.0003743905524617925
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9912,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.004468066000072213,
+    "new_seconds": 0.0029172479999033385,
+    "admission_old": 0.01848097499987489,
+    "admission_new": 0.019995223000250917,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 4.920508445138694e-13,
+    "max_fold_loss_diff": 8.185452315956354e-12,
+    "nrmse": [
+      0.0020288299319898197,
+      0.0020288299319948405
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9912,
+    "laws": 16,
+    "rank": 4,
+    "old_seconds": 0.005843620999939958,
+    "new_seconds": 0.002977506999968682,
+    "admission_old": 0.056279677999100386,
+    "admission_new": 0.060752048000040304,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      32,
+      20
+    ],
+    "max_prediction_diff": 3.126388037344441e-13,
+    "max_fold_loss_diff": 1.4551915228366852e-11,
+    "nrmse": [
+      0.0005615954893604517,
+      0.0005615954893578426
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9912,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.008219769999868731,
+    "new_seconds": 0.00300119899998208,
+    "admission_old": 0.18364823999968394,
+    "admission_new": 0.19776530800072578,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 9.947598300641403e-14,
+    "max_fold_loss_diff": 2.3590018827235326e-12,
+    "nrmse": [
+      0.0002578781683110673,
+      0.0002578781683104095
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9913,
+    "laws": 8,
+    "rank": 4,
+    "old_seconds": 0.005350416000055702,
+    "new_seconds": 0.00316160000011223,
+    "admission_old": 0.020435978000477917,
+    "admission_new": 0.020340570999678675,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      24,
+      20
+    ],
+    "max_prediction_diff": 5.258016244624741e-13,
+    "max_fold_loss_diff": 1.6825651982799172e-11,
+    "nrmse": [
+      0.0012992541334327363,
+      0.0012992541334309459
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9913,
+    "laws": 15,
+    "rank": 4,
+    "old_seconds": 0.004711400999894977,
+    "new_seconds": 0.002948634999938804,
+    "admission_old": 0.05017209099992215,
+    "admission_new": 0.04741038699944511,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      31,
+      20
+    ],
+    "max_prediction_diff": 1.8829382497642655e-13,
+    "max_fold_loss_diff": 5.684341886080801e-13,
+    "nrmse": [
+      0.0005021876774967139,
+      0.0005021876774991974
+    ]
+  },
+  {
+    "dataset": "wdbc",
+    "seed": 9913,
+    "laws": 32,
+    "rank": 4,
+    "old_seconds": 0.008715921999964849,
+    "new_seconds": 0.0029457739999543264,
+    "admission_old": 0.2709901720002108,
+    "admission_new": 0.21392221500013875,
+    "routes": [
+      "law",
+      "quotient"
+    ],
+    "dimensions": [
+      48,
+      20
+    ],
+    "max_prediction_diff": 4.796163466380676e-14,
+    "max_fold_loss_diff": 7.673861546209082e-13,
+    "nrmse": [
+      0.0002404066926016312,
+      0.00024040669260000282
+    ]
+  }
+]

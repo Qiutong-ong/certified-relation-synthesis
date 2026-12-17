@@ -1,0 +1,10 @@
+test_audit (crs_v05.test_localtransfer.TestLocal.test_audit) ... ok
+test_bound (crs_v05.test_localtransfer.TestLocal.test_bound) ... ok
+test_budget (crs_v05.test_localtransfer.TestLocal.test_budget) ... ok
+test_invalid (crs_v05.test_localtransfer.TestLocal.test_invalid) ... ok
+test_prediction (crs_v05.test_localtransfer.TestLocal.test_prediction) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.036s
+
+OK

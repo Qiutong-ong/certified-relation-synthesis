@@ -1,0 +1,1802 @@
+[
+  {
+    "seed": 21831,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.3775448309997955,
+    "baseline": 0.7544207592377493,
+    "raw_ports": 0.05094780626990301,
+    "abstract": 0.05094780626990301,
+    "stable": 0.6895275330778693,
+    "baseline_seconds": 0.02742569900055969,
+    "raw_seconds": 0.07768105400009517,
+    "abstract_seconds": 0.08955239900024026,
+    "stable_seconds": 0.010946312999294605,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.0257180392356 -0.000901644319794*x0 -0.00961104090625*x1 +0.0130911504959*x2 -0.000427172224602*x3 +0.00110752148735*x4 +0.000838885340964*x5 +0.00501567372103*x6 -0.00308791212431*x7 +1.85125340393*sin((x4*x6)) -0.00715999578522*cos((x4+x6)) -0.00132626572189*(((x4-0.05484040345346793)/1.1853114722968068)*((x6-0.035379590169224324)/1.126408356457405)) +0.00813812227204*sin((x4*x5)) -0.0150732545058*abs(((x2-(-1.1156698483070195))/1.1604143018140147)) +0.00173514199886*(((x2-0.12582378606448458)/1.1604143018140147)^2.0) -0.0151709362193*sin((x1*x1)) -0.0111429282227*cos((x0+x2))"
+  },
+  {
+    "seed": 21831,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.3775448309997955,
+    "baseline": 0.24086090524320292,
+    "raw_ports": 0.1150558885873142,
+    "abstract": 0.11122050311609229,
+    "stable": 0.1161897909503992,
+    "baseline_seconds": 0.028122820000135107,
+    "raw_seconds": 0.07861905499976274,
+    "abstract_seconds": 0.08676936099982413,
+    "stable_seconds": 0.010909308000009332,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "-0.0230372877478 +0.00298014473928*x0 -0.000756655302626*x1 -0.00342161656707*x2 +0.00184682691309*x3 +0.00205017637595*x4 -0.0202993307668*x5 -0.00522504015779*x6 -0.00320260861116*x7 +1.10053425128*(x5/(1.0+(x5^2.0))) +0.0523474190351*abs(((x5-(-1.3355753867844788))/1.141523580864684)) -0.0194869578024*abs(((x5-1.048006635816471)/1.141523580864684)) -0.00468597136265*(((x3-0.1728506584934001)/1.212464939961373)^2.0) -0.0125065294275*abs(((x5-(-0.23051001282063166))/1.141523580864684)) +0.0125469861306*sin((x0*x2)) -0.00759730586333*sin((x0*(x0*x1))) +0.00373786576913*cos((x4+(x0*x1)))"
+  },
+  {
+    "seed": 21831,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.3775448309997955,
+    "baseline": 1.0119417875274765,
+    "raw_ports": 1.0119417875274765,
+    "abstract": 0.06132197547923473,
+    "stable": 1.000139870189984,
+    "baseline_seconds": 0.026272396999956982,
+    "raw_seconds": 0.0740773449997505,
+    "abstract_seconds": 0.08653463500013459,
+    "stable_seconds": 0.008656889999656414,
+    "route": "abstract",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "0.00511405611047 +0.00248460952605*x0 -0.00628881549991*x1 -0.00220662069424*x2 +0.0015658211661*x3 +0.000263635375248*x4 -0.0087337606719*x5 -0.00129774248444*x6 +0.00536624573035*x7 +1.64294925414*sin((x5*(x0*x1))) -0.00772969993421*cos((x5+(x0*x1))) -0.0539269417179*((x0*x1)/(1.0+((x0*x1)^2.0))) +0.00218264292054*cos((x0+x4)) +0.0153780214522*(((x0-0.20137675617384607)/1.1344975568504463)*((x1-0.13389864550886346)/1.141782892799919)) +0.00353715569139*(x0*x1) -0.000533452971295*sin((x0*x1)) +0.018924725694*sin((x1*x5))"
+  },
+  {
+    "seed": 21831,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.3775448309997955,
+    "baseline": 0.6539425441164262,
+    "raw_ports": 0.3335022166015272,
+    "abstract": 0.1387437165550776,
+    "stable": 0.526637189575543,
+    "baseline_seconds": 0.024568142999669362,
+    "raw_seconds": 0.08096530200054985,
+    "abstract_seconds": 0.08007877800082497,
+    "stable_seconds": 0.011249935000705591,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.00936103757798 -0.00176208727669*x0 +0.00066351032997*x1 -0.000340301547118*x2 -0.00627721880874*x3 +0.00237652194197*x4 -0.000862927227033*x5 -0.0013998844451*x6 -0.00535263007009*x7 +1.05733040557*((x0*x1)/(1.0+((x0*x1)^2.0))) -0.0226111719318*sin((x0*x1)) -0.0126428121052*cos((x0+x1)) -0.0065902216189*(((x0-0.01314644408898319)/1.1604811726229969)*((x1-(-0.13112247914659692))/1.1782964223039487)) -0.00301899230183*(x0*x1) +0.00677864476649*sin((x4*x6)) -0.00412289823903*sin((x7*x7)) -0.00158036073044*sin((x1*x4))"
+  },
+  {
+    "seed": 21831,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.3775448309997955,
+    "baseline": 0.03029038307973215,
+    "raw_ports": 0.03029038307973215,
+    "abstract": 0.03029038307973215,
+    "stable": 0.027749955586413032,
+    "baseline_seconds": 0.024142992000633967,
+    "raw_seconds": 0.06915702600053919,
+    "abstract_seconds": 0.06899106299988489,
+    "stable_seconds": 0.011200207000001683,
+    "route": "baseline",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "0.00146157161408 +0.000246711904564*x0 +0.000699322900419*x1 -0.0121396903389*x2 +1.28202866375*x3 -0.000723463590526*x4 +0.00147468642493*x5 -0.897786983651*x6 -0.00194975181577*x7"
+  },
+  {
+    "seed": 21832,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.41298107500006154,
+    "baseline": 0.8181763881771393,
+    "raw_ports": 0.09876564417280081,
+    "abstract": 0.09873450597254527,
+    "stable": 0.6034165464161665,
+    "baseline_seconds": 0.034678343000450695,
+    "raw_seconds": 0.09223495900005219,
+    "abstract_seconds": 0.08462309599963191,
+    "stable_seconds": 0.009668865000094229,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.00322139690921 -0.00495115099025*x0 -0.00793580163942*x1 +0.00284990892615*x2 -0.00230827315212*x3 +0.00401226362077*x4 +0.00233690555475*x5 +0.00288849510414*x6 +0.001481001377*x7 +0.841313146047*sin((x4*x6)) +0.00665240113898*cos((x4+x6)) -0.0159460500475*cos((x0+x6)) +0.00409557702094*(((x0-(-0.09395330325294989))/1.137728316603449)^2.0) -0.0105070446932*abs(((x0-(-0.11312225622252847))/1.137728316603449)) +0.00391970721695*cos((x7+(x0*x1))) -0.0017121263096*cos((x5+x5)) +0.0134310175987*sin((x1*x6))"
+  },
+  {
+    "seed": 21832,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.41298107500006154,
+    "baseline": 0.12245346035936222,
+    "raw_ports": 0.06882190735720485,
+    "abstract": 0.06898301925961917,
+    "stable": 0.07534208672377442,
+    "baseline_seconds": 0.026558087000012165,
+    "raw_seconds": 0.07730534199981776,
+    "abstract_seconds": 0.0853903219995118,
+    "stable_seconds": 0.010771006999675592,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.0248038972585 +0.00580982475401*x0 -8.66631216171e-05*x1 +0.00570108480337*x2 +0.00344554809076*x3 +0.00140005671034*x4 -0.0293941001136*x5 -0.0104556948665*x6 -0.00200779587418*x7 +1.8811687505*(x5/(1.0+(x5^2.0))) -0.0345677960555*abs(((x5-1.2995208109063547)/1.1728709704293296)) +0.00970482981761*abs(((x5-(-1.031128010355212))/1.1728709704293296)) +0.00533353399084*abs(((x5-0.42712899799125337)/1.1728709704293296)) -0.0151322750256*sin((x4*x4)) +0.00718856440506*sin((x3*(x0*x1))) -0.00719174517779*sin((x1*x6)) +0.00176957803126*cos(((x0*x1)+(x0*x1)))"
+  },
+  {
+    "seed": 21832,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.41298107500006154,
+    "baseline": 1.0233973801846317,
+    "raw_ports": 1.0233973801846317,
+    "abstract": 0.04848170136747492,
+    "stable": 1.0229973875930014,
+    "baseline_seconds": 0.02680747100021108,
+    "raw_seconds": 0.08239776400023402,
+    "abstract_seconds": 0.07865758700063452,
+    "stable_seconds": 0.007692662999943423,
+    "route": "abstract",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "0.0553125234194 -0.000943150221683*x0 -0.0111370505502*x1 -0.00342623718492*x2 -0.00392891910297*x3 -0.00678424995072*x4 +0.000280187493487*x5 +0.00609825393301*x6 -0.00154785010472*x7 +1.93520101955*sin((x5*(x0*x1))) -0.000869110740232*cos((x5+(x0*x1))) -0.00446302181145*cos(((x0*x1)+(x0*x1))) -0.0235983860791*cos((x1+x1)) -0.0094806789306*cos((x6+(x0*x1))) -0.00830540841552*sin(((x0*x1)*(x0*x1))) -0.125280331713*abs(((x1-(-0.003240176812926654))/1.0916049876382965)) +0.0488998272774*(((x1-(-0.09051319011337448))/1.0916049876382965)^2.0)"
+  },
+  {
+    "seed": 21832,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.41298107500006154,
+    "baseline": 0.6766968589743235,
+    "raw_ports": 0.3462001281659647,
+    "abstract": 0.114464058240097,
+    "stable": 0.5444320565138894,
+    "baseline_seconds": 0.02364224299981288,
+    "raw_seconds": 0.0862229300000763,
+    "abstract_seconds": 0.08801194799980294,
+    "stable_seconds": 0.010091976000694558,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.0227991266526 +0.0063645118543*x0 -0.00204324220075*x1 -4.6866044036e-05*x2 -0.00544396041529*x3 +0.0134857983309*x4 +0.000947518125375*x5 -0.00410196829215*x6 +9.73927690766e-05*x7 +1.2455346524*((x0*x1)/(1.0+((x0*x1)^2.0))) +0.0275844967397*sin((x0*x1)) +0.00817740442286*(x0*x1) +0.0159946625144*cos((x0+x1)) +0.0107611925154*sin((x6*x7)) +0.00479009446141*sin((x0*x0)) -0.0203704341077*abs(((x0-(-1.3970430734713846))/1.218269837079176)) +0.0053494346063*cos((x1+x4))"
+  },
+  {
+    "seed": 21832,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.41298107500006154,
+    "baseline": 0.022925157189517056,
+    "raw_ports": 0.022925157189517056,
+    "abstract": 0.022925157189517056,
+    "stable": 0.020046442420277248,
+    "baseline_seconds": 0.027620180999292643,
+    "raw_seconds": 0.08190911899964703,
+    "abstract_seconds": 0.07830534000004263,
+    "stable_seconds": 0.01055841400011559,
+    "route": "baseline",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "-0.00319680914524 -0.00205321685747*x0 +0.00123113725072*x1 -0.00714153878839*x2 +1.72069011532*x3 +0.0021600328274*x4 +0.00247063229897*x5 -1.20331116341*x6 -0.000686885338343*x7"
+  },
+  {
+    "seed": 21833,
+    "family": "rebound-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.5603065469995272,
+    "baseline": 0.7253825660629405,
+    "raw_ports": 0.06992441104097374,
+    "abstract": 0.06992441104097374,
+    "stable": 0.5725711685901346,
+    "baseline_seconds": 0.04673562599964498,
+    "raw_seconds": 0.12224168600005214,
+    "abstract_seconds": 0.10990803999993659,
+    "stable_seconds": 0.013065139999525854,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.0060183207942 +0.00250140680161*x0 +0.00543657641014*x1 -0.00332656515955*x2 +0.00971060007756*x3 +0.00757770168419*x4 -0.00834218340683*x5 +0.00141483279091*x6 -0.00512161704694*x7 +1.24079019038*sin((x4*x6)) -0.0127861024434*cos((x4+x6)) +0.00735513368164*(((x4-(-0.1851918116430772))/1.1035546691403049)*((x6-(-0.09802295734442659))/1.1416400834945817)) +0.0049729952088*(((x0-(-0.02416614533003227))/1.1946845079618715)*((x3-0.0007718560593920599)/1.0841535690966)) -0.00725964884727*sin((x0*x3)) -0.000479420866512*cos((x0+x3)) +0.00202963125183*cos((x1+x3)) +0.00134379916985*(((x4-(-0.1851918116430772))/1.1035546691403049)*((x5-(-0.03443913269532792))/1.1601080433464313))"
+  },
+  {
+    "seed": 21833,
+    "family": "rebound-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.5603065469995272,
+    "baseline": 0.15249451792521648,
+    "raw_ports": 0.06824382672357715,
+    "abstract": 0.06824382672357715,
+    "stable": 0.07010709348232887,
+    "baseline_seconds": 0.037400148999950034,
+    "raw_seconds": 0.10049157699995703,
+    "abstract_seconds": 0.08837185800075531,
+    "stable_seconds": 0.012489673000345647,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "0.0077425968111 -0.000897526555869*x0 -0.00264163321021*x1 -0.00224589501853*x2 +0.00466366901115*x3 -0.00745253078023*x4 -0.0016788982759*x5 -0.000372049410346*x6 +0.00623372767257*x7 +1.81681116587*(x5/(1.0+(x5^2.0))) +0.00793415737987*abs(((x5-(-1.4245153087342004))/1.070460810665746)) -0.0486258109454*abs(((x5-(-0.39439928937778057))/1.070460810665746)) +0.00328835315875*(((x2-(-0.05160650274903999))/1.078079010344337)^2.0) +0.0241880891517*(((x5-(-0.33277726274494546))/1.070460810665746)^2.0) -0.00420867538587*abs(((x2-(-0.10735136229450415))/1.078079010344337)) -0.0087401503222*cos((x2+x2)) -0.0023012922498*cos((x2+x3))"
+  },
+  {
+    "seed": 21833,
+    "family": "composite-product",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.5603065469995272,
+    "baseline": 1.0156679272253337,
+    "raw_ports": 1.0156679272253337,
+    "abstract": 0.09623950907387276,
+    "stable": 1.00729075506699,
+    "baseline_seconds": 0.029857234000701283,
+    "raw_seconds": 0.07750230900001043,
+    "abstract_seconds": 0.08532873700005439,
+    "stable_seconds": 0.011647058000562538,
+    "route": "abstract",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "0.0263347035937 -0.00403125443247*x0 +0.00505403639353*x1 -0.00584132614812*x2 -0.00840105623429*x3 -0.000372942347722*x4 -0.00827603355704*x5 +0.0012022415114*x6 +0.000425655284083*x7 +1.00926718418*sin((x5*(x0*x1))) +0.00172852400116*cos((x5+(x0*x1))) +0.00400771026324*(((x1-(-0.24447883873244677))/1.1416568966744405)*((x5-(-0.15980146786532917))/1.1309953676801976)) -0.00669041960702*cos((x4+(x0*x1))) -0.0184883775825*cos((x4+x4)) -0.0169203872233*abs(((x4-0.01576235697667272)/1.199178124053916)) -0.00876962826866*(((x4-(-0.053698667425820974))/1.199178124053916)^2.0) -0.00203153093009*sin((x0*x2))"
+  },
+  {
+    "seed": 21833,
+    "family": "composite-rational",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.5603065469995272,
+    "baseline": 0.6523430353106027,
+    "raw_ports": 0.35971328818693243,
+    "abstract": 0.1913771849967178,
+    "stable": 0.5072850398910108,
+    "baseline_seconds": 0.025791799000216997,
+    "raw_seconds": 0.09311584699935338,
+    "abstract_seconds": 0.08490833500036388,
+    "stable_seconds": 0.013163319999875966,
+    "route": "abstract",
+    "raw_route": "abstract",
+    "candidates": 99,
+    "expression": "-0.00472994589977 -0.00251312610007*x0 -0.00131492344507*x1 +0.00127155776606*x2 -0.000291902327541*x3 -0.00416802104999*x4 -0.00808598884301*x5 +0.000886236492243*x6 -0.00348089231632*x7 +0.727815739405*((x0*x1)/(1.0+((x0*x1)^2.0))) +0.0147219814876*sin((x0*x1)) -0.00978939400292*cos((x0+x1)) -0.00941879605067*(x0*x1) -0.00336872512406*cos((x3+x6)) -0.00792909035003*sin((x6*(x0*x1))) -0.0189729897492*sin((x4*x5)) -0.0117034494204*cos((x6+(x0*x1)))"
+  },
+  {
+    "seed": 21833,
+    "family": "unrelated-linear",
+    "source": [
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x0*x1))"
+      },
+      {
+        "family": "sin-product",
+        "accepted": true,
+        "expression": "0 +1*sin((x2*x3))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x0+x1))"
+      },
+      {
+        "family": "cos-sum",
+        "accepted": true,
+        "expression": "0 +1*cos((x2+x3))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x0/(1.0+(x0^2.0)))"
+      },
+      {
+        "family": "rational",
+        "accepted": true,
+        "expression": "0 +1*(x2/(1.0+(x2^2.0)))"
+      }
+    ],
+    "templates": [
+      {
+        "template": [
+          "/",
+          [
+            "port",
+            0
+          ],
+          [
+            "+",
+            1.0,
+            [
+              "^",
+              [
+                "port",
+                0
+              ],
+              2.0
+            ]
+          ]
+        ],
+        "sources": [
+          "rational-0",
+          "rational-1"
+        ],
+        "arity": 1
+      },
+      {
+        "template": [
+          "cos",
+          [
+            "+",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "cos-sum-0",
+          "cos-sum-1"
+        ],
+        "arity": 2
+      },
+      {
+        "template": [
+          "sin",
+          [
+            "*",
+            [
+              "port",
+              0
+            ],
+            [
+              "port",
+              1
+            ]
+          ]
+        ],
+        "sources": [
+          "sin-product-0",
+          "sin-product-1"
+        ],
+        "arity": 2
+      }
+    ],
+    "operand": true,
+    "prep_seconds": 0.5603065469995272,
+    "baseline": 0.023152926902530305,
+    "raw_ports": 0.023152926902530305,
+    "abstract": 0.023152926902530305,
+    "stable": 0.02073041997491945,
+    "baseline_seconds": 0.0244487019999724,
+    "raw_seconds": 0.12182839700017212,
+    "abstract_seconds": 0.14456741600042733,
+    "stable_seconds": 0.012456942000426352,
+    "route": "baseline",
+    "raw_route": "baseline",
+    "candidates": 99,
+    "expression": "0.00168006332184 -0.0019229531387*x0 -0.00178051580966*x1 -0.00340730835917*x2 +1.68819838917*x3 -0.00470909148891*x4 +0.00100089490797*x5 -1.19166040911*x6 -0.00729477877121*x7"
+  }
+]
