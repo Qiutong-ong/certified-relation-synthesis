@@ -44,8 +44,8 @@ def metrics(pred, truth, scale=1):
             "rmse": float(np.sqrt(np.nanmean(error**2)))}
 
 
-def platinum():
-    rng = np.random.default_rng(60751)
+def platinum(seed=60751):
+    rng = np.random.default_rng(seed)
     calibration = np.array(sorted({float(x) for x, _ in pt}))
     three = np.array([0, 4, 6])
     query = np.linspace(-40, 155, 97)

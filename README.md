@@ -4,42 +4,28 @@
 
 ## 简体中文
 
-CRS Find 用于传感器标定、误差界计算和独立核验。它支持 Pt100 电阻测温反算、称重传感器曲率判定，以及给定误差预算下的测量位置选择。
+CRS Find 提供 Pt100 阻温曲线反算、称重传感器标定和独立核验。
 
-| 实测回放 | CRS Find | 同条件对照 |
-|---|---:|---:|
-| Pt100 三点标定，BIPM 表值回放残差（MAE） | **4.071 mK** | 正向二次拟合 **8.222 mK** |
-| 称重传感器，预测区间最大宽度 | **缩小 22.40%** | 均匀六点标定 |
+| 复测项目 | 优势 |
+|---|---|
+| 称重传感器曲率选点 | 在同一载荷网格、六点标定、允许一个任意坏值的二次模型下，CRS 的最坏误差放大因子为 **27/13**，较 D-optimal 的 **9** 低 **76.9%** |
+| 称重传感器独立核验 | 两组 NIST Pontius 数据均验证了任意单条数值替换下的曲率判定，另回放 **48 个**指定扰动案例 |
+| Pt100 表值回放 | BIPM 留出表值残差从正向二次拟合的 **8.222 mK** 降至 **4.071 mK**（MAE）。指标衡量对表值的吻合度 |
 
-Pt100 的 **4.071 mK** 衡量反算温度与公布表值的吻合程度。实际测温精度须另计传感器偏差、参考温度不确定度、量化、引线和自热。
+用 Python 3.12 运行 `python -S run60.py` 可复现标准库回放。
 
-在称重传感器回放中，表中两种六点设计均覆盖留出的 20 条读数。补做的 D-optimal 设计在相同区间算法下取得了更窄的区间。独立核验还检查了在设定误差界内，任意单条读数被替换时曲率判定是否保持一致。
-
-解压源码后用 Python 3.12 运行以下命令。回放只使用标准库。
-
-```bash
-python -S run60.py
-```
-
-[仪器误差复核与强基线](VALIDATION.md) · [标定方法与完整结果](CALIBRATION.md) · [数据来源](DATA_PROVENANCE.md)
+[复测与原始结果](RETEST.md) · [数据来源](DATA_PROVENANCE.md)
 
 ## English
 
-CRS Find supports sensor calibration, error bounds, and independent verification. It estimates temperature from Pt100 resistance, classifies load-cell curvature, and selects measurement locations for a given error budget.
+CRS Find supports Pt100 resistance-to-temperature inversion, load-cell calibration, and independent verification.
 
-| Evaluation on published measurements | CRS Find | Matched baseline |
-|---|---:|---:|
-| Three-point Pt100 calibration, held-out BIPM table residual (MAE) | **4.071 mK** | **8.222 mK** with a forward quadratic fit |
-| Load-cell prediction, maximum interval width | **22.40% narrower** | Uniform six-point calibration |
+| Retest | Result |
+|---|---|
+| Load-cell curvature design | On the same load grid with six readings and one arbitrary faulty value allowed in the quadratic model, CRS achieved a worst-case error amplification factor of **27/13**, **76.9%** below the D-optimal design's **9** |
+| Independent load-cell verification | Both NIST Pontius measurement blocks retained the same curvature decision under any one reading replacement. The replay also checked **48** specified perturbations |
+| Pt100 table replay | Held-out BIPM table residuals fell from **8.222 mK** with a forward quadratic fit to **4.071 mK** (MAE). This metric measures agreement with published table values |
 
-The Pt100 **4.071 mK** value measures agreement with the published table. Physical temperature accuracy also depends on sensor deviation, reference uncertainty, quantization, lead resistance, and self-heating.
+Run `python -S run60.py` with Python 3.12 to reproduce the standard-library replay.
 
-Both listed six-point designs covered all 20 held-out load-cell readings. The additional D-optimal design gave a narrower interval under the same bound calculation. An independent verifier also checks that the curvature decision survives replacement of any one reading under the stated error bound.
-
-Extract the source and run the following with Python 3.12. The replay uses only the standard library.
-
-```bash
-python -S run60.py
-```
-
-[Instrument-error validation and baselines](VALIDATION.md) · [Calibration methods and full results (Chinese)](CALIBRATION.md) · [Data provenance](DATA_PROVENANCE.md)
+[Retest and raw results](RETEST.md) · [Data provenance](DATA_PROVENANCE.md)
