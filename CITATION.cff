@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the version used."
-title: "CRS v0.8 Find — Certified Relation Synthesis"
+title: "CRS v0.8 Find — Sensor Calibration and Independent Verification"
 type: software
-version: "0.8 Find"
+version: "0.8 Find (SECA.60)"
 license: Apache-2.0
 authors:
   - family-names: "Meng"

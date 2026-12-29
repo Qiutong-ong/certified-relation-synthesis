@@ -1,6 +1,6 @@
 {
-  "title": "CRS v0.8 Find \u2014 Certified Relation Synthesis",
-  "description": "Software release for executable relation synthesis, forecast error monitoring, spatial inpainting, and certified exact retrieval. Includes source code, benchmark records, and reproduction instructions.",
+  "title": "CRS v0.8 Find — Sensor Calibration and Independent Verification",
+  "description": "Pt100 inversion, load-cell curvature classification, measurement design and independent replay on published measurements.",
   "upload_type": "software",
   "license": "Apache-2.0",
   "creators": [
@@ -11,15 +11,11 @@
     }
   ],
   "keywords": [
-    "relation synthesis",
-    "program synthesis",
-    "mathematical relation learning",
-    "inverse retrieval",
-    "bounded error",
-    "recursive relation synthesis",
-    "joint precision certificates",
-    "local repair",
-    "symbolic regression"
+    "sensor calibration",
+    "Pt100",
+    "load cell",
+    "measurement design",
+    "independent verification"
   ],
-  "version": "0.8 Find"
+  "version": "0.8 Find (SECA.60)"
 }
